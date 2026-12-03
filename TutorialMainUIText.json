@@ -5494,7 +5494,7 @@
     },
     {
       "id": "TutoSchemacraft_P3_D1",
-      "content": "A Schemacraft run spans 5 Schemas. Defeat each Schema's boss to advance to the next."
+      "content": "A Schemacraft run spans multiple Schemas. Defeat each Schema's boss to advance to the next."
     },
     {
       "id": "TutoSchemacraft_P3_D2",
@@ -5722,7 +5722,7 @@
     },
     {
       "id": "TutoSchemacraft_P11_D3",
-      "content": "Spend Reshuffles to replace an offered Pack. Each successive replacement costs more Reshuffles."
+      "content": "Spend Reshuffles to replace a selectable Pack within the pool of offered Packs."
     },
     {
       "id": "TutoSchemacraft_P11_D4",
@@ -5826,7 +5826,7 @@
     },
     {
       "id": "TutoSchemacraft_P15_D1",
-      "content": "At Event Representations, choose one of the options presented to receive its effect."
+      "content": "At Event Representations, you will be presented with a Choice Event. Choose one of the given options to receive its effects."
     },
     {
       "id": "TutoSchemacraft_P15_D2",

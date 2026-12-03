@@ -3557,7 +3557,7 @@
         {
           "level": 4,
           "name": "Where the Thread Entwines",
-          "desc": "[CanDuelGuard]\n[SupportAlly]\nIf this Skill targeted an ally, this Skill becomes [CantDuel]\n\n[StartBattle] Gain 2 [RougeGregAutoHeal] (once per turn)\n<style=\"highlight\">[StartBattle] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)</style>\n[StartBattle] Gain +4 [ChargeRougeAlly] Count (2 times per turn)\n[StartBattle] If this Skill targeted an ally, use the \"Tying Up Loose Ends\" Skill on the targeted ally (once per turn)",
+          "desc": "[CanDuelGuard]\n[SupportAlly]\nIf this Skill targeted an ally, this Skill becomes [CantDuel]\n\n[StartBattle] Gain 2 [RougeGregAutoHeal] (once per turn) \n<style=\"highlight\">[StartBattle] Apply +2 [Charge] Count on all allied Identities that have equipped Lust Skills (including this unit; once per turn)</style>\n[StartBattle] Gain +4 [ChargeRougeAlly] Count (2 times per turn)\n[StartBattle] If this Skill targeted an ally, use the \"Tying Up Loose Ends\" Skill on the targeted ally (once per turn)",
           "coinlist": [
             {
               "coindescs": [

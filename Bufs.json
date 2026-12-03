@@ -4584,7 +4584,7 @@
       "id": "MoreJoesu",
       "name": "Replenish Personnel",
       "excludeAutoLink": true,
-      "desc": "- Effect applied to Ammo - Prisoner\n- Consume Preservation Count until this unit has max Ammo - Prisoner Stacks. (Gain 1 Ammo - Prisoner for every 2 Preservation Count consumed)\n- If this unit has fewer than 2 Preservation Count, does not activate",
+      "desc": "- Effect applied to Ammo - Prisoner\n- Consume Preservation Count until this unit has max Ammo - Prisoner Stacks (Gain 1 Ammo - Prisoner for every 2 Preservation Count consumed)\n- If this unit has fewer than 2 Preservation Count, does not activate",
       "summary": "",
       "undefined": "-"
     },
