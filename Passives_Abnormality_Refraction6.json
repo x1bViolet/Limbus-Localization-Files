@@ -282,7 +282,7 @@
     {
       "id": 955301,
       "name": "観察",
-      "desc": "ステージ開始時、全ての敵へ[ObservedPerson]1を付与して\n[ObservedPerson]が適用された人員数だけ[Breath]威力を得て[Breath]回数が増加\n\nターン開始時、[ObservedPerson]を保有していない対象へ[ObservedPerson]1を付与\n\n対象の[ObservedPerson]10につき、スキルで付与する[Vibration]威力、[Vibration]回数の付与量 +1(最大3)"
+      "desc": "ターン開始時、[ObservedPerson]を保有していない対象へ[ObservedPerson]1を付与\n\n対象の[ObservedPerson]10につき、スキルで付与する[Vibration]威力、[Vibration]回数の付与量 +1(最大3)"
     },
     {
       "id": 955302,

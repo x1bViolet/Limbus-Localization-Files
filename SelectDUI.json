@@ -27,6 +27,22 @@
     {
       "id": "dui_skin_name_1",
       "content": "ダーク"
+    },
+    {
+      "id": "ui_skin_mode_name_0",
+      "content": "基本"
+    },
+    {
+      "id": "ui_skin_mode_name_1",
+      "content": "ダーク"
+    },
+    {
+      "id": "dui_skin_name_10001",
+      "content": "スキーマ構築Beta - UIスキン"
+    },
+    {
+      "id": "localize_dui_select_popup_not_possessed",
+      "content": "未保有"
     }
   ]
 }

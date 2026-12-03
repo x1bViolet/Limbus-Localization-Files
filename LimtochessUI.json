@@ -1546,7 +1546,7 @@
     },
     {
       "id": "limtochess_egobar_aimed",
-      "content": "ターゲット先 {0}"
+      "content": "被ターゲット {0}"
     },
     {
       "id": "limtochess_egobar_retreat",
@@ -1934,7 +1934,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "第{0}スキーマの戦闘に出現する敵が、{1}の敵に変わる"
+      "content": "第{0}スキーマ追加"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -4099,6 +4099,442 @@
     {
       "id": "limtochess_affiliation_name_L_CORP",
       "content": "L社"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": "残り回数"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "欠片 +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "汎用欠片 +{0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "{0}の欠片 +{1} ({2}/{3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "{0}の欠片 +{1} → 同期化{2}段階 ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "{0}の欠片 +{1} → 同期化{2}段階"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "{0}の欠片 +{1} → 同期化{2}段階・汎用欠片 +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "{0}の欠片 +{1} (保管{2}個)"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "ル・ルージュ ブランドディレクター"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "人格交換"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "{0}の人格を交換しますか？"
+    },
+    {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[推奨属性：斬撃・暴食]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "そのまま待つと部位を選択"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "部位を選択中"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "部位選択を閉じています"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "閉じる"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "クリア"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "ボス"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "編成"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "完成"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "構築"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "苦難"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "第1スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "第2スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "第3スキーマのボス戦闘を{0}回クリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "第4スキーマのボス戦闘を{0}回クリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "第5スキーマのボス戦闘を{0}回クリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "精鋭戦闘で累計{0}回勝利"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "スキーマボス戦闘で累計{0}回勝利"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "最終ボス ジュンをクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "選択肢で「どこかから聞こえる音楽だった。愉快なリズムだ。」を選ぶと登場する最終ボスをクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "選択肢で「辺りが暗くなっていることだ。端末を取り出して、時間を確かめよう。」を選ぶと登場する最終ボスをクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "選択肢で「何かが吠える声だった。」を選ぶと登場する最終ボスをクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "選択肢で「雲を斬る。」を選ぶと登場する最終ボスをクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "選択肢で「子守歌が聞こえる方へ向かう。」を選ぶと登場する最終ボスをクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "火傷キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "出血キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "振動キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "破裂キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "沈潜キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "呼吸キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "充電キーワード人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "斬撃スキルを2つ以上保有する人格を8名編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "貫通スキルを2つ以上保有する人格を8名編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "打撃スキルを2つ以上保有する人格を8名編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "H社所属の人格を6名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "蜘蛛の巣所属の人格を6名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "剣契所属の人格を6名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "シーシュポス所属の人格を6名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "ラ・マンチャランド所属の人格を4名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "親指所属の人格を4名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "人差し指所属の人格を3名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "中指所属の人格を6名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "薬指所属の人格を4名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "夜明事務所所属の人格を3名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "楔事務所所属の人格を3名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "自動編成で開始したプレイで、第5スキーマのボス戦闘を{0}回クリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "手動編成でコスト3以下の人格のみを編成して開始し、第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "推奨構築力より低い構築力で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "構築力800以上で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "構築力1,200以上で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "構築力1,500以上で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "同期化4段階の人格を4名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "同期化4段階の人格を6名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "同期化4段階の人格を7名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "同期化4段階の人格を8名以上編成した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "イサンの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "ファウストの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "ドンキホーテの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "良秀の人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "ムルソーの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "ホンルの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "ヒースクリフの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "イシュメールの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "ロージャの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "シンクレアの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "ウーティスの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "グレゴールの人格を同期化4段階にし、ZAYIN～WAWのE.G.Oを全て装着した状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "苦難を得た状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "第5スキーマのスキーマ歪曲を得た状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "苦難と第5スキーマのスキーマ歪曲を得た状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "再挑戦せずに第5スキーマのボス戦闘までクリア"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "マッチ"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "マッチ {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "マッチ予測"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "一方攻撃"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "自動"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "アチーブメント"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "再挑戦回数"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "現在編成中"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "SKIP"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "更新確率"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "カードを更新すると、以下の確率で人格・E.G.Oが出現します。\n出現確率は小数点第3位以下を切り捨てた数値であり、実際には合計確率が100%になるように適用されます。"
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "確率"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ 苦難は、今回のスキーマ構築の全ての戦闘に適用されます。"
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "LEVEL UP"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Lv +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "E.G.Oランク"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "人格コスト"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "再挑戦"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "与ダメージ量メーターを表示"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "退出"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "交換"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "交換しない"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "サイコロのロール回数"
     }
   ]
 }

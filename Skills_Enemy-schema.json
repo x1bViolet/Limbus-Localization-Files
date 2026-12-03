@@ -478,6 +478,202 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "タッチ",
+          "desc": "[WhenUse] 自分の[ChargeRouge]回数が5増加\n[WhenUse] 対象の[Laceration]が5以上なら、基本威力 +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 自分の[ChargeRouge]回数が5増加"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "これではありません",
+          "desc": "[WhenUse] 自分の[ChargeRouge]回数が3増加\n[WhenUse] 対象の[Laceration]が5以上なら、コイン威力 +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "フィードバック",
+          "desc": "[WhenUse] 対象の[Laceration]回数3につき、コイン威力 +1 (最大2)\n[WhenUse] 自分の[ChargeRouge]回数が10以上なら、[ChargeRouge]回数を10消耗してコイン威力 +1、このスキルの全てのコインが[SuperCoin]に変更される\n[WhenUse] 自分の[ChargeRouge]回数が5増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]3を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[AttackDown]2を付与"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ディレクション",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>破壊されていないル・ルージュ シグネチャーの袖先部位1つにつき</u></b></mark></color>、最終威力 +2 (最大10)、与ダメージ量 +10% (最大50%)\n[WinDuel] 自分の[ChargeRouge]回数を全て消耗し、消耗した回数1につきダメージ量 +5% (最大100%)\n[DefeatDuel] ダメージ量が80%減少し、このスキルのダメージでは対象が混乱しない",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 対象の[Laceration]を1回発動。対象の[Laceration]回数が1減少"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "強力なフィードバック",
+          "desc": "[WhenUse] 対象の[Laceration]回数3につき、コイン威力 +1 (最大2)\n[WhenUse] 自分の[ChargeRouge]回数が10以上なら、[ChargeRouge]回数を10消耗してコイン威力 +1、このスキルの全てのコインが[SuperCoin]に変更される\n[WhenUse] 自分の[ChargeRouge]回数が5増加\n[WinDuel] 自分の[ChargeRouge]回数が5増加",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration]2を付与"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 次のターンに[Binding]2を付与"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 自分の[ChargeRouge]回数が10以上なら、[ChargeRouge]回数を10消耗してこのコインを再使用 (スキルにつき1回)"
+                }
+              ]
+            }
+          ],
+          "flavor": "こんな仕事をしたのは誰ですか？"
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "ああ、ル・ルージュの皆さん！ブランディングの方向性をお知らせします。",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 自分を除く味方全員の[ChargeRouge]回数が10増加",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "リブランディング",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] このターンの終了時に生き残っているル・ルージュ 上級スタッフを全員討伐し、討伐したスタッフ1人につき[RougeManagerInterior]1を得る\n- 該当スタッフの残り体力25%につき、追加で1を得る (最大4)\n[EndBattle] 次のターンにル・ルージュ 上級スタッフを3人召喚",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
