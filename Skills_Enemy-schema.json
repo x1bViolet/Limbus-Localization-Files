@@ -478,6 +478,202 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "터치",
+          "desc": "[WhenUse] 자신의 [ChargeRouge] 횟수 5 증가\n[WhenUse] 대상의 [Laceration]이 5 이상이면, 기본 위력 +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeRouge] 횟수 5 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "이게 아닙니다",
+          "desc": "[WhenUse] 자신의 [ChargeRouge] 횟수 3 증가\n[WhenUse] 대상의 [Laceration]이 5 이상이면, 코인 위력 +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "피드백",
+          "desc": "[WhenUse] 대상의 [Laceration] 횟수 3당 코인 위력 +1 (최대 2)\n[WhenUse] 자신의 [ChargeRouge] 횟수가 10 이상이면, [ChargeRouge] 횟수를 10 소모하여 코인 위력 +1, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[WhenUse] 자신의 [ChargeRouge] 횟수 5 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [AttackDown] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "디렉팅",
+          "desc": "[WhenUse] <color=#ff6000><mark=#ff000040><b><u>파괴되지 않은 르루주 시그니처 소맷자락 부위 1개당</u></b></mark></color>, 최종 위력 +2 (최대 10), 가하는 피해량 +10% (최대 50%)\n[WinDuel] 자신의 [ChargeRouge] 횟수를 모두 소모하여, 소모한 횟수 1당 피해량 +5% (최대 100%)\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 대상의 [Laceration] 1회 발동. 대상의 [Laceration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "강력 피드백",
+          "desc": "[WhenUse] 대상의 [Laceration] 횟수 3당 코인 위력 +1 (최대 2)\n[WhenUse] 자신의 [ChargeRouge] 횟수가 10 이상이면, [ChargeRouge] 횟수를 10 소모하여 코인 위력 +1, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[WhenUse] 자신의 [ChargeRouge] 횟수 5 증가\n[WinDuel] 자신의 [ChargeRouge] 횟수 5 증가",
+          "flavor": "일 처리를 누가 이렇게 한 거죠?",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Binding] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeRouge] 횟수가 10 이상이면, [ChargeRouge] 횟수를 10 소모하여 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "아아, 르루주 여러분! 브랜딩 방향 공지합니다.",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] 자신을 제외한 모든 아군의 [ChargeRouge] 횟수 10 증가",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "리브랜딩",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] 이번 턴 종료 시 살아 있는 르루주 고위 스태프를 모두 처치하고, 처치한 스태프 1명당 [RougeManagerInterior] 1 얻음\n- 해당 스태프의 남은 현재 체력 25%당 1 (최대 4) 추가로 얻음\n[EndBattle] 다음 턴에 르루주 고위 스태프 3명 소환",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -27,6 +27,22 @@
     {
       "id": "dui_skin_name_1",
       "content": "다크"
+    },
+    {
+      "id": "ui_skin_mode_name_0",
+      "content": "기본"
+    },
+    {
+      "id": "ui_skin_mode_name_1",
+      "content": "다크"
+    },
+    {
+      "id": "dui_skin_name_10001",
+      "content": "도상구축 Beta - UI 스킨"
+    },
+    {
+      "id": "localize_dui_select_popup_not_possessed",
+      "content": "미보유"
     }
   ]
 }

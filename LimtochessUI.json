@@ -501,6 +501,14 @@
       "content": "조각"
     },
     {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "조각 +{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "범용 조각 +{0}"
+    },
+    {
       "id": "limtochess_packselect_toggle_syncup",
       "content": "동기화"
     },
@@ -547,6 +555,26 @@
     {
       "id": "limtochess_packselect_summary_fragment_generic",
       "content": "{0} 범용 조각 +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "{0} 조각 +{1} ({2}/{3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "{0} 조각 +{1} → 동기화 {2}단계 ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "{0} 조각 +{1} → 동기화 {2}단계"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "{0} 조각 +{1} → 동기화 {2}단계 · 범용 조각 +{3}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "{0} 조각 +{1} (보관 {2}개)"
     },
     {
       "id": "limtochess_packselect_summary_none",
@@ -903,10 +931,6 @@
     {
       "id": "limtochess_map_extra_roll_warning",
       "content": "초과 굴림 시, 도상 왜곡"
-    },
-    {
-      "id": "limtochess_map_elite_conversion_warning",
-      "content": "(※ 초과 굴림 3번째부터 이번 도상의 남은 일반 전투가 모두 정예 전투로 바뀝니다.)"
     },
     {
       "id": "limtochess_map_unreachable_room",
@@ -1938,7 +1962,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "제 {0}도상 전투가 {1}의 적으로 바뀜"
+      "content": "제 {0}도상 추가"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -2007,6 +2031,10 @@
     {
       "id": "limtochess_event_boss_name_blackcloud",
       "content": "흑운회"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "르루주 브랜드 디렉터"
     },
     {
       "id": "limtochess_event_skip_text",
@@ -2433,6 +2461,10 @@
       "content": " · 소속 {0}"
     },
     {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L사"
+    },
+    {
       "id": "limtochess_start_topcost_block_hint",
       "content": " · 코스트 {0} 인격은 {1}명까지"
     },
@@ -2771,6 +2803,14 @@
     {
       "id": "limtochess_confirm_ego_swap_desc",
       "content": "{0}의 E.G.O를 교체하시겠습니까?"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "인격 교체"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "{0}의 인격을 교체하시겠습니까?"
     },
     {
       "id": "limtochess_notice_reroll_charged",
@@ -4093,12 +4133,384 @@
       "content": "[권장 속성 : 참격·오만]"
     },
     {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[권장 속성 : 참격·탐식]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "머무르면 부위 선택"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "부위 선택 중"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "부위 선택 닫는 중"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "닫기"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "클리어"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "보스"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "편성"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "완성"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "구축"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "고난"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "제 1도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "제 2도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "제 3도상 보스 전투 {0}회 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "제 4도상 보스 전투 {0}회 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "제 5도상 보스 전투 {0}회 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "정예 전투 누적 {0}회 승리"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "도상 보스 전투 누적 {0}회 승리"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "최종 보스 쥰 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "선택지에서 \"어딘가에서 나는 음악소리였다. 흥겨운 박자다.\" 선택으로 등장한 최종 보스 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "선택지에서 \"어두워진 주변이다. 단말기를 꺼내 시간을 살펴보자.\" 선택으로 등장한 최종 보스 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "선택지에서 \"무언가가 짖고 있는 소리였다.\" 선택으로 등장한 최종 보스 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "선택지에서 \"구름을 벤다.\" 선택으로 등장한 최종 보스 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "선택지에서 \"자장가가 들리는 쪽으로 따라간다.\" 선택으로 등장한 최종 보스 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "화상 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "출혈 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "진동 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "파열 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "침잠 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "호흡 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "충전 키워드 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "참격 스킬을 둘 이상 보유한 인격 8명을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "관통 스킬을 둘 이상 보유한 인격 8명을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "타격 스킬을 둘 이상 보유한 인격 8명을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "H사 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "거미집 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "검계 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "시지프 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "라만차랜드 소속 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "엄지 소속 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "검지 소속 인격 3명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "중지 소속 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "약지 소속 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "새벽 사무소 소속 인격 3명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "쐐기 사무소 소속 인격 3명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "자동 편성으로 시작한 판으로 제 5도상 보스 전투 클리어 {0}회"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "직접 편성에서 3코스트 이하 인격만 편성하고 시작하여 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "권장 구축력보다 낮은 구축력으로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "구축력 800 이상으로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "구축력 1,200 이상으로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "구축력 1,500 이상으로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "동기화 4단계 인격 4명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "동기화 4단계 인격 6명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "동기화 4단계 인격 7명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "동기화 4단계 인격 8명 이상을 편성한 채로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "이상의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "파우스트의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "돈키호테의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "료슈의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "뫼르소의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "홍루의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "히스클리프의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "이스마엘의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "로쟈의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "싱클레어의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "오티스의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "그레고르의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "고난을 얻은 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "제 5도상의 도상 왜곡을 얻은 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "고난과 제 5도상의 도상 왜곡을 얻은 상태로 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "재도전 없이 제 5도상 보스 전투까지 클리어"
+    },
+    {
       "id": "limtochess_pass_level_up_popup_title",
       "content": "패스 레벨 상승"
     },
     {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "도상구축 패스"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "합"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "합 {0}%"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "합 예상"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "일방"
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "자동"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "업적"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "{0} {1}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "재도전 기회"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "현재 편성 중"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "SKIP"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "새로고침 확률"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "카드를 새로고침하면 아래 확률로 인격 · E.G.O가 등장합니다.\n등장 확률은 소수점 3번째 자리에서 버림한 수치이며, 실제 합산 확률은 100%에 맞추어 적용됩니다."
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "확률"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ 고난은 이번 도상구축의 모든 전투에 적용됩니다."
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "LEVEL UP"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "Lv +{0}"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "E.G.O 등급"
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "인격 코스트"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "#{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "재시도"
     }
   ]
 }

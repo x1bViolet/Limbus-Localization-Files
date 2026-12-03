@@ -2103,6 +2103,10 @@
     {
       "id": "limtochess_entrance_coming_soon",
       "content": "준비 중입니다."
+    },
+    {
+      "id": "unitinfo_synergy_member_ego_required_level",
+      "content": "{0} - 환상 해석 {1}단계"
     }
   ]
 }
