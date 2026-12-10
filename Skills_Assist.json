@@ -141,7 +141,7 @@
                   "desc": "[OnSucceedAttackHead] 次のターンに[AttackUp]1を得る"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Binding]3を付与"
+                  "desc": "[OnSucceedAttack] 次のターンに[Binding]3を付与"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] このコインを再使用(最大2回)"

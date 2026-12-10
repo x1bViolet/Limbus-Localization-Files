@@ -71,7 +71,7 @@
                   "desc": "[OnSucceedAttack] [Burst]8を付与"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 次のターンに[BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
                 }
               ]
             }
@@ -163,7 +163,7 @@
                   "desc": "[OnSucceedAttack] [Burst]回数が1増加"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 次のターンに[BurstPoison]を付与 (スキルごとに1回)"
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与 (スキルごとに1回)"
                 }
               ]
             },
@@ -237,7 +237,7 @@
         {
           "level": 1,
           "name": "巳伸長腕",
-          "desc": "[WhenUse] 自分の[Breath]威力と、対象の[Burst]威力の合計8につきコイン威力 +1 (最大3)\n[BeforeAttack] 自分に[SnakeStance]があれば、攻撃加重値が2増加\n- [WideAreaRampage]スキルになる\n- 同じ対象を攻撃した場合、対象の[Burst]回数が2以下なら[Burst]回数が1増加、[BurstPoison]を1消耗\n[WinDuel] 全対象の[Burst]回数が1増加",
+          "desc": "[WhenUse] 自分の[Breath]威力と、対象の[Burst]威力の合計8につきコイン威力 +1 (最大3)\n[BeforeAttack] 自分に[SnakeStance]があれば、攻撃加重値が2増加\n- [WideAreaRampage]スキルになる\n- 同じ対象を攻撃した場合、対象の[Burst]回数が1以下なら[Burst]回数が1増加、[BurstPoison]を1消耗\n[WinDuel] 全対象の[Burst]回数が1増加",
           "coinlist": [
             {
               "coindescs": [
@@ -287,13 +287,13 @@
                   "desc": "自分に[SnakeStance]があれば、ダメージ量 +100%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 自分の[SnakeStance]1につき、[BurstPoison]を5消耗 (1ターンにつき1回)"
+                  "desc": "[OnSucceedAttack] 自分に[SnakeStance]があれば、[BurstPoison]を5消耗"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Burst]10を付与"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 次のターンに[BurstPoison]を付与"
+                  "desc": "[OnSucceedAttack] [BurstPoison]を付与"
                 }
               ]
             }

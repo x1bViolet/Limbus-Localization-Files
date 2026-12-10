@@ -2607,7 +2607,7 @@
     {
       "id": 1021402,
       "name": "紙片で伝達された指令",
-      "desc": "ターン開始時\n- 自分の[BlessingOfIndexPrescriptAlly]数値によって[IndexPrescriptFaust_0] / [IndexPrescriptFaust_1] / [IndexPrescriptFaust_2] / [IndexPrescriptFaust_3]を得る\n- ランダムな敵1名へ[IndexPrescriptTargetToEnemy]を付与 (集中戦闘なら部位に付与)\n- 操作スロットにある自分の基本攻撃スキルに[IndexPrescriptTargetMarkToEnemy]を付与 (スロットごとに1つ、最大2つ付与)\n· [BlessingOfIndexPrescriptAlly]が6以上なら、スキル3に優先して付与\n- 混乱・行動不能[TabExplain]・パニック・E.G.O侵蝕状態なら、上記の全効果と[IndexPrescript_Base]遂行成否が適用されない",
+      "desc": "ターン開始時\n- 自分の[BlessingOfIndexPrescriptAlly]数値によって[IndexPrescriptFaust_0] / [IndexPrescriptFaust_1] / [IndexPrescriptFaust_2] / [IndexPrescriptFaust_3]を得る\n- ランダムな敵1名へ[IndexPrescriptTargetToEnemy]を付与 (集中戦闘なら部位に付与)\n- 操作スロットにある自分の基本攻撃スキルに[IndexPrescriptTargetMarkToEnemy]を付与 (スロットごとに1つ、最大2つ付与)\n・ [BlessingOfIndexPrescriptAlly]が6以上なら、スキル3に優先して付与\n- 混乱・行動不能[TabExplain]・パニック・E.G.O侵蝕状態なら、上記の全効果と[IndexPrescript_Base]遂行成否が適用されない",
       "summary": "指令を得る\nランダムな敵に指令対象を付与\n自分のランダムな基本攻撃スキルに指令の印を付与"
     },
     {
@@ -2631,7 +2631,7 @@
     {
       "id": 1031402,
       "name": "端末機で伝達された指令",
-      "desc": "ターン開始時\n- 自分の[UnlockBuff_Base]段階によって[IndexPrescriptDon_0] / [IndexPrescriptDon_1] / [IndexPrescriptDon_2] / [IndexPrescriptDon_3]を得る\n- ランダムな敵1名へ[IndexPrescriptTargetToEnemy]を付与 (集中戦闘なら部位に付与)\n- 操作スロットにある自分の基本攻撃スキルに[IndexPrescriptTargetMarkToEnemy]を付与 (スロットごとに1つ、最大2つ付与)\n· [UnlockBuffAlly_2]以上なら、スキル3に優先して付与\n- 混乱・行動不能[TabExplain]・パニック・E.G.O侵蝕状態なら、上記の全効果と[IndexPrescript_Base_2nd]遂行成否が適用されない\n\nターン開始時に[UnlockBuffAlly_3]なら、[Blandishment_Shin]を得る",
+      "desc": "ターン開始時\n- 自分の[UnlockBuff_Base]段階によって[IndexPrescriptDon_0] / [IndexPrescriptDon_1] / [IndexPrescriptDon_2] / [IndexPrescriptDon_3]を得る\n- ランダムな敵1名へ[IndexPrescriptTargetToEnemy]を付与 (集中戦闘なら部位に付与)\n- 操作スロットにある自分の基本攻撃スキルに[IndexPrescriptTargetMarkToEnemy]を付与 (スロットごとに1つ、最大2つ付与)\n・ [UnlockBuffAlly_2]以上なら、スキル3に優先して付与\n- 混乱・行動不能[TabExplain]・パニック・E.G.O侵蝕状態なら、上記の全効果と[IndexPrescript_Base_2nd]遂行成否が適用されない\n\nターン開始時に[UnlockBuffAlly_3]なら、[Blandishment_Shin]を得る",
       "summary": "指令を得る\nランダムな敵に指令対象を付与\n自分のランダムな基本攻撃スキルに指令の印を付与"
     },
     {
@@ -2720,7 +2720,7 @@
     {
       "id": 1011502,
       "name": "端末機で伝達された指令",
-      "desc": "ターン開始時、\n- 自分の[UnlockBuff_Base]段階によって[IndexPrescriptYi_0] / [IndexPrescriptYi_1] / [IndexPrescriptYi_2] / [IndexPrescriptYi_3]を得る\n- ランダムな敵1名へ[IndexPrescriptTargetToEnemy]を付与 (集中戦闘なら部位に付与)\n- 操作スロットにある自分の基本攻撃スキルに[IndexPrescriptTargetMarkToEnemy]を付与 (スロットごとに1つ、最大2つ付与)\n· [UnlockBuffAlly_2]以上なら、スキル3に優先して付与 (強化されたスキル優先)\n- 混乱・行動不能[TabExplain]・パニック・E.G.O侵蝕状態なら、上記の全効果と[IndexPrescript_Base_2nd]遂行成否が適用されない",
+      "desc": "ターン開始時、\n- 自分の[UnlockBuff_Base]段階によって[IndexPrescriptYi_0] / [IndexPrescriptYi_1] / [IndexPrescriptYi_2] / [IndexPrescriptYi_3]を得る\n- ランダムな敵1名へ[IndexPrescriptTargetToEnemy]を付与 (集中戦闘なら部位に付与)\n- 操作スロットにある自分の基本攻撃スキルに[IndexPrescriptTargetMarkToEnemy]を付与 (スロットごとに1つ、最大2つ付与)\n・ [UnlockBuffAlly_2]以上なら、スキル3に優先して付与 (強化されたスキル優先)\n- 混乱・行動不能[TabExplain]・パニック・E.G.O侵蝕状態なら、上記の全効果と[IndexPrescript_Base_2nd]遂行成否が適用されない",
       "summary": "指令遂行時、精神力を回復して指令の加護を得る\n指令失敗時、カルマを得る"
     },
     {
@@ -3471,7 +3471,7 @@
     {
       "id": 1111605,
       "name": "夜明けの楔",
-      "desc": "味方の夜明事務所[TabExplain]代表グレゴール人格が「明け方」スキル使用時、以下の効果を適用\n- [ComboSkill] : 楔事務所代表ウーティス\n· [WhenUse] ダメージ量 +30%\n· [WhenUse] 味方の楔事務所代表ウーティス人格の[ComboWedgeDawn]が1増加\n\nターン開始時、自分が保有する[ComboWedgeDawn]の数値に応じて、基本スキル1つを以下のスキルのいずれかに変更\n- [ComboWedgeDawn]が4なら「…総員、激突用意。」\n- [ComboWedgeDawn]が5なら「夜明けの後に貫き来る楔」\n(最左端のスロットの下のスキルを優先して変更。変更後のスキルを既に保有している場合、新たに変更せず、そのスキルを数値に応じたスキルに置き換える)",
+      "desc": "味方の夜明事務所[TabExplain]代表グレゴール人格が「明け方」スキル使用時、以下の効果を適用\n- [ComboSkill] : 楔事務所代表ウーティス\n・ [WhenUse] ダメージ量 +30%\n・ [WhenUse] 味方の楔事務所代表ウーティス人格の[ComboWedgeDawn]が1増加\n\nターン開始時、自分が保有する[ComboWedgeDawn]の数値に応じて、基本スキル1つを以下のスキルのいずれかに変更\n- [ComboWedgeDawn]が4なら「…総員、激突用意。」\n- [ComboWedgeDawn]が5なら「夜明けの後に貫き来る楔」\n(最左端のスロットの下のスキルを優先して変更。変更後のスキルを既に保有している場合、新たに変更せず、そのスキルを数値に応じたスキルに置き換える)",
       "summary": "夜明事務所[TabExplain]代表グレゴールの「明け方」スキルを強化"
     },
     {
@@ -3501,7 +3501,7 @@
     {
       "id": 1031604,
       "name": "夜明けに背を預け合って",
-      "desc": "味方の<noparse>夜明事務所</noparse>フィクサーファウスト人格が「正午の解体」スキル使用時、該当スキルの1コイン目が以下の効果を得る (ターンにつき1回)\n- [ComboSkill] : <noparse>楔事務所</noparse>フィクサードンキホーテ\n· [OnSucceedAttack] [Combustion]2を付与、[Combustion]回数が2増加\n· [OnSucceedAttack] [Vibration]2を付与\n· [OnSucceedAttack] [WedgeMarkYellow]1を付与\n· [OnSucceedAttack] 味方の<noparse>楔事務所</noparse>代表ウーティス人格の[ComboWedgeDawn]が1増加",
+      "desc": "味方の<noparse>夜明事務所</noparse>フィクサーファウスト人格が「正午の解体」スキル使用時、該当スキルの1コイン目が以下の効果を得る (ターンにつき1回)\n- [ComboSkill] : <noparse>楔事務所</noparse>フィクサードンキホーテ\n・ [OnSucceedAttack] [Combustion]2を付与、[Combustion]回数が2増加\n・ [OnSucceedAttack] [Vibration]2を付与\n・ [OnSucceedAttack] [WedgeMarkYellow]1を付与\n・ [OnSucceedAttack] 味方の<noparse>楔事務所</noparse>代表ウーティス人格の[ComboWedgeDawn]が1増加",
       "summary": "「連」発動時、「正午の解体」の1コイン目的中時に[Combustion]、[Vibration]、[WedgeMarkYellow]を付与、[Combustion]回数が増加、ウーティスの[ComboWedgeDawn]が増加"
     },
     {
@@ -3539,7 +3539,7 @@
     {
       "id": 1101704,
       "name": "夜明けに背を預け合って",
-      "desc": "味方の<noparse>夜明事務所</noparse>フィクサーファウスト人格が「正午の解体」スキル使用時、該当スキルの2コイン目が以下の効果を得る (ターンにつき1回)\n- [ComboSkill] : <noparse>楔事務所</noparse>フィクサーシンクレア\n· [OnSucceedAttack] [Combustion]2を付与、[Combustion]回数が2増加\n· [OnSucceedAttack] [Vibration]2を付与\n· [OnSucceedAttack] [WedgeMarkGreen]1を付与\n· [OnSucceedAttack] 味方の<noparse>楔事務所</noparse>代表ウーティス人格の[ComboWedgeDawn]が1増加",
+      "desc": "味方の<noparse>夜明事務所</noparse>フィクサーファウスト人格が「正午の解体」スキル使用時、該当スキルの2コイン目が以下の効果を得る (ターンにつき1回)\n- [ComboSkill] : <noparse>楔事務所</noparse>フィクサーシンクレア\n・ [OnSucceedAttack] [Combustion]2を付与、[Combustion]回数が2増加\n・ [OnSucceedAttack] [Vibration]2を付与\n・ [OnSucceedAttack] [WedgeMarkGreen]1を付与\n・ [OnSucceedAttack] 味方の<noparse>楔事務所</noparse>代表ウーティス人格の[ComboWedgeDawn]が1増加",
       "summary": "「連」発動時、「正午の解体」の2コイン目的中時に[Combustion]、[Vibration]、[WedgeMarkGreen]を付与、[Combustion]回数が増加、ウーティスの[ComboWedgeDawn]が増加"
     },
     {
@@ -3599,6 +3599,41 @@
       "id": 1121721,
       "name": "重ね縫い",
       "desc": "戦闘開始時、現体力の比率が最も低い味方1名に[RougeGregAutoHeal]1を付与"
+    },
+    {
+      "id": 1051601,
+      "name": "黒獣化【巳】/ 巳 筆頭",
+      "desc": "自分を含む味方が対象の[BurstPoison]を減少させた分だけ[SnakeHeatMeursault]を得る\n戦闘終了時、自分の[Breath]回数だけ[SnakeHeatMeursault]を得る (最大3)\n\n自分の[SnakeStance]につき、ダメージ量 +5% (最大15%)\n対象に[BurstPoison]があるなら、ダメージ量 +5%"
+    },
+    {
+      "id": 1051602,
+      "name": "暗林出牙",
+      "desc": "鴻園の君主 ホンルと[HeishouCombo]発動時、鴻園の君主 ホンルが[HeishouComboCountHonglu]によって下記効果を得る\n- 基本スキルの最終威力 +2\n- <H社>所属の味方人格へ[HeishouCombo]を命令したなら、当該人格に[AttackDmgUp]2を付与\n- <H社>所属の味方人格が待機解除または復帰したなら、当該人格に[AttackDmgUp]2を付与\n\n待機解除または復帰で出場したターンに[SnakeStance]3, [Breath]回数3を得る"
+    },
+    {
+      "id": 1051621,
+      "name": "擒賊擒王",
+      "desc": "戦闘開始時、編成順が最も早い味方人格1名の[Breath]回数が2増加"
+    },
+    {
+      "id": 1101801,
+      "name": "酔手の教え",
+      "desc": "戦闘開始時、自分と、自分を除く編成順が最も早い<H社>所属の味方人格(最大共鳴数)名へ[SamjaeGeombeop]を付与 (最大8名)\n\n戦闘開始時、全ての敵へ[Paju]を付与 (集中戦闘の場合、部位で判定)"
+    },
+    {
+      "id": 1101802,
+      "name": "古うてきつい濁酒に…澄んだ真髄が浮かぶんじゃろう。",
+      "desc": "ターン開始時、自分に[DrunkAwakeningAlly]がなく、自分の[SipOfAlcoholAlly]が8以上なら、[SipOfAlcoholAlly]を8消耗して[DrunkAwakeningAlly]を得る\n\n待機解除または復帰で出場したターンに[SipOfAlcoholAlly]4を得る\n\n鴻園の君主 ホンルの「黒獣君主」パッシブで一方攻撃命令を受けるとき、<黒獣>または<ジア家>とみなす"
+    },
+    {
+      "id": 1101811,
+      "name": "酔手の教え",
+      "desc": "戦闘開始時、自分と、自分を除く編成順が最も早い<H社>所属の味方人格(1 + 最大共鳴数)名へ[SamjaeGeombeop]を付与 (最大8名)\n\n戦闘開始時、全ての敵へ[Paju]を付与 (集中戦闘の場合、部位で判定)"
+    },
+    {
+      "id": 1101821,
+      "name": "泥酔修行",
+      "desc": "編成順が最も早い味方人格1名の、[Burst]威力または[Burst]回数を付与する基本攻撃スキルによるダメージ量 +(当該味方の失った体力の比率÷2)% (最大20%、小数点切り捨て)"
     }
   ]
 }

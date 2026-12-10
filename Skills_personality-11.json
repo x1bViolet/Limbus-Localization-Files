@@ -2765,7 +2765,7 @@
         {
           "level": 3,
           "name": "腹をかっ開いてやる",
-          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計6につき、コイン威力 +1 (最大2)\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
+          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計6につき、コイン威力 +1 (最大2)\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
           "coinlist": [
             {
               "coindescs": [
@@ -2798,7 +2798,7 @@
         {
           "level": 4,
           "name": "腹をかっ開いてやる",
-          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計6につき、コイン威力 +1 (最大2)\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n<style=\"highlight\">[WhenUse] 自分に[ReinforcedTattooSpiderOutis]があるなら、このスキルのコイン的中時に[Laceration]威力1を付与</style>\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
+          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計6につき、コイン威力 +1 (最大2)\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n<style=\"highlight\">[WhenUse] 自分に[ReinforcedTattooSpiderOutis]があるなら、このスキルのコイン的中時に[Laceration]威力1を付与</style>\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
           "coinlist": [
             {
               "coindescs": [
@@ -2836,7 +2836,7 @@
         {
           "level": 3,
           "name": "ナイフキル [レーヴァテイン]",
-          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計が4以上なら、最終威力 +1\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n[WhenUse] 次のターンにこのスロットが[Aggro]5を得る\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
+          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計が4以上なら、最終威力 +1\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n[WhenUse] 次のターンにこのスロットが[Aggro]5を得る\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
           "coinlist": [
             {
               "coindescs": [
@@ -2893,7 +2893,7 @@
         {
           "level": 4,
           "name": "ナイフキル [レーヴァテイン]",
-          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計が4以上なら、最終威力 +1\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n[WhenUse] 次のターンにこのスロットが[Aggro]5を得る\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
+          "desc": "[MiddleFatherSwordFourOutis]専用スキル\n対象の[Combustion]と[Laceration]の合計が4以上なら、最終威力 +1\n[WhenUse] (最も高い共鳴数 ÷ 2)だけ、このスキルの攻撃レベルが増加 (最大3, 小数点切り捨て)\n[WhenUse] 次のターンにこのスロットが[Aggro]5を得る\n[BeforeAttack] このスキルのコイン数だけ、[Combustion]を得る\n[EndSkill] 自分の精神力が5減少",
           "coinlist": [
             {
               "coindescs": [
@@ -3086,7 +3086,7 @@
         {
           "level": 1,
           "name": "ラッピングを剥がしてみるか",
-          "desc": "このスキルは外部効果で再使用できない\n[EndSkill] 現在の剣の状態を次の状態へ変更する",
+          "desc": "このスキルは外部効果で再使用できない\n[EndSkill] 現在の剣の状態を次の状態へ変更する",
           "coinlist": [
             {
               "coindescs": [

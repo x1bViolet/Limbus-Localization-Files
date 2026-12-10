@@ -1122,7 +1122,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [CondensedBloodRefraction]2を付与"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [CondensedBloodRefraction]回数が2増加"
                 }
               ]
             },
@@ -1161,28 +1161,28 @@
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]回数が5増加"
+                  "desc": "[OnSucceedAttack] [Burst]回数が2増加"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
                 }
               ]
             },
             {
               "coindescs": [
                 {
-                  "desc": "[OnSucceedAttack] [Burst]3を付与"
+                  "desc": "[OnSucceedAttack] [Burst]1を付与"
                 }
               ]
             }

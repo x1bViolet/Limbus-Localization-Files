@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "ここは断じて通さん…！",
-          "desc": "[Vibration]威力が最も低い敵をターゲティングする\n[WhenUse] 対象に[Vibration]が無ければ、基本威力 -5\n[BeforeAttack] 対象に[Vibration]が無ければ、ダメージ量が90%減少\n[DefeatDuel] 基本威力が4減少\n[DefeatDuel] このスキルのダメージによって対象が混乱しない",
+          "desc": "[Vibration]威力が最も低い敵をターゲティングする\n[WhenUse] 対象に[Vibration]が無ければ、基本威力 -5\n[WhenUse] 対象の[Vibration]2につき、基本威力 +1 (最大5)\n[BeforeAttack] 対象に[Vibration]が無ければ、ダメージ量が90%減少\n[DefeatDuel] 基本威力が4減少\n[DefeatDuel] このスキルのダメージによって対象が混乱しない",
           "coinlist": [
             {
               "coindescs": [

@@ -102,7 +102,7 @@
     },
     {
       "id": "railway_dungeon_end_date_until",
-      "content": "~ <font=\"ExcelsiorSans SDF\">{0}</font>"
+      "content": "～ <font=\"ExcelsiorSans SDF\">{0}</font>"
     }
   ]
 }

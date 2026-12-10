@@ -138,7 +138,7 @@
     {
       "id": 956903,
       "name": "壊れた鱗",
-      "desc": "逆鱗部位が破壊されるとき、「震怒」パッシブが発動しない。\n逆鱗部位が破壊されている間、全部位が[AttackUp]3, [DefenseDown]6を得る"
+      "desc": "逆鱗部位が破壊されると、「震怒」パッシブが発動せず、全部位が[DefenseDown]6を得る\n逆鱗部位が破壊されている間、ターン開始時に全部位が[AttackUp]3, [DefenseDown]6を得る"
     },
     {
       "id": 956904,
@@ -148,7 +148,7 @@
     {
       "id": 956907,
       "name": "梅花満開",
-      "desc": "ステージ開始時、[YesdragonSelfRefraction]3を得る\nターン終了時、次のターンに[YesdragonSelfRefraction]1を得る\n「震怒」パッシブが発動するたびに得る[YesdragonSelfRefraction]が1ずつ増加\n- 逆鱗部位が破壊されると、追加数値が初期化される"
+      "desc": "ステージ開始時、[YesdragonSelfRefraction]3を得る\nターン終了時、次のターンに[YesdragonSelfRefraction]1を得る\n「震怒」パッシブが発動するたびに得る[YesdragonSelfRefraction]が1ずつ増加\n- 逆鱗部位が再生すると、追加数値が初期化される"
     },
     {
       "id": 956908,
@@ -183,7 +183,7 @@
     {
       "id": 957101,
       "name": "物帰原主",
-      "desc": "応龍の「落[TabExplain]雷」スキルに被ダメージ時に即死し、応龍に[YesdragonSelfRefraction]1を付与"
+      "desc": "応龍のスキル「落雷」で被撃時、即死し、応龍に[YesdragonSelfRefraction]1を付与"
     },
     {
       "id": 955101,
@@ -257,7 +257,7 @@
     {
       "id": 955601,
       "name": "おにごっこ始めるよ",
-      "desc": "ターン開始時、[TagGameBuff]がないなら自分を除くレベルが最も低い味方1/2/3名が3ターンの間、[TagGameBuff]になる (この効果発動回数によって人員数が増加する)\n\n<color=#ff9000><mark=#ff000040><b><u>[TagGameBuff]が生きている状態で[TagGameBuff]が終わったなら</u></b></mark></color>、下記の効果が発動\n- 全囚人がそれぞれ体力最大値の40%だけ固定体力ダメージを受ける\n- 侵蝕/パニックになれるランダムな囚人1名の精神力が-45に強制的に変更される\n\n[TagGameBuff]が囚人によって死亡したなら、倒した囚人はこの戦闘の間[ResultEnhancement]1を得る (この効果は累積する)"
+      "desc": "ターン開始時、[TagGameBuff]がないなら自分を除くレベルが最も低い味方1/2/3名が3ターンの間、[TagGameBuff]になる (この効果発動回数によって人員数が増加する)\n\n<color=#ff9000><mark=#ff000040><b><u>[TagGameBuff]が生きている状態で[TagGameBuff]が終わったなら</u></b></mark></color>、下記の効果が発動\n- 全囚人がそれぞれ体力最大値の40%だけ固定体力ダメージを受ける\n- 侵蝕/パニックになれるランダムな囚人1名の精神力が-45に強制的に変更される\n\n[TagGameBuff]が囚人によって死亡したなら、倒した囚人はこの戦闘の間[ResultEnhancement]1を得る (スキルにつき1回、この効果は累積する)"
     },
     {
       "id": 955602,
