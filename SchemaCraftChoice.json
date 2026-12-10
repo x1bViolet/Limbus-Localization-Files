@@ -97,6 +97,10 @@
       "content": "Take the hide of... something. Wandering these streets, there may come a time when looking human isn't such a good idea."
     },
     {
+      "id": "schemacraft_choice_5_option_c",
+      "content": "Maybe we'll find an outfit that'll fit one of us like a glove. Dig through the pile of laundry and try to fish something out."
+    },
+    {
       "id": "schemacraft_choice_5_skip",
       "content": "Take nothing. What I'm wearing will do."
     },
@@ -295,6 +299,10 @@
     {
       "id": "schemacraft_ending_leruse_7",
       "content": "I would be lying if I said the sensation of metaphorically tearing through my head made for an enjoyable experience. But I have a feeling that this is training for the days to come—for the future.\nWith that, this round of Schemacrafting training came to an end.\nUntil next time, if there is one."
+    },
+    {
+      "id": "schemacraft_choice_7_option_c",
+      "content": "Look toward the shadow of a figure standing beyond the veil of light."
     }
   ]
 }

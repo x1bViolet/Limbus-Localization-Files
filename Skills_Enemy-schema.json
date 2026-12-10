@@ -674,6 +674,21 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Assemble",
+          "desc": "[StartBattle] Summon 2 allies next turn (once per turn)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
