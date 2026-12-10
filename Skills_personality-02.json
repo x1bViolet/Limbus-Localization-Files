@@ -1353,7 +1353,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "[WhenUse] 대상의 [Burst]이 6 이상이면, 코인 위력 +1",
           "coinlist": [
             {
@@ -1374,7 +1374,7 @@
         },
         {
           "level": 2,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "[WhenUse] 대상의 [Burst]이 <style=\"highlight\">4</style> 이상이면, 코인 위력 +1\n<style=\"highlight\">[WinDuel] [Burst] 횟수 1 증가</style>",
           "coinlist": [
             {
@@ -1398,7 +1398,7 @@
         },
         {
           "level": 4,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "<style=\"highlight\">자신의 속도가 대상보다 3 이상 높으면, 코인 위력 +1</style>\n[WhenUse] 대상의 [Burst]이 4 이상이면, 코인 위력 +1\n[WinDuel] [Burst] 횟수 1 증가",
           "coinlist": [
             {
@@ -1627,7 +1627,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "흑수 묘 오의 - 운해현현",
+          "name": "흑수 묘 오의 - 운해현현[雲解顯現]",
           "desc": "자신의 속도가 대상보다 빠르면, (대상과의 속도 차이 x 대상의 [Burst] 위력)%만큼 피해량이 증가 (최대 50%)\n자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1\n[WhenUse] 대상의 [Burst]이 15 이상이면, 코인 위력 +1\n[WhenUse] 자신의 속도가 10 이상이면 [Breath]을 20 얻고, 자신의 [Breath] 횟수가 4 미만이면, [Breath] 횟수를 최대 4 까지 얻음\n[WhenUse] [LegStrength] 3 얻음\n[WinDuel] [Burst] 횟수 2 증가\n[EndSkill] [EnhanceZilu] 10 소모",
           "coinlist": [
             {
@@ -1670,7 +1670,7 @@
         },
         {
           "level": 4,
-          "name": "흑수 묘 오의 - 운해현현",
+          "name": "흑수 묘 오의 - 운해현현[雲解顯現]",
           "desc": "자신의 속도가 대상보다 빠르면, (대상과의 속도 차이 x 대상의 [Burst] 위력)%만큼 피해량이 증가 (최대 50%)\n<style=\"highlight\">자신의 속도가 대상보다 높을수록 코인 위력 +1 (속도 차이 2 당 코인 위력 +1. 최대 2)</style>\n<style=\"highlight\">[WhenUse] 대상의 [Burst] 10 당, 코인 위력 +1 (최대 2)</style>\n[WhenUse] 자신의 속도가 10 이상이면 [Breath]을 20 얻고, 자신의 [Breath] 횟수가 4 미만이면, [Breath] 횟수를 최대 4 까지 얻음\n[WhenUse] [LegStrength] 3 얻음\n[WinDuel] [Burst] 횟수 2 증가\n[EndSkill] [EnhanceZilu] 10 소모",
           "coinlist": [
             {
@@ -1721,7 +1721,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "초속호위",
+          "name": "초속호위[超速護衛]",
           "desc": "[CanDuelGuard]\n[SupportProtect] 전용 스킬\n[BeforeUse] [EnhanceZilu]가 10 이상이면, '흑수 묘 오의 - 운해현현'으로 발동됨\n[WhenUse] 자신이 이번 전투에서 잃은 체력 누적 10% 당, 이 스킬의 방어 레벨 +1 (최대 6. 발동 시점 최대 체력 기준)\n[WhenUse] 이 스킬 종료 시까지 피해로 인해 흐트러짐 상태가 되지 않음\n[WhenUse] [Protection] 2 얻음 (턴 당 1회)",
           "coinlist": [
             {
@@ -1735,7 +1735,7 @@
         },
         {
           "level": 4,
-          "name": "초속호위",
+          "name": "초속호위[超速護衛]",
           "desc": "[CanDuelGuard]\n[SupportProtect] 전용 스킬\n[BeforeUse] [EnhanceZilu]가 10 이상이면, '흑수 묘 오의 - 운해현현'으로 발동됨\n[WhenUse] 자신이 이번 전투에서 잃은 체력 누적 10% 당, 이 스킬의 방어 레벨 +1 (최대 6. 발동 시점 최대 체력 기준)\n[WhenUse] 이 스킬 종료 시까지 피해로 인해 흐트러짐 상태가 되지 않음\n[WhenUse] [Protection] 2 얻음 (턴 당 1회)<style=\"highlight\"></style>",
           "coinlist": [
             {

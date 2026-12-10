@@ -1,0 +1,138 @@
+{
+  "dataList": [
+    {
+      "id": 9308,
+      "name": "용 문양 놀이패",
+      "desc": "자신의 속도가 스킬 메인 타겟보다 높으면, 속도 차이 1당 해당 스킬의 피해량 +10% (최대 30%)\n\n[H사 소속 인격 전용 효과]\nH사 소속 인격이 5인 이상이면, 이번 전투 동안 발동 (대기 인원 제외)\n\n스킬 3 피해량 +(50/코인 수)% (강화 스킬 포함)\n- 오만 속성일 경우 추가로 피해량 +20%\n\n[흑수 소속 인격 전용 효과]\n필두 소속 인격 기본 스킬의 코인 위력 +1\n\n자신의 [HeishouComboCount]만큼 기본 스킬의 <noparse>기본 위력 증가</noparse>\n- 탐식 속성이거나, 스킬 3인 경우, 대신 [HeishouComboCount] 당 기본 위력 +2로 적용",
+      "simpleDesc": [
+        {
+          "abilityID": 9308,
+          "simpleDesc": "속도 차이만큼 <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93081,
+          "simpleDesc": "스킬 3 피해량, 기본 스킬 <noparse>위력 증가</noparse>"
+        },
+        {
+          "abilityID": 93082,
+          "simpleDesc": "[HeishouComboCount]만큼 <noparse>기본 위력 증가</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9309,
+      "name": "붉은 부채",
+      "desc": "부정적인 효과를 6개 이상 보유한 적에게 사용하는 스킬 피해량 +20% (집중 전투면, 부위로 판정)\n\n[가주 후보 이스마엘 전용 효과]\n부정적인 효과를 6개 이상 보유한 적에게 사용하는 기본 스킬 최종 위력 +(8/코인 수) (최소 1, 소수점 <noparse>버림</noparse>, 집중 전투면, 부위로 판정)\n\n‘적춘’ 스킬의 공격 시작 전 메인 타겟의 [Burst]이 20 이상이면, 마지막 코인 적중 시 최종 피해량의 100%만큼 메인 타겟에게 질투 피해\n\n[StartXichun] 효과로 얻는 [StartXichun]을 2배로 얻음\n\n다른 아군 인격의 스킬이 일방 공격으로 적에게 적중 시 [WaitingXichun] 1 얻음 (스킬당 1회)\n\n전투 시작시 [WaitingXichun]이 3이면, 스킬 순서상 가장 먼저 ‘적격 - 시[始]’를 무작위 대상에게 사용함 (자신이 대기해제 또는 복귀한 턴에는 발동하지 않음)\n\n턴 종료시 자신이 흐트러짐 상태면, 흐트러짐 상태를 해제하고 다음 턴 시작시, 모든 아군에게 [AttackUp] 1 부여 (전투당 1회, 강제 흐트러짐 제외)",
+      "simpleDesc": [
+        {
+          "abilityID": 9309,
+          "simpleDesc": "부정적인 효과가 많은 적에게 <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93091,
+          "simpleDesc": "기본 스킬 최종 <noparse>위력 증가</noparse>"
+        },
+        {
+          "abilityID": 93092,
+          "simpleDesc": "‘적춘’ 적중 시 질투 피해"
+        },
+        {
+          "abilityID": 93093,
+          "simpleDesc": "[StartXichun] 2배로 얻음"
+        },
+        {
+          "abilityID": 93094,
+          "simpleDesc": "[WaitingXichun] 얻음"
+        },
+        {
+          "abilityID": 93095,
+          "simpleDesc": "흐트러짐 해제, 모든 아군에게 [AttackUp] 부여"
+        }
+      ]
+    },
+    {
+      "id": 9310,
+      "name": "검은 면갑",
+      "desc": "수감자가 흐트러졌을 때, 흐트러짐 상태인 동안 물리 내성이 0.5로 적용됨 (전투당 1회, 강제 흐트러짐 제외)\n- H사 인격이면, 최대 체력의 50%만큼 회복\n- 흐트러짐 상태를 즉시 해제하는 경우, 이 효과의 발동 횟수를 차감하지 않음\n\n[흑수 - 오 필두 이상 전용 효과]\n턴 시작시 [BreakthroughHorse] 3 얻음\n\n자신의 속도가 스킬로 지정한 대상보다 높으면, ‘선봉주파’와 ‘흑풍마각월참’의 코인 위력 +2",
+      "simpleDesc": [
+        {
+          "abilityID": 9310,
+          "simpleDesc": "흐트러짐 상태인 동안 물리 내성 0.5로 적용"
+        },
+        {
+          "abilityID": 93101,
+          "simpleDesc": "[BreakthroughHorse] 얻음, 코인 <noparse>위력 증가</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9311,
+      "name": "뱀 비늘 목도리",
+      "desc": "공격 종료 시 적에게 주살 종류가 부여되어 있으면 아래 효과 적용 (턴당 2회)\n- 대상의 [Burst] 횟수 3 증가\n- 자신의 [Breath] 위력 5 얻음, [Breath] 횟수 2 증가\n\n[BurstPoison]으로 인해 적에게 [Burst] 피해 발동 시, 해당 피해만큼 질투 피해를 추가로 줌\n\n[흑수 - 사 소속 전용 효과]\n턴 시작시, 자신의 [SnakeStance]당 [CriticalDamageUp] 1 얻음\n\n흑수 - 사 로쟈의 ‘절명사난’, 흑수 - 사 그레고르의 ‘절사완철’, 흑수 - 사 필두 뫼르소의 ‘절사교살’ 또는 ‘패사절명사난’ 사용시, 메인 타겟에게 [BurstPoison] 부여\n\n[BurstPoison]이 있는 대상에게 스킬 3 사용시, 최종 위력 +(5/코인 수) (최소 1, 소수점 <noparse>버림</noparse>, 강화 스킬 포함)",
+      "simpleDesc": [
+        {
+          "abilityID": 9311,
+          "simpleDesc": "대상의 [Burst] 횟수 증가, [Breath] 얻음"
+        },
+        {
+          "abilityID": 93111,
+          "simpleDesc": "[BurstPoison] 피해만큼 질투 피해"
+        },
+        {
+          "abilityID": 93112,
+          "simpleDesc": "[CriticalDamageUp] 얻음"
+        },
+        {
+          "abilityID": 93113,
+          "simpleDesc": "[BurstPoison] 부여"
+        },
+        {
+          "abilityID": 93114,
+          "simpleDesc": "스킬 3 최종 <noparse>위력 증가</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9312,
+      "name": "맑은 술병",
+      "desc": "[Breath] 위력 또는 [Breath] 횟수를 부여 또는 획득하는 공격 스킬을 보유한 인격이 크리티컬 적중 시, 다음 턴에 [CriticalDamageUp] 1 얻음 (턴당 인격당 1회)\n- [Burst] 위력 또는 [Burst] 횟수를 부여하는 스킬이면, 대신 2 얻음\n\n[<noparse>취수야객</noparse> 싱클레어 전용 효과]\n스테이지 첫 등장시, [DrunkAwakeningAlly] 1 얻음 (전투당 1회)\n\n[SipOfAlcoholAlly]이 4 이상이면, 받는 피해량 -20%\n\n[Burst] 위력을 15 이상 보유한 적에게 사용하는 기본 공격 스킬 최종 위력 +(8/코인 수) (최소 1, 소수점 버림)",
+      "simpleDesc": [
+        {
+          "abilityID": 9312,
+          "simpleDesc": "다음 턴에 [CriticalDamageUp] 얻음"
+        },
+        {
+          "abilityID": 93121,
+          "simpleDesc": "[DrunkAwakeningAlly] 얻음"
+        },
+        {
+          "abilityID": 93122,
+          "simpleDesc": "받는 <noparse>피해량 감소</noparse>"
+        },
+        {
+          "abilityID": 93123,
+          "simpleDesc": "기본 스킬 최종 <noparse>위력 증가</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9313,
+      "name": "세븐 협회 뱃지",
+      "desc": "합 시작 시 적의 [Burst] 위력이 40/60/80 이상일 경우 해당 적의 합 위력이 1/2/3만큼 감소 (집중 전투인 경우, 부위를 기준으로 판정)\n\n[세븐 협회 소속 인격 전용 효과]\n위 효과 대신 아래 효과 적용\n- 합 시작 시 적의 [Burst] 위력이 20/30/40 이상일 경우 해당 적의 합 위력이 3/4/5만큼 감소 (집중 전투인 경우, 부위를 기준으로 판정)\n\n세븐 협회 소속 인격 편성 2/3/4인 이상이면, 이번 전투 동안 세븐 협회 소속 인격의 기본 공격 스킬에 아래 효과 발동 (대기 인원 제외)\n- 2인 이상: 물리 내성 또는 죄악 내성이 취약인 적에게 가하는 피해량 +70%\n- 3인 이상: 공격 시작 전 메인 타겟의 [Burst] 위력이 7 이상이면, 해당 스킬의 최종 위력 +2\n- 4인 이상: 공격 시작 전 메인 타겟의 [Burst] 횟수가 7 이상이면, 해당 스킬의 코인 위력 +2",
+      "simpleDesc": [
+        {
+          "abilityID": 9313,
+          "simpleDesc": "적의 <noparse>합 위력 감소</noparse>"
+        },
+        {
+          "abilityID": 93131,
+          "simpleDesc": "내성이 취약인 적에게 <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93132,
+          "simpleDesc": "최종 위력, 코인 <noparse>위력 증가</noparse>"
+        }
+      ]
+    }
+  ]
+}

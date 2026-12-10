@@ -3574,6 +3574,418 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1101801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "전선참[前旋斬]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [Breath] 2, [SipOfAlcoholAlly] 3 얻음 (턴당 1회)\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n[WhenUse] 자신의 [Breath] 횟수 1 증가",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 2 얻음"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "전선참[前旋斬]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [Breath] 2, [SipOfAlcoholAlly] 3 얻음 (턴당 1회)\n<style=\"highlight\">자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1</style>\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n[WhenUse] 자신의 [Breath] 횟수 1 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] [Burst] 횟수 1 증가</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] 피해량 +(자신의 [Breath] 위력 x 자신의 [Breath] 횟수)% (최대 10%)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 2 얻음<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "전선참[前旋斬]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [Breath] 2, [SipOfAlcoholAlly] 3 얻음 (턴당 1회)\n자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n<style=\"highlight\">[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 4당, 최종 위력 +1 (최대 3)</style>\n[WhenUse] 자신의 [Breath] 횟수 1 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 <style=\"highlight\">2</style> 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnStartCoin] 피해량 +(자신의 [Breath] 위력 x 자신의 [Breath] 횟수)% (최대 <style=\"highlight\">20%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 2 얻음<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취[取]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [SipOfAlcoholAlly] 4 얻고, 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n[WhenUse] [Breath] 2 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 1 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 1 얻음"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [SipOfAlcoholAlly]이 4 이상이면, 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "취[取]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [SipOfAlcoholAlly] 4 얻고, 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n<style=\"highlight\">자신의 속도가 대상보다 높으면, 합 위력 +(속도 차이) (최대 4)</style>\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n[WhenUse] [Breath] 2 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 1 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath] <style=\"highlight\">2</style> 얻음"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [SipOfAlcoholAlly]이 4 이상이면, 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "취[取]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [SipOfAlcoholAlly] 4 얻고, 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n자신의 속도가 대상보다 높으면, 합 위력 +(속도 차이) (최대 4)\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n<style=\"highlight\">[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합이 6 이상이면, 코인 위력 +1</style>\n[WhenUse] [Breath] 2 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 <style=\"highlight\">2</style> 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 2 얻음<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [SipOfAlcoholAlly]이 4 이상이면, 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101803,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "진진종참[眞鎭終斬]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [ResultEnhancement] 2, [SipOfAlcoholAlly] 6 얻음 (턴당 1회)\n자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1\n\n[TurnStartBattle] 모든 스킬 슬롯에서 ‘취수낭랑’이 없고, [Hoegwangbanjo]과 [DrunkAwakeningAlly]가 있으면, ‘취수낭랑’으로 변경됨 (턴당 1회, 가장 왼쪽 슬롯의 아래 스킬 우선 변경)\n[BeforeUse] [DrunkAwakeningAlly]가 있으면, ‘진 - 진진종참’으로 발동됨 (턴당 1회)\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합이 6 이상이면, 코인 위력 +1\n[WhenUse] 자신에게 [SamjaeGeombeop]이 있으면, 최종 위력 +1, 모든 코인이 [SuperCoin]이 됨\n[WhenUse] [Breath] 3 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 1 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 1 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "피해량 +30%"
+                },
+                {
+                  "desc": "[OnStartCoin] 피해량 +(자신의 [Breath] 위력 x 자신의 [Breath] 횟수)% (최대 60%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 2 얻음"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 10%만큼 오만 피해"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "진진종참[眞鎭終斬]",
+          "desc": "이 스킬이 가장 왼쪽 슬롯에서 버려지면 [ResultEnhancement] 2, [SipOfAlcoholAlly] 6 얻음 (턴당 1회)\n자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1\n\n[TurnStartBattle] 모든 스킬 슬롯에서 ‘취수낭랑’이 없고, [Hoegwangbanjo]과 [DrunkAwakeningAlly]가 있으면, ‘취수낭랑’으로 변경됨 (턴당 1회, 가장 왼쪽 슬롯의 아래 스킬 우선 변경)\n[BeforeUse] [DrunkAwakeningAlly]가 있으면, ‘진 - 진진종참’으로 발동됨 (턴당 1회)\n\n[WhenUse] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 <style=\"highlight\">6당</style>, 코인 위력 +1 <style=\"highlight\">(최대 2)</style>\n[WhenUse] 자신에게 [SamjaeGeombeop]이 있으면, 최종 위력 +1, 모든 코인이 [SuperCoin]이 됨\n[WhenUse] [Breath] 3 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 <style=\"highlight\">2</style> 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 1 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "피해량 +<style=\"highlight\">40%</style>"
+                },
+                {
+                  "desc": "[OnStartCoin] 피해량 +(자신의 [Breath] 위력 x 자신의 [Breath] 횟수)% (최대 <style=\"highlight\">100%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Breath] 2 얻음"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 <style=\"highlight\">20%</style>만큼 오만 피해"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취영보[醉影步]",
+          "desc": "[StartBattle] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n\n[OnSucceedEvade] 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n\n[OnBattleEnd] 자신의 [SamjaeGeombeop]을 소모하여, 자신의 정신력 8 회복 (턴당 1회)\n- 이 효과로 정신력 회복 시 자신의 정신력이 최대면, 다음 턴에 [SlashResultUp] 1 얻음",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "취영보[醉影步]",
+          "desc": "<style=\"highlight\">자신의 속도가 공격자보다 2 이상 높으면, 코인 위력 +1</style>\n[StartBattle] 이 스킬 슬롯의 장착하지 않은 스킬 [Discard]\n\n[OnSucceedEvade] 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n\n[OnBattleEnd] 자신의 [SamjaeGeombeop]을 소모하여, 자신의 정신력 8 회복 (턴당 1회)\n- 이 효과로 정신력 회복 시 자신의 정신력이 최대면, 다음 턴에 [SlashResultUp] 1 얻음",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101805,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "진 - 진진종참[眞-眞鎭終斬]",
+          "desc": "이 스킬은 외부 효과로 재사용할 수 없음\n\n[WhenUse] 자신의 [Breath] 위력과 모든 공격 대상의 [Burst] 위력의 합 6당, 최종 위력 +1 (최대 2)\n[WhenUse] 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 메인 타겟에게 가하는 피해량 +50% (집중 전투면, 부위로 판정)\n[WhenUse] [Breath] 4 얻음\n\n[EndSkill] [Agility], [SamjaeGeombeop], [DrunkAwakeningAlly] 전부 소모\n[EndSkill] [Hoegwangbanjo] 얻음 (전투당 1회)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] 자신에게\n- [Agility]이 있으면, 메인 타겟에게 가하는 피해량 +(자신의 [Agility] x 20)% (최대 60%)\n- [SamjaeGeombeop]이 있으면, 이 코인 최종 위력 +3\n- [DrunkAwakeningAlly]가 있으면, 공격 종료 시까지 메인 타겟의 참격 내성 +0.3",
+                  "summary": "[OnStartCoin] [Agility], [SamjaeGeombeop], [DrunkAwakeningAlly]가 있으면, 피해량, 최종 위력, 메인 타겟의 참격 내성 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 5 부여, [Burst] 횟수 3 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 10%만큼 오만 피해"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "진 - 진진종참[眞-眞鎭終斬]",
+          "desc": "이 스킬은 외부 효과로 재사용할 수 없음\n\n[WhenUse] 자신의 [Breath] 위력과 모든 공격 대상의 [Burst] 위력의 합 6당, 최종 위력 +1 (최대 <style=\"highlight\">4</style>)\n[WhenUse] 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 메인 타겟에게 가하는 피해량 +50% (집중 전투면, 부위로 판정)\n[WhenUse] [Breath] 4 얻음\n\n[EndSkill] [Agility], [SamjaeGeombeop], [DrunkAwakeningAlly] 전부 소모\n[EndSkill] [Hoegwangbanjo] 얻음 (전투당 1회)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] 자신에게\n- [Agility]이 있으면, 메인 타겟에게 가하는 피해량 +(자신의 [Agility] x <style=\"highlight\">30</style>)% (최대 60%)\n- [SamjaeGeombeop]이 있으면, 이 코인 최종 위력 +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]가 있으면, 공격 종료 시까지 메인 타겟의 참격 내성 +<style=\"highlight\">0.5</style>",
+                  "summary": "[OnStartCoin] [Agility], [SamjaeGeombeop], [DrunkAwakeningAlly]가 있으면, 피해량, 최종 위력, 메인 타겟의 참격 내성 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 5 부여, [Burst] 횟수 3 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 <style=\"highlight\">20%</style>만큼 오만 피해"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101806,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "취수낭랑[醉睡浪浪]",
+          "desc": "이 스킬은 [Discard] 효과의 대상이 되지 않음\n\n[BeforeUse] [DrunkAwakeningAlly]가 없으면, 대신 ‘진진종참’으로 변경됨\n\n[WhenUse] 합 위력 +(메인 타겟의 부정적인 효과 수/2) (최대 2)\n[WhenUse] 자신의 [Breath] 위력과 모든 공격 대상의 [Burst] 위력의 합 6당, 코인 위력 +1 (최대 3)\n[WhenUse] 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 메인 타겟에게 가하는 피해량 +20% (집중 전투면, 부위로 판정)\n[WhenUse] [Breath] 6 얻음\n[WhenUse] 다음 턴에 [Agility] 1 얻음\n\n[EndSkill] [Hoegwangbanjo], [DrunkAwakeningAlly] 전부 소모",
+          "flavor": "취수의 비기이자 절기. 이 기술을 계승받은 자는 도시에 단 2명뿐이라고 알려져 있다.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 5 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- 메인 타겟에게 가하는 피해량 +40%\n- 이 코인 최종 위력 +3\n- 공격 종료 시까지 메인 타겟의 참격 내성 +0.3"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 10%만큼 오만 피해"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Vulnerable] 1 부여"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "취수낭랑[醉睡浪浪]",
+          "desc": "이 스킬은 [Discard] 효과의 대상이 되지 않음\n\n[BeforeUse] [DrunkAwakeningAlly]가 없으면, 대신 ‘진진종참’으로 변경됨\n\n[WhenUse] 합 위력 +(<style=\"highlight\">메인 타겟의 부정적인 효과 수</style>) (최대 2)\n[WhenUse] 자신의 [Breath] 위력과 모든 공격 대상의 [Burst] 위력의 합 6당, 코인 위력 +1 (최대 <style=\"highlight\">4</style>)\n[WhenUse] 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 메인 타겟에게 가하는 피해량 +<style=\"highlight\">40%</style> (집중 전투면, 부위로 판정)\n[WhenUse] [Breath] 6 얻음\n[WhenUse] 다음 턴에 [Agility] <style=\"highlight\">2</style> 얻음\n\n[EndSkill] [Hoegwangbanjo], [DrunkAwakeningAlly] 전부 소모",
+          "flavor": "취수의 비기이자 절기. 이 기술을 계승받은 자는 도시에 단 2명뿐이라고 알려져 있다.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 <style=\"highlight\">4</style> 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 5 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- 메인 타겟에게 가하는 피해량 +<style=\"highlight\">60%</style>\n- 이 코인 최종 위력 +<style=\"highlight\">4</style>\n- 공격 종료 시까지 메인 타겟의 참격 내성 +<style=\"highlight\">0.5</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 <style=\"highlight\">20%</style>만큼 오만 피해"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Vulnerable] 1 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

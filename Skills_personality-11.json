@@ -1553,7 +1553,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "[WhenUse] 대상의 [Burst]이 6 이상이면, 코인 위력 +1",
           "coinlist": [
             {
@@ -1574,7 +1574,7 @@
         },
         {
           "level": 2,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "[WhenUse] 대상의 [Burst]이 <style=\"highlight\">4</style> 이상이면, 코인 위력 +1",
           "coinlist": [
             {
@@ -1598,7 +1598,7 @@
         },
         {
           "level": 4,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "<style=\"highlight\">자신의 속도가 대상보다 3 이상 높으면 코인 위력 +1</style>\n[WhenUse] 대상의 [Burst]이 4 이상이면, 코인 위력 +1",
           "coinlist": [
             {
@@ -1627,7 +1627,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "척살",
+          "name": "척살[刺殺]",
           "desc": "[WhenUse] 대상의 [Burst]이 6 이상이면, 코인 위력 +1",
           "coinlist": [
             {},
@@ -1645,7 +1645,7 @@
         },
         {
           "level": 2,
-          "name": "척살",
+          "name": "척살[刺殺]",
           "desc": "[WhenUse] 대상의 [Burst]이 <style=\"highlight\">4</style> 이상이면, 코인 위력 +1\n<style=\"highlight\">[OnDirectAttack] [Burst] 횟수 1 증가</style>",
           "coinlist": [
             {
@@ -1669,7 +1669,7 @@
         },
         {
           "level": 4,
-          "name": "척살",
+          "name": "척살[刺殺]",
           "desc": "<style=\"highlight\">자신의 속도가 대상보다 3 이상 높으면 코인 위력 +1</style>\n[WhenUse] 대상의 [Burst]이 4 이상이면, 코인 위력 +1\n[OnDirectAttack] [Burst] 횟수 1 증가",
           "coinlist": [
             {
@@ -1701,7 +1701,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "각주살검",
+          "name": "각주살검[刻呪殺劍]",
           "desc": "자신의 속도가 대상보다 빠르면, (대상과의 속도 차이 x 대상의 [Burst] 위력)%만큼 피해량이 증가 (최대 50%)\n자신의 속도가 대상보다 2 이상 높으면 코인 위력 +1\n[WhenUse] [LegStrength] 3 얻음\n[OnDirectAttack] [Burst] 횟수 2 증가",
           "coinlist": [
             {
@@ -1735,7 +1735,7 @@
         },
         {
           "level": 4,
-          "name": "각주살검",
+          "name": "각주살검[刻呪殺劍]",
           "desc": "자신의 속도가 대상보다 빠르면, (대상과의 속도 차이 x 대상의 [Burst] 위력)%만큼 피해량이 증가 (최대 50%)\n<style=\"highlight\">자신의 속도가 대상보다 높을수록 코인 위력 +1 (속도 차이 2 당 코인 위력 +1. 최대 2)\n[WhenUse] 대상의 [Burst]이 15 이상이면, 코인 위력 +1</style>\n[WhenUse] [LegStrength] 3 얻음\n[OnDirectAttack] [Burst] 횟수 2 증가",
           "coinlist": [
             {

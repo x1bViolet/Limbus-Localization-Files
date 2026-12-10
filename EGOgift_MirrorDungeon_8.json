@@ -183,6 +183,109 @@
           "simpleDesc": "E.G.O 자원을 소모해 스킬 3, E.G.O 스킬 <noparse>피해량 증가</noparse>"
         }
       ]
+    },
+    {
+      "id": 9303,
+      "name": "역린: 매화첨",
+      "desc": "[편성 순서 1번 인격 전용 효과]\n스테이지 첫 시작시, [YesDragonGift] 1 얻음\n\n해당 인격의 잃은 체력 비율만큼 가하는 <noparse>피해량 증가</noparse>\n(잃은 체력 비율 1%당 피해량 1%)\n\n해당 인격이 이번 턴에 체력이 0이 되는 피해를 받으면, 해당 턴 동안 체력이 1 미만으로 감소하지 않고, 피해로 인한 흐트러짐 상태를 해제하고 최대 체력의 50%만큼 보호막을 얻음 (전투당 1회, 강제 흐트러짐 제외)\n- 해당 효과로 얻은 보호막은 턴 종료시에도 사라지지 않음\n- 해당 효과 발동시 [YesDragonGift] 소멸\n\n대상이 홍원 군주 홍루이면, 턴 시작 시 해당 대상에게 [YesDragonHostility] 1 부여 (턴당 1회)\n\n[YesDragonHostility]을 보유한 인격이 적에게 피격 시, [YesDragonHostility] 소멸 후 해당 턴 동안 모든 아군 스킬의 최종 위력 +2, 가하는 피해량 +20%",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "[YesDragonGift] 얻음"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "잃은 체력 비율만큼 <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "체력이 1 미만으로 감소하지 않고 보호막 얻음"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "홍원 군주 홍루에게 [YesDragonHostility] 부여"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "모든 아군 스킬의 최종 위력, <noparse>피해량 증가</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "아동용 가위",
+      "desc": "턴 시작시 편성 순서가 가장 빠른 아군이 합 진행 중 코인이 파괴되면, 파괴된 코인 1개당 해당 스킬의 합 위력 +2 (최대 10)\n\n턴 시작시 편성 순서가 가장 빠른 아군의 파괴된 파괴 불가 코인 공격 시작시 최종 위력 +2, 피해량 +50%",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "파괴된 코인 수만큼 <noparse>합 위력 증가</noparse>"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "파괴된 파괴 불가 코인 최종 위력, <noparse>피해량 증가</noparse>"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "비어있는 검좌대",
+      "desc": "턴 시작시, 거미집 소속 인격이 5인 이상일 때 발동 (편성 인원을 기준으로 함).\n\n아군이 가하는 참격 피해량 +20%\n\n거미집 소속일 경우\n- 스킬 1의 합 위력 +1\n- 스킬 2의 기본 위력 +1\n- 스킬 3의 코인 위력 +(3/코인수) (최소 1, 소수점 버림)\n\n[거미집 제자 전용 효과]\n자신과 같은 손가락의 아비가 편성 되어 있을 경우, 스킬 3의 최종 위력 +2, 피해량 +20% (사망한 인원 포함, E.G.O 스킬 제외)\n\n[거미집 아비 전용 효과]\n자신과 같은 손가락의 제자가 편성 되어 있을 경우, 스킬 3의 피해량 +40% (사망한 인원 포함, E.G.O 스킬 제외)\n\n[거미집의 검 료슈 전용 효과]\n생존한 아군이 없으면, 스킬 피해량 +40%\n‘공간참 - 잔 [空間斬 - 殘]’의 마지막 코인 적중 시, 최종 피해량의 40%만큼 참격 피해",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "아군 <noparse>참격 피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "스킬 1, 2, 3의 <noparse>위력 증가</noparse>"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "스킬 3 최종 위력, <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "스킬 3 <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "스킬 <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "최종 피해량에 비례해 참격 피해"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "순환식무작위보상장치",
+      "desc": "턴 시작시 (현재 턴 수 + 현재 층 수)만큼 [RailWayTwoGift]을 얻고, [RailWayTwoGift] 효과에 아래 효과 중 랜덤 1종 적용 (최대 15회)\n- 가하는 분노 피해량 +10%\n- 가하는 색욕 피해량 +10%\n- 가하는 나태 피해량 +10%\n- 가하는 탐식 피해량 +10%\n- 가하는 우울 피해량 +10%\n- 가하는 오만 피해량 +10%\n- 가하는 질투 피해량 +10%",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "[RailWayTwoGift] 얻음"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "분홍 꽃잎을 휘날리던 환상체의 알",
+      "desc": "편성 순서가 가장 빠른 아군의 공격 적중 시 [AlriuneGift]을 가진 대상이 없으면, 해당 대상에게 [AlriuneGift] 부여 (턴당 1회, 집중 전투면, 부위로 판정)\n- [AlriuneGift]이 부여된 대상에게 사용하는 해당 아군의 기본 공격 스킬 최종 위력 +1, 가하는 피해량 +10%\n- [AlriuneGift]이 부여된 대상 사망 시 [AlriuneGift] 제거 후 무작위 적 1명에게 1~500의 탐식 피해 3회 (턴당 1회, 집중 전투면, 부위 파괴 및 적출 시에도 발동)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "[AlriuneGift] 부여"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "최종 위력, <noparse>피해량 증가</noparse>"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "무작위 적에게 탐식 피해"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,632 @@
+﻿{
+  "dataList": [
+    {
+      "id": "project_gs_speech_lesson_start_1",
+      "content": "시작하자."
+    },
+    {
+      "id": "project_gs_speech_lesson_start_2",
+      "content": "뭐해? 나 먼저 간다?"
+    },
+    {
+      "id": "project_gs_speech_lesson_start_3",
+      "content": "... 준비됐어."
+    },
+    {
+      "id": "project_gs_speech_middle_test_start",
+      "content": "...이젠 증명해야 할 시간이야."
+    },
+    {
+      "id": "project_gs_speech_condition_highest",
+      "content": "머리가 맑네...! 뭔가 집중이 잘 될 것 같아."
+    },
+    {
+      "id": "project_gs_speech_condition_medium",
+      "content": "오늘 수업은 뭐야?"
+    },
+    {
+      "id": "project_gs_speech_condition_low",
+      "content": "좀 피곤한데... 빨리 빨리 하자."
+    },
+    {
+      "id": "project_gs_speech_condition_lowest",
+      "content": "...꼭 해야 해?"
+    },
+    {
+      "id": "project_gs_speech_condition_forced_lowest",
+      "content": "...수업 들을 기분 아니야."
+    },
+    {
+      "id": "project_gs_speech_chat_1",
+      "content": "어렸을 때 스승 중 한명은 흰 수염 지긋한 노인이었어. 가끔 문제를 다 맞추면 계피사탕을 하나씩 줬는데 그땐 먹기 싫어서 베개 아래에 숨겼지. 진짜 눅눅하고 맛없었거든. 근데 요즘은... 가끔 그 맛이 생각나네."
+    },
+    {
+      "id": "project_gs_speech_chat_2",
+      "content": "진짜 학교는 어떤 느낌일까? ...아, 지금이 별로라는 얘기는 아니야."
+    },
+    {
+      "id": "project_gs_speech_chat_3",
+      "content": "수업이 마무리되면 너희는 다음 목적지로 떠나는거지? 아... 아쉽기는 무슨! 이 빈대들 언제 떠나려나 싶어서 물어본 거야! 다른 뜻 없어!"
+    },
+    {
+      "id": "project_gs_speech_neglect",
+      "content": "...이따가 말해. 차 마시는 중이니까."
+    },
+    {
+      "id": "project_gs_speech_continuous_click",
+      "content": "야! 그만 귀찮게 해! 스승이면 스승답게 굴어야 하는 거 아냐??"
+    },
+    {
+      "id": "project_gs_speech_stats_wisdom_800",
+      "content": "지혜로운 사람은 흔들리지 않아."
+    },
+    {
+      "id": "project_gs_speech_stats_courage_800",
+      "content": "용기 있는 자는 두려워하지 않지."
+    },
+    {
+      "id": "project_gs_speech_stats_benevolence_800",
+      "content": "어진 사람은 근심이 없어."
+    },
+    {
+      "id": "project_gs_speech_stats_all_800",
+      "content": "...나쁘지 않은 스승들이네."
+    },
+    {
+      "id": "project_gs_speech_stats_all_850",
+      "content": "기대도 안 했는데 덕분에 많이 배웠어. ...고마워."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_1",
+      "content": "주, 준비됐어요!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_2",
+      "content": "자... 잠깐만요! 같이 가요!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_start_3",
+      "content": "후. 해볼게요...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_middle_test_start",
+      "content": "함께할 순 없지만... 응원할게요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_highest",
+      "content": "오늘따라 몸이 가벼운데요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_medium",
+      "content": "오늘 수업은 어떤 건가요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_low",
+      "content": "피로가 좀 쌓였나봐요... 하하..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_condition_lowest",
+      "content": "오늘은... 쉬는 게 어떨까요...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_1",
+      "content": "복도에서 가끔 웨이 씨와 자공 씨를 마주치는데, 그건... 살아있는 사람의 얼굴이 아니었어요... 대체 무슨 일이길래 그런 표정이 나온 걸까요...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_2",
+      "content": "학교에 다닐 때는 공부가 재밌다고 생각해 본 적은 없는데... 이번엔 꽤 재밌는 것 같아요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_chat_3",
+      "content": "그러고보니 수업 순서는 무슨 기준으로 정해지는 걸까요? ...관리자 님은 혹시 아세요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_neglect",
+      "content": "...! 아... 안 졸았어요! 그냥 좀 생각할 게... 있어서."
+    },
+    {
+      "id": "project_gs_speech_sinclair_continuous_click",
+      "content": "이... 이것도 학교 폭력이에요...!  어... 생각해보니 엄밀히 따지면 여긴 회사니까... 사내 폭력이 맞을까요...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_wisdom_800",
+      "content": "알고 있다면 흔들리지 않을 거예요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_courage_800",
+      "content": "이제는 두려워도... 한걸음 나아갈 수 있어요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_benevolence_800",
+      "content": "앎과 어짐은 다르니까..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_800",
+      "content": "확실히... 전과는 달라진 것 같아요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_stats_all_850",
+      "content": "여기까지 온 건... 역시 여러분들 덕분이겠죠... 감사합니다."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_success",
+      "content": "이제 외면하지 않겠어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_success",
+      "content": "그래, 할 말은 해야해."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_normal",
+      "content": "그때는 그랬었지..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_failure",
+      "content": "...내가 이렇게 생겼다고?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_1_critical_failure",
+      "content": "이건... 누구일까..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_success",
+      "content": "이게 진짜 되네?!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_success",
+      "content": "이런 방식이구나."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_normal",
+      "content": "흠, 알 것 같아."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_failure",
+      "content": "다시 봐야겠어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_2_critical_failure",
+      "content": "무슨 말인지..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_success",
+      "content": "판타지아!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_success",
+      "content": "여기서 끊는 게 어딨어!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_normal",
+      "content": "그래서 그랬구나..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_failure",
+      "content": "뭐, 다 재미있을 순 없지."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_3_critical_failure",
+      "content": "애들 구연동화도 아니고."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_success",
+      "content": "응, 잊지 못할 모험이었어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_success",
+      "content": "...! 됐다! 판정 통과!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_normal",
+      "content": "큼...나쁘지 않네."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_failure",
+      "content": "뭐야! 이게 왜 여기서 나와!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_4_critical_failure",
+      "content": "차라리 산책이나 할 걸."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_success",
+      "content": "이제 이해가 되네."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_success",
+      "content": "잘 판단해야겠어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_normal",
+      "content": "어떻게 해야 했을까..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_failure",
+      "content": "뭐? 그런 걸 어떻게 먹어?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_5_critical_failure",
+      "content": "...안울거든."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_success",
+      "content": "이정도는 뻔하지."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_success",
+      "content": "꽤 어려웠어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_normal",
+      "content": "둘... 아니 세 가지를 섞은 건가?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_failure",
+      "content": "알듯 말듯 하네..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_6_critical_failure",
+      "content": "이걸 어떻게 맞춰..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_success",
+      "content": "...음."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_success",
+      "content": "...후우, 해냈네."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_normal",
+      "content": "이제 좀 할만 해졌어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_failure",
+      "content": "뭐? 정말?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_7_critical_failure",
+      "content": "야!!! 그런 건 왜 기억하고 있는 거야!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_success",
+      "content": "후후. 방금 표정 봤어?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_success",
+      "content": "이정도면 될 것 같네."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_normal",
+      "content": "그래도 얻을 건 얻었네."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_failure",
+      "content": "...굳이 이렇게까지?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_8_critical_failure",
+      "content": "...멍청했어."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_success",
+      "content": "응, 수업 완수야!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_success",
+      "content": "이랬던 때가 있었지."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_normal",
+      "content": "그건 이 가주... 아니, 누나가..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_failure",
+      "content": "너는... 안 지치니...?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_9_critical_failure",
+      "content": "지... 지렁이가 어때서!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_success",
+      "content": "그거... 후, 후야!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_success",
+      "content": "...좋아, 피했어!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_normal",
+      "content": "3 순 뒤에 버리면...!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_failure",
+      "content": "후후...엥?! 이거 펑이라고?!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_10_critical_failure",
+      "content": "들통이 났네... 에휴."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_success",
+      "content": "훗, 해볼까?"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_success",
+      "content": "하!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_normal",
+      "content": "나쁘지 않네."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_failure",
+      "content": "파, 팔이 빠질 것 같아."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_11_critical_failure",
+      "content": "어?! 미, 미안...!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_success",
+      "content": "...후우."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_success",
+      "content": "...무형."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_normal",
+      "content": "알 것 같기도..."
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_failure",
+      "content": "헉... 콜록!"
+    },
+    {
+      "id": "project_gs_speech_lesson_result_12_critical_failure",
+      "content": "안주업서~?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_success",
+      "content": "맞아, 내가 원하던 건..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_success",
+      "content": "한결... 가벼워졌어요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_normal",
+      "content": "조금... 부끄럽네요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_failure",
+      "content": "마주보기 힘드네요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_1_critical_failure",
+      "content": "나, 나는... 나는...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_success",
+      "content": "...어! 움직여요!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_success",
+      "content": "이런 원리군요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_normal",
+      "content": "아하..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_failure",
+      "content": "역시... 어렵네요. 하하..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_2_critical_failure",
+      "content": "어..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_success",
+      "content": "서머, 나이트~"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_success",
+      "content": "자... 잠깐! 결말은!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_normal",
+      "content": "그런 사정이...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_failure",
+      "content": "조금 지루하네요..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_3_critical_failure",
+      "content": "어... 다른 이야기는 없나요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_success",
+      "content": "...감동적인 결말이에요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_success",
+      "content": "아! 여기선...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_normal",
+      "content": "나름 재밌었어요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_failure",
+      "content": "어... 주사위 하나가 어디갔죠?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_4_critical_failure",
+      "content": "...뭘 해보지도 못했네요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_success",
+      "content": "고생이었겠어요..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_success",
+      "content": "아! 알 것 같아요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_normal",
+      "content": "그런 이유였을 줄은..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_failure",
+      "content": "아... 담배를 그때부터..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_5_critical_failure",
+      "content": "저... 잠시 화장실 좀..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_success",
+      "content": "다 찾았어요!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_success",
+      "content": "휴... 아슬아슬했네요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_normal",
+      "content": "확실히 두 개는 맞는데..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_failure",
+      "content": "이... 이거? 아니면... 이건가...요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_6_critical_failure",
+      "content": "우... 우웁...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_success",
+      "content": "...음."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_success",
+      "content": "...푸하, 됐어요!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_normal",
+      "content": "전보단 오래 참았네요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_failure",
+      "content": "그게 진짜에요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_7_critical_failure",
+      "content": "뫼... 뫼르소 씨! 그게 언젠데요!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_success",
+      "content": "이제 좀 잘하지 않나요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_success",
+      "content": "아...!  해, 해볼게요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_normal",
+      "content": "오히려 쉽지 않은 걸요..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_failure",
+      "content": "서...설득할 수 있지 않을까요...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_8_critical_failure",
+      "content": "...죄송해요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_success",
+      "content": "완벽한 수업...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_success",
+      "content": "옛날 생각이 나네요."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_normal",
+      "content": "봤지? 형은 말이야..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_failure",
+      "content": "또, 또 뛰어 다닌다고...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_9_critical_failure",
+      "content": "어... 어어...! 울지마!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_success",
+      "content": "...후! 쓰안커...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_success",
+      "content": "후우... 그걸 기다렸죠!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_normal",
+      "content": "안 들켰지...?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_failure",
+      "content": "훗... 어, 그건?!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_10_critical_failure",
+      "content": "꼴찌... 라니..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_success",
+      "content": "...덤벼!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_success",
+      "content": "핫!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_normal",
+      "content": "후우... 끝났나요?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_failure",
+      "content": "으... 근육통이..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_11_critical_failure",
+      "content": "죄, 죄송해요...!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_success",
+      "content": "...음!"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_success",
+      "content": "...무형."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_normal",
+      "content": "아... 하?"
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_failure",
+      "content": "으으..."
+    },
+    {
+      "id": "project_gs_speech_sinclair_lesson_result_12_critical_failure",
+      "content": "으... 치한다..."
+    }
+  ]
+}

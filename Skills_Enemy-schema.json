@@ -674,6 +674,21 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "다들 집합",
+          "desc": "[StartBattle] 다음 턴에 아군 2명 소환 (턴당 1회)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }

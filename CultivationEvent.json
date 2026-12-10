@@ -79,6 +79,30 @@
     {
       "id": "not_playing_xichun_class_node_retry",
       "content": "수업이 종료되었습니다.\n다시 수업을 듣고 싶다면 스테이지 8.5-4로 입장해주시기 바랍니다."
+    },
+    {
+      "id": "cultivation_class_lock_normal",
+      "content": "아직 수업 전입니다.\n스테이지 8.5-3을 클리어하면 진행할 수 있습니다."
+    },
+    {
+      "id": "cultivation_class_lock_hard",
+      "content": "아직 수업 전입니다.\n하드 스테이지 8.5-3을 클리어하면 진행할 수 있습니다."
+    },
+    {
+      "id": "cultivation_class_no_lesson_normal",
+      "content": "진행 중인 수업이 없습니다.\n스테이지 8.5-4에서 수업을 시작해 주세요."
+    },
+    {
+      "id": "cultivation_class_no_lesson_hard",
+      "content": "진행 중인 수업이 없습니다.\n하드 스테이지 8.5-4에서 수업을 시작해 주세요."
+    },
+    {
+      "id": "cultivation_class_hard_open_hint",
+      "content": "9장을 클리어하면 하드 수업을 진행할 수 있습니다."
+    },
+    {
+      "id": "not_playing_xichun_class_node_retry_hard",
+      "content": "수업이 종료되었습니다.\n다시 수업을 진행하려면 하드 스테이지 8.5-4로 입장해주시기 바랍니다."
     }
   ]
 }

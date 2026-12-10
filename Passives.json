@@ -2133,12 +2133,12 @@
     },
     {
       "id": 1021221,
-      "name": "쾌도",
+      "name": "쾌도[快刀]",
       "desc": "속도가 가장 빠른 아군이 [Burst] 피해를 입히면, 다음 턴에 [AttackUp] 1 얻음 (턴 당 최대 3회)"
     },
     {
       "id": 1021203,
-      "name": "천구성",
+      "name": "천구성[天究星]",
       "desc": "[BurstZilu]의 수치가 0이 되어 소멸시, [BurstVulnerableZilu]이 부여됨"
     },
     {
@@ -2325,7 +2325,7 @@
     },
     {
       "id": 1101402,
-      "name": "투계",
+      "name": "투계[鬪鷄]",
       "desc": "홍원 군주 홍루와 [HeishouCombo] 발동 시, 홍원 군주 홍루가 [HeishouComboCountHonglu]으로 아래 효과 얻음\n- 스킬로 [Burst] 위력 또는 횟수 부여 시, [Combustion] 1 부여 (턴 당 3회)\n\n[Combustion] 피해로 흐트러짐 상태가 되거나 체력이 1 미만으로 감소하지 않음.\n\n대기 해제 또는 복귀로 등장한 턴에 [ChickenStance] 3 얻음"
     },
     {
@@ -2355,7 +2355,7 @@
     },
     {
       "id": 1011403,
-      "name": "필두선봉",
+      "name": "필두선봉[筆頭先鋒]",
       "desc": "[BattlefieldHorse] 부여 시 이번 턴과 다음 턴에 [AttackUp] 3 얻음\n(해당 패시브로 이미 [AttackUp]를 얻었으면, 다음 턴에만 얻음)"
     },
     {
@@ -2500,7 +2500,7 @@
     },
     {
       "id": 1071402,
-      "name": "투계",
+      "name": "투계[鬪鷄]",
       "desc": "홍원 군주 홍루와 [HeishouCombo] 발동 시, 홍원 군주 홍루가 [HeishouComboCountHonglu]으로 아래 효과 얻음\n- 자신의 기본 스킬로 공격 적중 시 해당 적에게 가한 탐식 피해의 5%만큼 분노 피해를 줌\n\n[Combustion] 피해로 흐트러짐 상태가 되거나 체력이 1 미만으로 감소하지 않음\n\n대기 해제 또는 복귀로 등장한 턴에 [ChickenStance] 3, [Combustion] 횟수 3 얻음",
       "summary": ""
     },
@@ -2524,13 +2524,13 @@
     },
     {
       "id": 1031301,
-      "name": "발파각쇄",
+      "name": "발파각쇄[發破角碎]",
       "desc": "대상의 [Burst]과 [Sinking]의 합 2당 피해량 +1% (최대 15%)\n- 정신력이 없는 대상이면, 이 효과와 최댓값이 2배로 증가\n\n자신에게 [GrownHorns]이 있으면, 적을 공격할 때 기본 스킬 마지막 코인의 피해량 +10%\n- 수비 스킬을 장착한 스킬 슬롯 공격 시, 대신 마지막 코인의 피해량 +20%\n- 합 가능 수비 스킬과 합 진행 시, 추가로 합 위력 +1",
       "summary": "대상의 [Burst], [Sinking]에 비례하여 피해량이 증가\n[GrownHorns]이 있으면, 기본 스킬 마지막 코인 피해량이 증가"
     },
     {
       "id": 1031311,
-      "name": "발파각쇄",
+      "name": "발파각쇄[發破角碎]",
       "desc": "<style=\"highlight\">대상의 정신력이 0 미만이면, 피해량이 (-대상의 정신력/3)%만큼 증가 (최대 15%, 소수점 버림)</style>\n\n대상의 [Burst]과 [Sinking]의 합 2당 피해량 +1% (최대 15%)\n- 정신력이 없는 대상이면, 이 효과와 최댓값이 2배로 증가\n\n자신에게 [GrownHorns]이 있으면, 적을 공격할 때 기본 스킬 마지막 코인의 피해량 <style=\"highlight\">+15%</style>\n- 수비 스킬을 장착한 스킬 슬롯 공격 시, 대신 마지막 코인의 피해량 <style=\"highlight\">+30%</style>\n- 합 가능 수비 스킬과 합 진행 시, 추가로 합 위력 <style=\"highlight\">+3</style>",
       "summary": "대상의 [Burst], [Sinking]에 비례하여 피해량이 증가\n[GrownHorns]이 있으면, 기본 스킬 마지막 코인 피해량이 증가"
     },
@@ -3599,6 +3599,41 @@
       "id": 1121721,
       "name": "덧바느질",
       "desc": "전투 시작시 현재 체력 비율이 가장 낮은 아군 1명에게 [RougeGregAutoHeal] 1 부여"
+    },
+    {
+      "id": 1051601,
+      "name": "흑수화[사] / 사 필두",
+      "desc": "자신을 포함한 아군이 대상의 [BurstPoison]을 감소시킨 만큼 [SnakeHeatMeursault] 얻음\n전투 종료시 자신의 [Breath] 횟수만큼 [SnakeHeatMeursault] 얻음 (최대 3)\n\n자신의 [SnakeStance]당 피해량 +5% (최대 15%)\n대상에게 [BurstPoison]이 있으면, 피해량 +5%"
+    },
+    {
+      "id": 1051602,
+      "name": "암림출아[暗林出牙]",
+      "desc": "홍원 군주 홍루와 [HeishouCombo] 발동 시, 홍원 군주 홍루가 [HeishouComboCountHonglu]으로 아래 효과 얻음\n- 기본 스킬 최종 위력 +2\n- <H사> 소속 아군 인격에게 [HeishouCombo]을 명령했으면, 해당 인격에게 [AttackDmgUp] 2 부여\n- <H사> 소속 아군 인격이 대기 해제 또는 복귀했으면, 해당 인격에게 [AttackDmgUp] 2 부여\n\n대기 해제 또는 복귀로 등장한 턴에 [SnakeStance] 3, [Breath] 횟수 3 얻음"
+    },
+    {
+      "id": 1051621,
+      "name": "금적금왕[擒賊擒王]",
+      "desc": "전투 시작시 편성 순서가 가장 빠른 아군 인격 1명의 [Breath] 횟수 2 증가"
+    },
+    {
+      "id": 1101801,
+      "name": "취수의 가르침",
+      "desc": "전투 시작 시 자신과 자신을 제외한 편성 순서가 가장 빠른 <H사> 소속 아군 인격 (최대 공명 수)명에게 [SamjaeGeombeop] 부여 (최대 8명)\n\n전투 시작 시 모든 적에게 [Paju] 부여 (집중 전투면, 부위로 판정)"
+    },
+    {
+      "id": 1101802,
+      "name": "오래되어 독한 탁주에… 맑은 정수가 떠오를 터.",
+      "desc": "턴 시작 시 자신에게 [DrunkAwakeningAlly]가 없고, 자신의 [SipOfAlcoholAlly]이 8 이상이면, [SipOfAlcoholAlly]을 8 소모하고 [DrunkAwakeningAlly] 얻음\n\n대기 해제 또는 복귀로 등장한 턴에 [SipOfAlcoholAlly] 4 얻음\n\n홍원 군주 홍루의 ‘흑수군주’ 패시브로 일방공격 명령 받을 때 <흑수> 또는 <가씨 가문> 소속으로 간주함"
+    },
+    {
+      "id": 1101811,
+      "name": "취수의 가르침",
+      "desc": "전투 시작 시 자신과 자신을 제외한 편성 순서가 가장 빠른 <H사> 소속 아군 인격 (1 + 최대 공명 수)명에게 [SamjaeGeombeop] 부여 (최대 8명)\n\n전투 시작 시 모든 적에게 [Paju] 부여 (집중 전투면, 부위로 판정)"
+    },
+    {
+      "id": 1101821,
+      "name": "만취 수행",
+      "desc": "편성 순서가 가장 빠른 아군 인격 1명이 [Burst] 위력 또는 [Burst] 횟수를 부여하는 기본 공격 스킬로 가하는 피해량 +(해당 아군의 잃은 체력 비율/2)% (최대 20%, 소수점 버림)"
     }
   ]
 }

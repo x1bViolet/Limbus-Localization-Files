@@ -434,7 +434,7 @@
     },
     {
       "id": "limtochess_packselect_rest_desc",
-      "content": "팩 교체 시 아래 팩 중 하나로 바뀝니다"
+      "content": "팩 새로고침 시 아래 팩 중 하나로 바뀝니다"
     },
     {
       "id": "limtochess_packselect_open_pack",
@@ -746,7 +746,7 @@
     },
     {
       "id": "limtochess_confirm_reward_rest_generic",
-      "content": "범용 조각 {0}개를 이 휴식에서 아직 쓸 수 있습니다(최대 {1}번).\n휴식 보상을 받으면 휴식이 끝나 이번에는 더 쓸 수 없습니다."
+      "content": "사용할 수 있는 범용 조각이 남았습니다.\n휴식 보상을 받으면 휴식이 끝나 더 사용할 수 없습니다."
     },
     {
       "id": "limtochess_confirm_ego_replace_title",
@@ -1327,14 +1327,6 @@
     {
       "id": "limtochess_tempt_skip_desc",
       "content": "지금 전투 편성을 유지합니다."
-    },
-    {
-      "id": "limtochess_tempt_roll_cost",
-      "content": "주사위 굴림 {1}회 차감"
-    },
-    {
-      "id": "limtochess_tempt_roll_free",
-      "content": "주사위 굴림 차감 없음"
     },
     {
       "id": "limtochess_tempt_roll_penalty",
@@ -2854,7 +2846,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "이번 도상의 편성 상한은 {0}명이며, 영입하면 편성 인격이 총 {1}명이 됩니다.\n제외된 인격은 장착한 E.G.O를 잃고, 동기화 단계에 따라 그 인격의 조각 일부가 보관됩니다. 다시 영입하면 보관된 조각이 적용됩니다."
+      "content": "이번 도상의 편성 상한은 {0}명이며, 영입하면 편성 인격이 총 {1}명이 됩니다.\n제외된 인격은 동기화 단계에 따라 조각 일부가 보관됩니다. 다시 영입하면 보관된 조각이 적용됩니다."
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -3106,7 +3098,7 @@
     },
     {
       "id": "limtochess_roominfo_section_packs",
-      "content": "등장 팩 목록"
+      "content": "승리 보상 : 등장 팩 목록"
     },
     {
       "id": "limtochess_roominfo_effect_name_reroll_segment",
@@ -3945,6 +3937,10 @@
       "content": "이어진 실을 보유한 아군이 없을 때 수비 사용"
     },
     {
+      "id": "limtochess_defense_identity_condition_10516",
+      "content": "사완이 없고 다음 턴에 얻을 예정도 없을 때, 스킬 1을 사용할 차례에 수비 사용"
+    },
+    {
       "id": "limtochess_defense_identity_retreat_support",
       "content": "이스마엘의 지원 효과로 퇴각이 가능할 때"
     },
@@ -4177,6 +4173,10 @@
       "content": "고난"
     },
     {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
+      "content": "전투"
+    },
+    {
       "id": "mission_ui_condition_tags_401001001",
       "content": "제 1도상 보스 전투 클리어"
     },
@@ -4401,6 +4401,42 @@
       "content": "그레고르의 인격을 동기화 4단계로 만들고 ZAYIN~WAW E.G.O를 모두 장착한 상태로 제 5도상 보스 전투 클리어"
     },
     {
+      "id": "mission_ui_condition_tags_401005013",
+      "content": "도상구축 1회 플레이에서 팩 새로고침 5회 이상 하고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005014",
+      "content": "도상구축 1회 플레이에서 팩 새로고침 10회 이상 하고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005015",
+      "content": "도상구축 1회 플레이에서 팩 새로고침 15회 이상 하고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005017",
+      "content": "도상구축 1회 플레이에서 인격 새로고침 5회 이상 하고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005018",
+      "content": "도상구축 1회 플레이에서 인격 새로고침 10회 이상 하고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005019",
+      "content": "도상구축 1회 플레이에서 인격 새로고침 15회 이상 하고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005020",
+      "content": "도상구축 1회 플레이에서 인격 새로고침을 한 번도 하지 않고 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005025",
+      "content": "자동 편성으로 시작한 인격을 교체하지 않고 모두 출전 인원으로 편성하여 제 5도상 보스 전투 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005026",
+      "content": "[아무도 없는 정류장] 이벤트에서 [버스에 탑승한다.] 선택지를 고르고 제 5도상 보스 전투 클리어"
+    },
+    {
       "id": "mission_ui_condition_tags_401006001",
       "content": "고난을 얻은 상태로 제 5도상 보스 전투 클리어"
     },
@@ -4415,6 +4451,22 @@
     {
       "id": "mission_ui_condition_tags_401006004",
       "content": "재도전 없이 제 5도상 보스 전투까지 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007002",
+      "content": "도상구축 1회 플레이에서 인격 1명이 적 30명 이상 처치"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007003",
+      "content": "제 5도상 보스 전투에서 인격 1명이 가한 피해가 아군 전체의 50% 이상인 상태로 클리어"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007004",
+      "content": "E.G.O 1회 사용으로 적 3명 이상 처치"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007005",
+      "content": "제 5도상 보스 전투에서 E.G.O를 5회 이상 사용하고 클리어"
     },
     {
       "id": "limtochess_pass_level_up_popup_title",
@@ -4511,6 +4563,378 @@
     {
       "id": "limtochess_report_attempt_title",
       "content": "재시도"
+    },
+    {
+      "id": "limtochess_card_season",
+      "content": "SEASON {0}"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "가한 피해량"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "나가기"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "교체"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "취소"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "주사위 굴림 횟수"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": "남은 횟수"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment",
+      "content": "조각으로 받기"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace_gain",
+      "content": "{0} E.G.O 교체 · E.G.O 범용 조각 +{1}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_fragment",
+      "content": "{0} E.G.O 유지 · E.G.O 범용 조각 +{1}"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_replace",
+      "content": "교체하기"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment",
+      "content": "조각으로 받기"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment_desc",
+      "content": "{0}의 E.G.O를 교체하시겠습니까?\n어느 쪽을 골라도 E.G.O 범용 조각 {1}개를 받습니다."
+    },
+    {
+      "id": "limtochess_ego_choice_warning_fragment",
+      "content": "고르지 않은 E.G.O는 E.G.O 범용 조각으로 받습니다."
+    },
+    {
+      "id": "limtochess_notice_ego_fragment_gain",
+      "content": "E.G.O 범용 조각을 {0}개 얻었습니다. (보유 {1}개)"
+    },
+    {
+      "id": "limtochess_rest_egofragment_use",
+      "content": "E.G.O 환상 해석"
+    },
+    {
+      "id": "limtochess_rest_egofragment_count",
+      "content": "E.G.O 범용 조각 {0}개"
+    },
+    {
+      "id": "limtochess_egogrowth_title",
+      "content": "E.G.O 환상 해석"
+    },
+    {
+      "id": "limtochess_egogrowth_desc",
+      "content": "장착한 E.G.O를 골라 E.G.O 범용 조각으로 환상 해석 단계를 올립니다. 올린 단계는 이번 구축에서만 유지됩니다."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_change",
+      "content": "환상 해석 {0}단계 ▶ {1}단계"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_max",
+      "content": "환상 해석 {0}단계 (최고 단계)"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost",
+      "content": "E.G.O 범용 조각 {0}개 필요"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_cost_short",
+      "content": "E.G.O 범용 조각 {0}개 필요 (부족)"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "이미 최고 단계입니다."
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "E.G.O 범용 조각이 부족합니다."
+    },
+    {
+      "id": "limtochess_egogrowth_confirm",
+      "content": "환상 해석"
+    },
+    {
+      "id": "limtochess_egogrowth_close",
+      "content": "닫기"
+    },
+    {
+      "id": "limtochess_notice_ego_rolls_used_up",
+      "content": "E.G.O 편성 새로고침 횟수를 전부 소모했습니다."
+    },
+    {
+      "id": "limtochess_ink_start_ego_title",
+      "content": "E.G.O 자동편성"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost",
+      "content": "코스트 {0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_sub",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_kept",
+      "content": "영입 시 장착"
+    },
+    {
+      "id": "limtochess_ink_start_ego_reroll",
+      "content": "E.G.O 새로고침"
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_demand",
+      "content": "자원 생성/요구"
+    },
+    {
+      "id": "limtochess_ink_start_ego_info",
+      "content": "· E.G.O 자동편성은 {0}코스트 안에서 무작위로 E.G.O가 선택됩니다.\n· E.G.O 새로고침은 첫 편성을 포함해 {1}회까지 할 수 있습니다.\n· 편성하지 않은 수감자의 E.G.O는 해당 수감자를 영입하면 장착됩니다."
+    },
+    {
+      "id": "limtochess_reward_fragment_syncup",
+      "content": "동기화 가능"
+    },
+    {
+      "id": "limtochess_ink_start_cost_bonus_info",
+      "content": "· 제 {0}도상 보너스로, 다음 자동 편성 새로고침은 {1}코스트 안에서 인격이 선택됩니다."
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_label",
+      "content": "보유 E.G.O 범용 조각"
+    },
+    {
+      "id": "limtochess_event_effect_ego_sinner_pick",
+      "content": "편성된 인격 1명을 고르고, 그 인격에 맞는 E.G.O 최대 {0}개 중 1개 장착"
+    },
+    {
+      "id": "limtochess_event_effect_ego_any_sinner_pick",
+      "content": "수감자 1명을 고르고, 해당 수감자의 무작위 E.G.O 최대 {0}개 중 1개 장착"
+    },
+    {
+      "id": "limtochess_event_pick_ego_sinner",
+      "content": "E.G.O를 장착할 인격을 고르세요."
+    },
+    {
+      "id": "limtochess_event_pick_ego_any_sinner",
+      "content": "E.G.O를 받을 수감자를 고르세요. 영입하지 않은 수감자의 E.G.O는 보관했다가 영입하면 장착됩니다."
+    },
+    {
+      "id": "limtochess_event_pick_ego_store",
+      "content": "보관할 E.G.O를 고르세요. 이 수감자를 영입하면 장착됩니다."
+    },
+    {
+      "id": "limtochess_event_unrecruited_sinner",
+      "content": "{0} · 미영입"
+    },
+    {
+      "id": "limtochess_event_unrecruited",
+      "content": "미영입"
+    },
+    {
+      "id": "limtochess_event_ego_sinner_desc",
+      "content": "이 인격의 키워드에 맞는 E.G.O를 먼저 제시합니다."
+    },
+    {
+      "id": "limtochess_event_ego_equip_now_desc",
+      "content": "선택한 E.G.O를 바로 장착합니다."
+    },
+    {
+      "id": "limtochess_event_ego_store_desc",
+      "content": "{0} · 미영입\n영입할 때 장착합니다."
+    },
+    {
+      "id": "limtochess_event_ego_store_equip_desc",
+      "content": "선택 시 보관하고, 이 수감자를 영입하면 {0} 칸에 장착합니다."
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
+      "content": "인격 맞춤 E.G.O 장착"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
+      "content": "수감자 지정 E.G.O 장착"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_use",
+      "content": "인격 범용 조각 교환"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_rate",
+      "content": "E.G.O 조각 {0}개 → 인격 1개"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_title",
+      "content": "인격 범용 조각 교환"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_confirm",
+      "content": "E.G.O 범용 조각 {0}개를 인격 범용 조각 {1}개로 바꿉니다.\nE.G.O 범용 조각 {2} → {3}\n인격 범용 조각 {4} → {5}\n바꾼 조각은 되돌릴 수 없습니다."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_short",
+      "content": "E.G.O 범용 조각이 {0}개 이상 있어야 교환할 수 있습니다."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_unavailable",
+      "content": "지금은 교환할 수 없습니다."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_count",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_minus",
+      "content": "−"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_plus",
+      "content": "+"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_stored",
+      "content": "장착하거나 보관 중인 E.G.O를 골라 E.G.O 범용 조각으로 환상 해석 단계를 올립니다. 보관 중인 E.G.O는 그 수감자를 영입하면 올린 단계로 장착됩니다. 올린 단계는 이번 구축에서만 유지됩니다."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_stored",
+      "content": "{0} · 보관 중"
+    },
+    {
+      "id": "limtochess_report_retry_button_label",
+      "content": "재도전"
+    },
+    {
+      "id": "limtochess_report_retry_button_count",
+      "content": "(남은 횟수 <color=#6F87FF>{0}</color>)"
+    },
+    {
+      "id": "limtochess_event_ego_full_slot_desc",
+      "content": "{0} 칸이 차 있습니다.\nE.G.O 범용 조각 {1}개를 받습니다."
+    },
+    {
+      "id": "limtochess_event_ego_full_store_desc",
+      "content": "{0} 보관 칸이 차 있습니다.\nE.G.O 범용 조각 {1}개를 받습니다."
+    },
+    {
+      "id": "limtochess_event_ego_held_tier_up_desc",
+      "content": "이미 가진 E.G.O입니다.\n환상 해석 단계가 1 오릅니다."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_desc",
+      "content": "이미 가진 E.G.O이고 최고 단계입니다.\nE.G.O 범용 조각 {0}개를 받습니다."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_none_desc",
+      "content": "이미 가진 E.G.O이고 최고 단계입니다.\n받는 것이 없습니다."
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_equip",
+      "content": "장착"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_store",
+      "content": "보관"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_choice_desc",
+      "content": "{0}의 E.G.O를 교체하시겠습니까?\n· 교체하기 : {1} '{2}' · '{3}' → E.G.O 범용 조각 {4}개\n· 조각으로 받기 : {1} '{3}' · '{2}' → E.G.O 범용 조각 {4}개"
+    },
+    {
+      "id": "limtochess_ink_start_reroll_cost",
+      "content": "보너스 COST +{0}"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_extra_fragment",
+      "content": "{0} E.G.O 조각으로 받기 · E.G.O 범용 조각 +{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_label",
+      "content": "코스트"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_rest_egofragment_label",
+      "content": "E.G.O 범용 조각"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_keep",
+      "content": "취소"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_pack_desc",
+      "content": "{0}의 E.G.O를 교체하시겠습니까?\n· 교체하기 : {1} '{2}' · '{3}' → E.G.O 범용 조각 {4}개"
+    },
+    {
+      "id": "limtochess_elite_fragments_label_generic",
+      "content": "보유 범용 조각"
+    },
+    {
+      "id": "limtochess_notice_generic_fragment_gain",
+      "content": "범용 조각을 {0}개 얻었습니다. (보유 {1}개)"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_gain",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment_count",
+      "content": "E.G.O 조각 +{0}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_generic_label",
+      "content": "인격 범용 조각"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_notice",
+      "content": "※ 바꾼 조각은 되돌릴 수 없습니다."
+    },
+    {
+      "id": "limtochess_ink_pass_claim_all",
+      "content": "일괄 수령"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_sinner",
+      "content": "E.G.O 환상해석을 진행할 수감자를 선택해 주세요."
+    },
+    {
+      "id": "limtochess_egogrowth_back",
+      "content": "수감자 선택으로"
+    },
+    {
+      "id": "limtochess_egogrowth_sinner_head",
+      "content": "{0}의 E.G.O 환상해석을 진행합니다."
+    },
+    {
+      "id": "limtochess_egogrowth_cancel",
+      "content": "취소"
+    },
+    {
+      "id": "limtochess_egogrowth_ok",
+      "content": "확인"
+    },
+    {
+      "id": "limtochess_egogrowth_current_deck",
+      "content": "현재 편성 확인"
+    },
+    {
+      "id": "limtochess_sideview_focus_badge",
+      "content": "포커스: {0}"
     }
   ]
 }

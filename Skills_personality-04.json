@@ -1548,7 +1548,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "[WhenUse] 대상의 [Burst]이 6 이상이면, 코인 위력 +1",
           "coinlist": [
             {
@@ -1569,7 +1569,7 @@
         },
         {
           "level": 2,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "[WhenUse] 대상의 [Burst]이 <style=\"highlight\">4</style> 이상이면, 코인 위력 +1\n<style=\"highlight\">[WinDuel] [Burst] 횟수 1 증가</style>",
           "coinlist": [
             {
@@ -1593,7 +1593,7 @@
         },
         {
           "level": 4,
-          "name": "순보",
+          "name": "순보[瞬步]",
           "desc": "<style=\"highlight\">자신의 속도가 대상보다 3 이상 높으면, 코인 위력 +1</style>\n[WhenUse] 대상의 [Burst]이 4 이상이면, 코인 위력 +1\n[WinDuel] [Burst] 횟수 1 증가",
           "coinlist": [
             {

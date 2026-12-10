@@ -138,7 +138,7 @@
     {
       "id": 956903,
       "name": "부서진 비늘",
-      "desc": "역린 부위가 파괴될 시, ‘진노’ 패시브가 발동하지 않음.\n역린 부위가 파괴되어 있는 동안 모든 부위에 [AttackUp] 3, [DefenseDown] 6 얻음"
+      "desc": "역린 부위가 파괴될 시, ‘진노’ 패시브가 발동하지 않고 모든 부위에 [DefenseDown] 6 얻음\n역린 부위가 파괴되어 있는 동안 턴 시작 시 모든 부위에 [AttackUp] 3, [DefenseDown] 6 얻음"
     },
     {
       "id": 956904,
@@ -148,7 +148,7 @@
     {
       "id": 956907,
       "name": "매화만개[梅花滿開]",
-      "desc": "스테이지 시작 시 [YesdragonSelfRefraction] 3 얻음\n턴 종료 시 다음 턴에 [YesdragonSelfRefraction] 1 얻음\n‘진노’ 패시브가 발동할 때마다 얻는 [YesdragonSelfRefraction] 1 씩 증가\n- 역린 부위가 파괴되면, 추가 수치 초기화"
+      "desc": "스테이지 시작 시 [YesdragonSelfRefraction] 3 얻음\n턴 종료 시 다음 턴에 [YesdragonSelfRefraction] 1 얻음\n‘진노’ 패시브가 발동할 때마다 얻는 [YesdragonSelfRefraction] 1 씩 증가\n- 역린 부위가 재생되면, 추가 수치 초기화"
     },
     {
       "id": 956908,
@@ -257,7 +257,7 @@
     {
       "id": 955601,
       "name": "술래잡기 시작이야",
-      "desc": "턴 시작 시 [TagGameBuff]가 없으면, 자신을 제외한 레벨이 가장 낮은 아군 1/2/3명이 3턴 동안 [TagGameBuff]가 됨 (이 효과 발동 횟수에 따라 인원 수가 증가함)\n\n<color=#ff9000><mark=#ff000040><b><u>[TagGameBuff]가 살아있는 상태에서 [TagGameBuff]가 끝났으면</u></b></mark></color>, 아래 효과 발동\n- 모든 수감자가 각자 최대 체력의 40%만큼 고정 체력 피해를 입음\n- 침식/패닉이 가능한 무작위 수감자 1명의 정신력이 -45로 강제 변경됨\n\n[TagGameBuff]가 수감자에 의해 사망했으면, 처치한 수감자는 이번 전투 동안 [ResultEnhancement] 1 얻음 (이 효과는 누적됨)"
+      "desc": "턴 시작 시 [TagGameBuff]가 없으면, 자신을 제외한 레벨이 가장 낮은 아군 1/2/3명이 3턴 동안 [TagGameBuff]가 됨 (이 효과 발동 횟수에 따라 인원 수가 증가함)\n\n<color=#ff9000><mark=#ff000040><b><u>[TagGameBuff]가 살아있는 상태에서 [TagGameBuff]가 끝났으면</u></b></mark></color>, 아래 효과 발동\n- 모든 수감자가 각자 최대 체력의 40%만큼 고정 체력 피해를 입음\n- 침식/패닉이 가능한 무작위 수감자 1명의 정신력이 -45로 강제 변경됨\n\n[TagGameBuff]가 수감자에 의해 사망했으면, 처치한 수감자는 이번 전투 동안 [ResultEnhancement] 1 얻음 (스킬당 1회, 이 효과는 누적됨)"
     },
     {
       "id": 955602,

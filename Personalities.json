@@ -1394,6 +1394,29 @@
       "name": "그레고르",
       "nameWithTitle": "그레고르",
       "desc": "그레고르의 열일곱번째 인격"
+    },
+    {
+      "id": 10516,
+      "title": "흑수 - 사 필두",
+      "name": "뫼르소",
+      "nameWithTitle": "뫼르소",
+      "desc": "뫼르소의 열여섯번째 인격"
+    },
+    {
+      "id": 11018,
+      "title": "취수야객",
+      "name": "싱클레어",
+      "nameWithTitle": "싱클레어",
+      "desc": "싱클레어의 열여덟번째 인격"
+    },
+    {
+      "id": 40401,
+      "title": "경멸하고, 경외하라",
+      "name": "료슈",
+      "nameWithTitle": "",
+      "desc": "도상구축 Beta 패스 보상 80레벨에 획득",
+      "skinItemTitle": "[외형 투영] 경멸하고, 경외하라",
+      "skinItemDesc": "도상구축 Beta 패스 보상 80레벨에 획득"
     }
   ]
 }

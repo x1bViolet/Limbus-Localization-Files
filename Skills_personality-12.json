@@ -1578,7 +1578,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "절사완철",
+          "name": "절사완철[絶巳捥徹]",
           "desc": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 8 당 코인 위력 +1 (최대 4)\n- 자신에게 [SnakeStance]이 있으면, 대신 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 5 당 코인 위력 +1 (최대 6)\n[WhenUse] [SnakeStance] 3 얻음\n[WinDuel] 대상의 [Burst]이 5 이상이면, [Breath] 5 얻음",
           "coinlist": [
             {
@@ -1604,7 +1604,7 @@
         },
         {
           "level": 4,
-          "name": "절사완철",
+          "name": "절사완철[絶巳捥徹]",
           "desc": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 8 당 코인 위력 +1 (최대 4)\n- 자신에게 [SnakeStance]이 있으면, 대신 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 5 당 코인 위력 +1 (최대 6)\n[WhenUse] [SnakeStance] 3 얻음\n[WinDuel] 대상의 [Burst]이 5 이상이면, [Breath] 5 얻음",
           "coinlist": [
             {
@@ -1638,7 +1638,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "반축",
+          "name": "반축[反蹴]",
           "desc": "[CanDuelGuard]\n[StartBattle] 다음 턴에 [SnakeStance] 3 얻음",
           "coinlist": [
             {
@@ -1652,7 +1652,7 @@
         },
         {
           "level": 4,
-          "name": "반축",
+          "name": "반축[反蹴]",
           "desc": "[CanDuelGuard]\n[StartBattle] 다음 턴에 [SnakeStance] 3 얻음\n<style=\"highlight\">[WhenUse] 자신의 [Breath]이 10 이상이면, 코인 위력 +1</style>",
           "coinlist": [
             {

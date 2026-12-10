@@ -2427,7 +2427,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "선봉주파",
+          "name": "선봉주파[先鋒走破]",
           "desc": "자신의 속도가 대상보다 높으면,\n- 최종 위력 +1\n- (자신의 [BreakthroughHorse] x 10)%만큼 피해량이 증가 (최대 40%)\n\n자신의 (보호막 수치 x 2)% 만큼 피해량이 증가 (최대 50%)\n\n[BeforeUse] 자신의 [BreakthroughHorse]가 5면, 전부 소모하여 ‘흑풍마각월참’으로 발동됨\n[WhenUse] [LegStrengthHorseYisang] 3 얻음\n[WhenUse] 대상의 [Burst]과 [Vibration]의 합 5당, 코인 위력 + 1 (최대 2)",
           "coinlist": [
             {
@@ -2464,7 +2464,7 @@
         },
         {
           "level": 4,
-          "name": "선봉주파",
+          "name": "선봉주파[先鋒走破]",
           "desc": "자신의 속도가 대상보다 높으면,\n- 최종 위력 +1\n- (자신의 [BreakthroughHorse] x <style=\"highlight\">20</style>)%만큼 피해량이 증가 (최대 <style=\"highlight\">80</style>%)\n\n자신의 (보호막 수치 x 2)% 만큼 피해량이 증가 (최대 50%)\n\n[BeforeUse] 자신의 [BreakthroughHorse]가 5면, 전부 소모하여 ‘흑풍마각월참’으로 발동됨\n[WhenUse] [LegStrengthHorseYisang] 3 얻음\n[WhenUse] 대상의 [Burst]과 [Vibration]의 합 5당, 코인 위력 + 1 (최대 2)\n<style=\"highlight\">[WhenUse] 자신의 [BreakthroughHorse]가 3 이상이면, 모든 코인이 [SuperCoin]으로 변경됨</style>",
           "coinlist": [
             {

@@ -141,7 +141,7 @@
                   "desc": "[OnSucceedAttackHead] 다음 턴에 [AttackUp] 1 얻음"
                 },
                 {
-                  "desc": "[OnSucceedAttack] [Binding] 3 부여"
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Binding] 3 부여"
                 },
                 {
                   "desc": "[CriticalOnSucceedAttack] 이 코인 재사용 (최대 2회)"

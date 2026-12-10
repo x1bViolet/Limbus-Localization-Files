@@ -1,0 +1,19 @@
+{
+  "dataList": [
+    {
+      "id": "CrazyWeiBokGak",
+      "name": "광폭화",
+      "excludeAutoLink": true,
+      "desc": "- 공격 레벨 10 감소\n- 턴 종료 시 각력【오】 효과로 방어 레벨을 얻지 않고, 공격 레벨 증가를 각력【오】 수치 만큼 얻음",
+      "summary": "",
+      "flavor": "“…아가씨를 해하려는 모든 것들을… 짓밟아 죽이리…”"
+    },
+    {
+      "id": "SnakePoisonJinBokGak",
+      "name": "퍼지는 뱀 독",
+      "excludeAutoLink": true,
+      "desc": "- 공격 레벨 3 감소\n- 방어 레벨 3 감소\n- 합 진행 시 최대 체력의 1%만큼 피해를 받음",
+      "summary": ""
+    }
+  ]
+}

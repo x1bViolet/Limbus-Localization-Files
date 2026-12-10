@@ -301,6 +301,10 @@
       "name": "[전투 종료 시]"
     },
     {
+      "id": "AlwaysUseEGOPassive2081131",
+      "name": "[가주 후보 이스마엘 전용 상시 효과]"
+    },
+    {
       "id": "SynergyActivationConditions",
       "name": "[발동 조건]"
     },

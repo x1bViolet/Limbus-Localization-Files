@@ -2203,6 +2203,30 @@
     {
       "id": "introduce_sentence_276",
       "content": "그래, {0}(을/를) 잣고 싶나?"
+    },
+    {
+      "id": "introduce_word_277",
+      "content": "절명시"
+    },
+    {
+      "id": "introduce_sentence_277",
+      "content": "주군께서 네 {0}(을/를) 듣고자 하셨으니."
+    },
+    {
+      "id": "introduce_word_278",
+      "content": "주정꾼"
+    },
+    {
+      "id": "introduce_sentence_278",
+      "content": "{0} 처음 보시는가?"
+    },
+    {
+      "id": "introduce_word_279",
+      "content": "구름"
+    },
+    {
+      "id": "introduce_sentence_279",
+      "content": "더러운 피를 머금어 줄 {0} 한 점 없으니."
     }
   ]
 }

@@ -223,7 +223,7 @@
         {
           "level": 1,
           "name": "이 앞을 지나갈 순 없다…!",
-          "desc": "[Vibration] 위력이 가장 적은 적을 타겟팅 함\n[WhenUse] 대상에게 [Vibration]이 없으면, 기본 위력 -5\n[BeforeAttack] 대상에게 [Vibration]이 없으면, 피해량 90% 감소\n[DefeatDuel] 기본 위력 4 감소\n[DefeatDuel] 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "desc": "[Vibration] 위력이 가장 적은 적을 타겟팅 함\n[WhenUse] 대상에게 [Vibration]이 없으면, 기본 위력 -5\n[WhenUse] 대상의 [Vibration] 2당 기본 위력 +1 (최대 5)\n[BeforeAttack] 대상에게 [Vibration]이 없으면, 피해량 90% 감소\n[DefeatDuel] 기본 위력 4 감소\n[DefeatDuel] 이 스킬의 피해로 대상이 흐트러지지 않음",
           "coinlist": [
             {
               "coindescs": [
@@ -748,7 +748,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst] 횟수 2 부여"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst] 횟수 2 증가"
                 }
               ]
             },
@@ -768,7 +768,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst] 횟수 3 부여"
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst] 횟수 3 증가"
                 }
               ]
             },

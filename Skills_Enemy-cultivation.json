@@ -71,7 +71,7 @@
                   "desc": "[OnSucceedAttack] [Burst] 8 부여"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 다음 턴에 [BurstPoison] 부여"
+                  "desc": "[OnSucceedAttack] [BurstPoison] 부여"
                 }
               ]
             }
@@ -163,7 +163,7 @@
                   "desc": "[OnSucceedAttack] [Burst] 횟수 1 증가"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 다음 턴에 [BurstPoison] 부여 (스킬당 1회)"
+                  "desc": "[OnSucceedAttack] [BurstPoison] 부여 (스킬당 1회)"
                 }
               ]
             },
@@ -237,7 +237,7 @@
         {
           "level": 1,
           "name": "사신장완(蛇伸長腕)",
-          "desc": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 8 당 코인 위력 +1 (최대 3)\n[BeforeAttack] 자신에게 [SnakeStance]이 있으면, 공격 가중치 2 증가\n- [WideAreaRampage] 스킬이 됨.\n- 같은 대상을 공격했을 경우, 대상의 [Burst] 횟수가 2 이하면, [Burst] 횟수 1 증가, [BurstPoison] 1 소모\n[WinDuel] 모든 대상에게 [Burst] 횟수 1 증가",
+          "desc": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 8 당 코인 위력 +1 (최대 3)\n[BeforeAttack] 자신에게 [SnakeStance]이 있으면, 공격 가중치 2 증가\n- [WideAreaRampage] 스킬이 됨.\n- 같은 대상을 공격했을 경우, 대상의 [Burst] 횟수가 1 이하면, [Burst] 횟수 1 증가, [BurstPoison] 1 소모\n[WinDuel] 모든 대상에게 [Burst] 횟수 1 증가",
           "coinlist": [
             {
               "coindescs": [
@@ -287,13 +287,13 @@
                   "desc": "자신에게 [SnakeStance]이 있으면, 피해량 +100%"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 자신의 [SnakeStance]당 [BurstPoison] 5 소모 (턴 당 1회)"
+                  "desc": "[OnSucceedAttack] 자신에게 [SnakeStance]이 있으면, [BurstPoison] 5 소모"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Burst] 10 부여"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 다음 턴에 [BurstPoison] 부여"
+                  "desc": "[OnSucceedAttack] [BurstPoison] 부여"
                 }
               ]
             }
