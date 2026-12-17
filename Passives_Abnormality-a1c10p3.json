@@ -30,7 +30,7 @@
     {
       "id": 148504,
       "name": "完璧保存",
-      "desc": "戦闘中、自分の[ChargeNoir]回数を\n累計10消耗するたびに[ChargeNoir]威力1を得る\n\nターン開始時、自分の[ChargeNoir]威力が3、[ChargeNoir]回数が10未満なら、\n自分の[ChargeNoir]回数が5増加\n\n[ChargeNoir]のターン終了時に回数が1減少する効果が発動しない",
+      "desc": "戦闘中、自分の[ChargeNoir]回数を\n累計10消耗するたびに[ChargeNoir]威力1を得る\n\n[ChargeNoir]のターン終了時に回数が1減少する効果が発動しない",
       "flavor": "シーシュポスシステム上、この保存は完璧に保存される。",
       "summary": "[ChargeNoir]回数を累計で消耗すると[ChargeNoir]威力を得る\n[ChargeNoir]回数がターン終了時に減少しない"
     },

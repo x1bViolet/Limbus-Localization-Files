@@ -4637,32 +4637,12 @@
       "content": "E.G.O幻想解析"
     },
     {
-      "id": "limtochess_egogrowth_desc",
-      "content": "装着中のE.G.Oを選び、E.G.O汎用欠片を使って幻想解析段階を上げます。上げた段階は今回の構築中のみ維持されます。"
-    },
-    {
       "id": "limtochess_egogrowth_slot_change",
       "content": "幻想解析{0}段階 ▶ {1}段階"
     },
     {
       "id": "limtochess_egogrowth_slot_max",
       "content": "幻想解析{0}段階（最高段階）"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost",
-      "content": "E.G.O汎用欠片が{0}個必要"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost_short",
-      "content": "E.G.O汎用欠片が{0}個必要（不足）"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_max",
-      "content": "既に最高段階です。"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_short",
-      "content": "E.G.O汎用欠片が不足しています。"
     },
     {
       "id": "limtochess_egogrowth_confirm",
@@ -4805,10 +4785,6 @@
       "content": "+"
     },
     {
-      "id": "limtochess_egogrowth_desc_stored",
-      "content": "装着中または保管中のE.G.Oを選び、E.G.O汎用欠片を使って幻想解析段階を上げます。保管中のE.G.Oは、その囚人が加入すると上げた段階で装着されます。上げた段階は今回の構築中のみ維持されます。"
-    },
-    {
       "id": "limtochess_egogrowth_slot_stored",
       "content": "{0}・保管中"
     },
@@ -4913,14 +4889,6 @@
       "content": "E.G.Oの幻想解析を行う囚人を選択してください。"
     },
     {
-      "id": "limtochess_egogrowth_back",
-      "content": "囚人選択へ"
-    },
-    {
-      "id": "limtochess_egogrowth_sinner_head",
-      "content": "{0}のE.G.Oの幻想解析を行います。"
-    },
-    {
       "id": "limtochess_egogrowth_cancel",
       "content": "キャンセル"
     },
@@ -4929,12 +4897,24 @@
       "content": "確認"
     },
     {
-      "id": "limtochess_egogrowth_current_deck",
-      "content": "現在の編成を確認"
-    },
-    {
       "id": "limtochess_sideview_focus_badge",
       "content": "フォーカス：{0}"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "E.G.O汎用欠片の個数"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "E.G.O汎用欠片が不足しています。"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "全てのE.G.Oが既に最高段階です。"
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "{0}のE.G.Oの幻想解析段階が{1}段階から{2}段階に上昇しました。"
     }
   ]
 }
