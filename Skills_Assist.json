@@ -572,7 +572,7 @@
         },
         {
           "level": 5,
-          "name": "Crimson Spring Fifth Form - 花 (Blossom)",
+          "name": "Crimson Spring Fifth Form - Blossom (花)",
           "desc": "[BeforeAttack] Gain +1 Atk Weight for every 3 types of negative effects on target (max 2)\n[WhenUse] If target has 5+ types of negative effects, Base Power +5\n[WhenUse] Coin Power +1 for every 3 ([Burst] + [Burst] Count on target) (max 5)\n[WinDuel] Inflict +2 [Burst] Count\n[WhenUse] Gain 5 [Breath] and +2 [Breath] Count",
           "coinlist": [
             {

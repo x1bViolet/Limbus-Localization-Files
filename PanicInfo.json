@@ -149,6 +149,12 @@
       "panicName": "Imitation of a Father",
       "lowMoraleDescription": "- Turn Start: Gain 5 [Combustion] and 5 [Laceration]",
       "panicDescription": "- Turn Start: Gain 5 [Combustion], +3 [Combustion] Count, 5 [Laceration], and +3 [Laceration] Count"
+    },
+    {
+      "id": 1127,
+      "panicName": "Night Drifter of the Drunken Palm",
+      "lowMoraleDescription": "Take +10% damage; deal +30% damage with Counterattacks",
+      "panicDescription": "Final Power +1; take +20% damage; deal +50% damage with Counterattacks"
     }
   ]
 }

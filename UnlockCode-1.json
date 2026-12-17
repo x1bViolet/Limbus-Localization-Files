@@ -230,6 +230,20 @@
       "id": 9129,
       "openCondition": "Clear The 10th Walpurgis Night",
       "relatedChapterText": "The 10th Walpurgis Night"
+    },
+    {
+      "id": 9130,
+      "openCondition": "Clear Spring Cultivation BokGak",
+      "openConditionNumber": "Clear 8.5-12 on Hard Difficulty",
+      "relatedChapterText": "Spring Cultivation BokGak"
+    },
+    {
+      "id": 913020,
+      "openCondition": "Clear Reflectrial][lairtcelfeR - Spring Cultivation BokGak on Normal Difficulty"
+    },
+    {
+      "id": 913021,
+      "openCondition": "Clear Reflectrial][lairtcelfeR - Spring Cultivation BokGak on Hard Difficulty"
     }
   ]
 }

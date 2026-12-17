@@ -95,7 +95,7 @@
     {
       "id": 9312,
       "name": "Bottle of Clear Wine",
-      "desc": "When an Identity with an Attack Skill that applies or gains [Breath] Potency or [Breath] Count hits Critically, gain 1 [CriticalDamageUp] next turn (once per turn per Identity)\n- If the Skill inflicts [Burst] Potency or [Burst] Count, gain 2 [CriticalDamageUp] instead\n\n[<noparse>Night Drifter of the Drunken Palm</noparse> Sinclair Exclusive Effect]\nUpon entering the Encounter for the first time, gain 1 [DrunkAwakeningAlly] (once per Encounter)\n\nIf this unit has 4+ [SipOfAlcoholAlly], take -20% damage\n\nBase Attack Skills used against enemies that have 15+ [Burst] Potency gain +(8 / # of Coints) Final Power (min 1, rounded down)",
+      "desc": "When an Identity with an Attack Skill that applies or gains [Breath] Potency or [Breath] Count hits Critically, gain 1 [CriticalDamageUp] next turn (once per turn per Identity)\n- If the Skill inflicts [Burst] Potency or [Burst] Count, gain 2 [CriticalDamageUp] instead\n\n[<noparse>Night Drifter of the Drunken Palm</noparse> Sinclair Exclusive Effect]\nUpon entering the Encounter for the first time, gain 1 [DrunkAwakeningAlly] (once per Encounter)\n\nIf this unit has 4+ [SipOfAlcoholAlly], take -20% damage\n\nBase Attack Skills used against enemies that have 15+ [Burst] Potency gain +(8 / # of Coins) Final Power (min 1, rounded down)",
       "simpleDesc": [
         {
           "abilityID": 9312,

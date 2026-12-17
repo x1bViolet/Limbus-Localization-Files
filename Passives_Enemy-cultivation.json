@@ -45,7 +45,7 @@
         {
             "id": 9102603,
             "name": "If I lend my ear to the inner self...",
-            "desc": "When Staggered, activate the following effects\n- Does not take HP damage for this turn\n- Remove all removable negative effect on self\n- End the turn\n\nTurn Start: if this unit is Staggered, recover from Stagger; then, gain [StudySignSinclair] (once per Encounter)\n- Every Skill used after this activates becomes Unbreakable Coins",
+            "desc": "At 70% HP, activate the following effects\n- Does not take HP damage for this turn\n- Remove all removable negative effect on self\n- End the turn\n\nTurn Start: if this unit is at 70% HP or lower, recover from Stagger; then, gain [StudySignSinclair] (once per Encounter)\n- If this unit has remaining Stagger Thresholds, remove them\n- Every Skill used after this activates becomes Unbreakable Coins",
             "summary": ""
         }
     ]

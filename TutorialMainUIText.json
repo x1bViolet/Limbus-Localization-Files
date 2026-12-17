@@ -5987,6 +5987,14 @@
     {
       "id": "TutoEvent9130_P12_D1",
       "content": "Even after the event fully ends, you will be able to experience the Spring Cultivation combat Encounters and view its story anytime at the Driverside - [Deviazione] and Theater - [Detour Tales]."
+    },
+    {
+      "id": "TutoBossraid_P7_D2",
+      "content": "Turn limits are applied to each Team Loadout."
+    },
+    {
+      "id": "TutoBossraid_P8_D2",
+      "content": "Exceeding the turn limit or opting to end the battle on your current loadout will save the state of battle progression (Boss Unit's Combat Phase, Boss Unit's HP, and E.G.O Resources owned).\n\nYou may continue progressing through the battle with the next loadout."
     }
   ]
 }
