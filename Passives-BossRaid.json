@@ -176,6 +176,75 @@
         "id": 502001,
         "name": "맹호표탄 지원",
         "desc": "턴 시작 시, [Vulnerable] 3 얻음\n턴 종료 시, 뇌횡에게 [BulletPropellantSpecial]을 지원함.\n\n사망 시, 다음 턴에 뇌횡이 [Vulnerable] 1 얻음"
-      }
+      },
+    {
+      "id": 502101,
+      "name": "뱀은 머리부터 노려야 하거늘",
+      "desc": "일정 턴 수 마다 살아있는 <color=#ff6000><mark color=#ff000040><b><u>흑수 - 사</color></mark></b></u> 아군 1명을 타겟으로 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬을 사용함</color></mark></b></u>\n\n해당 턴 종료시 <color=#ff6000><mark color=#ff000040><b><u>지정한 흑수 - 사가 사망한 상태면</color></mark></b></u>, 취수야객이 [DrunkTeacher]을 1 얻음\n- 턴 시작시 자신의 [DrunkTeacher] 수치만큼 [DrunkTeaching]을 보유하지 않은 수감자에게 [DrunkTeaching] 부여\n\n<color=#ff6000><mark color=#ff000040><b><u>처치하지 못했으면, 다음 턴에 해당 흑수 - 사가 ‘뱀 휩쓸기’를 사용함</color></mark></b></u>\n- 턴 종료시 해당 흑수 - 사가 흐트러짐 상태면, 다음 턴 시작시 흐트러짐 해제\n\n체력이 60% 이하면, 페이즈 변경\n- 흐트러짐 상태면, 흐트러짐 해제\n- 1페이즈에서 얻은 [DrunkTeaching]은 페이즈가 변경되어도 유지됨",
+      "flavor": "수업이 아니라고 그새 해이해졌는가?"
+    },
+    {
+      "id": 502102,
+      "name": "혈적성하(血滴成河)",
+      "desc": "턴 종료 시 [Laceration]이 10 이상인 수감자가 한 명이라도 있을 경우 아래 효과 발동\n- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여\n(수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)"
+    },
+    {
+      "id": 502103,
+      "name": "취수야객 - 전 동부십검",
+      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]으로 받는 피해량 -30%\n\n정신력이 -15미만으로 감소하지 않음\n\n패닉 변경 불가 효과가 적용되며, 턴 종료시 정신력이 -15면 정신력이 45로 변경됨"
+    },
+    {
+      "id": 502104,
+      "name": "사영전투",
+      "desc": "동일한 대상과의 합 횟수가 10 이상이 되면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)"
+    },
+    {
+      "id": 502201,
+      "name": "기회포착",
+      "desc": "체력이 가장 적은 수감자 우선 타겟팅 (동률일 경우, 속도가 높은 대상 우선 타겟팅)\n\n취수야객의 <color=#ff6000><mark color=#ff000040><b><u>‘뱀 잡을 준비 하시게’ 스킬에 타겟이 된 다음 턴에</color></mark></b></u> 수감자에게 ‘뱀 휩쓸기’을 사용함",
+      "flavor": "뱀은 때를 노린다. 그때가 오기 전에 목을 쳐야 한다."
+    },
+    {
+      "id": 502202,
+      "name": "흑수",
+      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]으로 받는 피해량 -30%\n\n[PanicChangeLock] 효과가 적용되며, 턴 종료시 패닉 상태면 정신력이 0으로 변경됨"
+    },
+    {
+      "id": 502301,
+      "name": "혈적성하(血滴成河)",
+      "desc": "턴 종료 시 [Laceration]이 10 이상인 수감자가 한 명이라도 있을 경우 아래 효과 발동\n- [Laceration]을 가지고 있는 수감자에게 [Laceration] 위력 5씩 소모해서 [DrunkBlood] 1 부여 (수감자당 턴당 3회, 대상의 [DrunkBlood]이 최댓값이면 발동하지 않음, [Laceration] 위력을 많이 보유한 순으로 적용)"
+    },
+    {
+      "id": 502302,
+      "name": "취수야객 - 전 동부십검",
+      "desc": "[Combustion], [Laceration], [Vibration], [Sinking]으로 받는 피해량 -30%\n\n정신력이 -15미만으로 감소하지 않음\n\n패닉 변경 불가 효과가 적용되며, 턴 종료시 정신력이 -15면 정신력이 45로 변경됨"
+    },
+    {
+      "id": 502303,
+      "name": "사영전투",
+      "desc": "동일한 대상과의 합 횟수가 10 이상이 되면, 합 위력이 현재 (합 횟수/10)만큼 무작위로 증가 또는 감소 (소수점 버림)"
+    },
+    {
+      "id": 502304,
+      "name": "맛난 술",
+      "desc": "턴 시작 시 자신의 [SipOfAlcoholJin]이 최댓값이면, [SipOfAlcoholJin] 3 소모하고 [DrunkAwakeningHard]을 획득하고 <color=#ff6000><mark color=#ff000040><b><u>자신의 잃은 체력 10%당 정신력 10 회복</color></mark></b></u>"
+    },
+    {
+      "id": 502305,
+      "name": "취수낭랑[醉睡浪浪]",
+      "desc": "페이즈 변경 및 스테이지 시작시, 정신력을 30까지 회복하고 <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>\n\n[DrunkShieldTurn]가 0이면, <color=#ff6000><mark color=#ff000040><b><u>‘취고(醉靠)’ 스킬을 장착함</color></mark></b></u>\n- 해당 스킬을 사용한 <color=#ff6000><mark color=#ff000040><b><u>다음 턴 종료시까지 보호막이 유지</color></mark></b></u>된 후 해당 턴 종료시 보호막이 남아있을 경우 <color=#ff6000><mark color=#ff000040><b><u>[DrunkIntoxication] 1 얻고 보호막이 제거됨</color></mark></b></u>\n- 해당 스킬로 얻은 <color=#ff6000><mark color=#ff000040><b><u>보호막이 전부 파괴</color></mark></b></u>되었으면, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 [Vulnerable]을 2 얻고 해당 턴을 종료함</color></mark></b></u>\n\n보호막이 제거되었으면, 다음 턴에 [DrunkShieldTurn] 3, [DrunkEmpty] 1을 얻음\n\n[DrunkEmpty]를 얻은 턴 종료시, [DrunkEmpty]를 제거 하고, <color=#ff6000><mark color=#ff000040><b><u>다음 턴에 속도가 1로 고정되며 ‘진 - 진진종참’을 가시춘에게 우선 사용함</color></mark></b></u>\n- 해당 스킬의 타겟이 <color=#ff6000><mark color=#ff000040><b><u>가시춘이면, 타겟 변경이 불가함</color></mark></b></u>",
+      "flavor": "급히 지은 이름치고는 운치가 있구나."
+    },
+    {
+      "id": 40004401,
+      "name": "가주",
+      "desc": "정신력이 45로 고정됨\n\n<color=#ff6000><mark color=#ff000040><b><u>특정 패턴을 제외하고 취수야객의 타겟이 되지 않음</color></mark></b></u>",
+      "flavor": "사람을 이끄는 자들은 제각각의 방식으로 사람을 이끕니다. 누군가는 정으로 작은 무리를 이끌고, 누군가는 정신적 신념 아래 이끌고, 누군가는 종교적 믿음으로 이끌겠지요. 그중에서도 누구보다 많은 것을 짊어지고, 정치로 치세를 펼치고자 하는 이를 다스리는 자라 하니, 가주를 다스리는 자라 일컫는 것입니다."
+    },
+    {
+      "id": 40004402,
+      "name": "취수낭랑-춘[醉睡浪浪-春]",
+      "desc": "스테이지 첫 등장시, 속도 최솟값, 최댓값이 15 증가하고, <color=#ff6000><mark color=#ff000040><b><u>‘조기’</color></mark></b></u>를 추가로 장착함\n\n취수야객이 <color=#ff6000><mark color=#ff000040><b><u>보호막</color></mark></b></u> 획득 스킬을 장착했거나 취수야객에게 <color=#ff6000><mark color=#ff000040><b><u>보호막</color></mark></b></u>이 있으면 <color=#ff6000><mark color=#ff000040><b><u>‘파훼’</color></mark></b></u>를 장착함\n\n취수야객이 <color=#ff6000><mark color=#ff000040><b><u>진 - 진진종참 장착 시</color></mark></b></u> 속도가 1로 고정되고 <color=#ff6000><mark color=#ff000040><b><u>‘취수낭랑’</color></mark></b></u>을 장착함"
+    }
   ]
 }

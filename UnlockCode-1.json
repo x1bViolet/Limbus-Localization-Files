@@ -230,6 +230,20 @@
       "id": 9129,
       "openCondition": "제10회 발푸르기스의 밤 클리어",
       "relatedChapterText": "제10회 발푸르기스의 밤"
+    },
+    {
+      "id": 9130,
+      "openCondition": "절차탁춘 BokGak 클리어",
+      "openConditionNumber" : "8.5-12 Hard 클리어",
+      "relatedChapterText": "절차탁춘 BokGak"
+    },
+    {
+      "id": 913020,
+      "openCondition": "사영전투][투전영사 - 절차탁춘 BokGak Normal 난이도 클리어"
+    },
+    {
+      "id": 913021,
+      "openCondition": "사영전투][투전영사 - 절차탁춘 BokGak Hard 난이도 클리어"
     }
   ]
 }

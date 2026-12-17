@@ -4637,32 +4637,12 @@
       "content": "E.G.O 환상 해석"
     },
     {
-      "id": "limtochess_egogrowth_desc",
-      "content": "장착한 E.G.O를 골라 E.G.O 범용 조각으로 환상 해석 단계를 올립니다. 올린 단계는 이번 구축에서만 유지됩니다."
-    },
-    {
       "id": "limtochess_egogrowth_slot_change",
       "content": "환상 해석 {0}단계 ▶ {1}단계"
     },
     {
       "id": "limtochess_egogrowth_slot_max",
       "content": "환상 해석 {0}단계 (최고 단계)"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost",
-      "content": "E.G.O 범용 조각 {0}개 필요"
-    },
-    {
-      "id": "limtochess_egogrowth_slot_cost_short",
-      "content": "E.G.O 범용 조각 {0}개 필요 (부족)"
-    },
-    {
-      "id": "limtochess_egogrowth_notice_max",
-      "content": "이미 최고 단계입니다."
-    },
-    {
-      "id": "limtochess_egogrowth_notice_short",
-      "content": "E.G.O 범용 조각이 부족합니다."
     },
     {
       "id": "limtochess_egogrowth_confirm",
@@ -4805,10 +4785,6 @@
       "content": "+"
     },
     {
-      "id": "limtochess_egogrowth_desc_stored",
-      "content": "장착하거나 보관 중인 E.G.O를 골라 E.G.O 범용 조각으로 환상 해석 단계를 올립니다. 보관 중인 E.G.O는 그 수감자를 영입하면 올린 단계로 장착됩니다. 올린 단계는 이번 구축에서만 유지됩니다."
-    },
-    {
       "id": "limtochess_egogrowth_slot_stored",
       "content": "{0} · 보관 중"
     },
@@ -4913,14 +4889,6 @@
       "content": "E.G.O 환상해석을 진행할 수감자를 선택해 주세요."
     },
     {
-      "id": "limtochess_egogrowth_back",
-      "content": "수감자 선택으로"
-    },
-    {
-      "id": "limtochess_egogrowth_sinner_head",
-      "content": "{0}의 E.G.O 환상해석을 진행합니다."
-    },
-    {
       "id": "limtochess_egogrowth_cancel",
       "content": "취소"
     },
@@ -4929,12 +4897,24 @@
       "content": "확인"
     },
     {
-      "id": "limtochess_egogrowth_current_deck",
-      "content": "현재 편성 확인"
-    },
-    {
       "id": "limtochess_sideview_focus_badge",
       "content": "포커스: {0}"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "E.G.O 범용 조각 개수"
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "E.G.O 범용 조각이 부족합니다."
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "모든 E.G.O가 이미 최고 단계입니다."
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "{0} E.G.O의 환상 해석 단계가 {1}단계에서 {2}단계로 상승했습니다."
     }
   ]
 }

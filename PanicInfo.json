@@ -149,6 +149,12 @@
       "panicName": "모조된 아비",
       "lowMoraleDescription": "- 턴 시작 시, [Combustion] 5, [Laceration] 5 얻음",
       "panicDescription": "- 턴 시작 시, [Combustion] 5, [Combustion] 횟수 3, [Laceration] 5, [Laceration] 횟수 3 얻음"
+    },
+    {
+      "id": 1127,
+      "panicName": "취수야객",
+      "lowMoraleDescription": "받는 피해량 +10%, 반격으로 주는 피해량 +30%",
+      "panicDescription": "최종 위력 1 증가, 받는 피해량 +20%, 반격으로 주는 피해량 +50%"
     }
   ]
 }

@@ -1020,6 +1020,622 @@
           ]
         }
       ]
+    },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "전선참(前旋斬)",
+          "desc": "[WhenUse] [Breath] 5 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "인도주(咽道酒)",
+          "desc": "[WhenUse] [Breath] 횟수 3 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "낙주(落酒)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 3)\n[WhenUse] [Breath] 5 얻음\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 횟수 3 증가"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취(取)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 3)\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "대상의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 20%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>이 코인 1회 재사용</color></mark></b></u> (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "진진종참(眞鎭終斬)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>메인 타겟에게 [DrunkBlood]가 있으면</color></mark></b></u>, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "메인 타겟의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)"
+                },
+                {
+                  "desc": "대상의 [DrunkBlood] 1당 피해량 +10% (최대 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 5)%만큼 색욕 피해"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취영보(醉影步)",
+          "desc": "[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>현재 생존한 자신 제외 아군 1명당</color></mark></b></u> 기본 위력 +3 (최대 12)\n[OnSucceedEvade] [Breath] 3 얻음\n[EndBattle] [Breath] 횟수 2 얻음",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "뱀 잡을 준비 하시게",
+          "desc": "[SupportAlly]\n체력이 가장 적은 <color=#ff6000><mark color=#ff000040><b><u>흑수 - 사</color></mark></b></u>를 타겟으로 함 (대상이 없으면 스킬 취소)\n[CantChangeTarget]\n[EndSkill] 대상이 아군이면, <color=#ff6000><mark color=#ff000040><b><u>[Vulnerable] 5 부여</color></mark></b></u>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "전선참(前旋斬)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] [SipOfAlcoholJin] 1 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "낙주(落酒)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] [SipOfAlcoholJin] 1 얻음\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 횟수 3 증가"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취(取)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 4)\n[WhenUse] [SipOfAlcoholJin] 1 얻음\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "대상의 [Laceration] 위력과 [Laceration] 횟수의 합 당 피해량 +1% (최대 40%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>이 코인 1회 재사용</color></mark></b></u> (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "진진종참(眞鎭終斬)",
+          "desc": "[WhenUse] 대상의 [Laceration] 위력과 자신의 [Breath] 위력의 합 3당 최종 위력 +1 (최대 6)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>메인 타겟에게 [DrunkBlood]가 있으면</color></mark></b></u>, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "메인 타겟의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)"
+                },
+                {
+                  "desc": "대상의 [DrunkBlood] 1당 피해량 +10% (최대 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 5)%만큼 색욕 피해"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "진 - 진진종참(眞-眞鎭終斬)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>이 스킬은 가시춘을 우선 타겟으로 함</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>이 스킬을 장착한 턴에 공격 스킬로 피격 시, [ResultReduction] 1 얻음 (최대 7)</color></mark></b></u>\n[WhenUse] 자신에게 [DrunkIntoxication]가 있으면, 최종 위력 +1, 피해량 +30%\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill] 자신의 [DrunkIntoxication]를 제거하고 이번 턴 종료",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "메인 타겟의 ([Laceration] + [Laceration] 횟수)당 피해량 +1% (최대 100%)"
+                },
+                {
+                  "desc": "대상의 [DrunkBlood] 1 당 피해량 +10% (최대 50%)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 10 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 10)%만큼 색욕 피해"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취고(醉靠)",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]를 제거함\n(이 효과로 얻은 보호막은 턴 종료시에도 사라지지 않음)\n[WhenUse] [Breath] 6 얻음, 자신의 [Breath] 횟수 6 증가",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취회공(醉回攻)",
+          "desc": "[DuelCounter]\n[WhenUse] 대상에게 [DrunkBlood]가 있으면, 피해량 +50%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [SlashResistDown] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량의 (대상의 [DrunkBlood] x 5)%만큼 색욕 피해"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "신장완(伸長腕)",
+          "desc": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 6당 최종 위력 +1 (최대 2)\n[WhenUse] 자신의 [Breath] 횟수 4 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 4 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 대상에게 [BurstPoison]이 있으면, [Burst] 횟수 2 증가"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "사감완(蛇噛腕)",
+          "desc": "[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 6당 최종 위력 +1 (최대 3)\n[WhenUse] [Breath] 위력 4 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 대상에게 [BurstPoison]이 있으면, [Burst] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "음격관사(陰擊貫蛇)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>자신에게 [SnakeStance], 대상에게 [BurstPoison]이 있다면 합 불가 스킬이 됨</color></mark></b></u>\n[WhenUse] 자신의 [Breath] 위력과 대상의 [Burst] 위력의 합 6당 최종 위력 +2 (최대 10)\n[WinDuel] 대상의 [Burst] 횟수 2, 자신의 [Breath] 횟수 2 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "자신의 [SnakeStance]당 피해량 +25% (최대 50%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 8 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [SnakeStance]당 [BurstPoison] 3 소모"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison] 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "기회를 찾지",
+          "desc": "[CanDuelGuard]\n[StartBattle] [SnakeStance] 3 얻음 (스킬당 1회)\n[WhenUse] 대상의 [Burst] 4당 최종 위력 +1 (최대 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "뱀 휩쓸기",
+          "desc": "[WhenUse] 모든 공격 대상의 [Burst] 위력의 합 4당 최종 위력 +1, 피해량 +15% (최대 5/75%)\n[DefeatDuel] 피해량이 75%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 2 증가"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Burst] 15 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison] 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BurstPoison] 전부 소모"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "조기[調息]",
+          "desc": "[WhenUse] 대상의 [Burst] 횟수 2 증가\n[WhenUse] 모든 수감자에게 [Breath] 5 부여, [Breath] 횟수 3 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 6 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "조력[助力]",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>편성 순서가 빠른 행동 가능한 수감자</color></mark></b></u>를 타겟으로 지정함\n[EndSkill] 대상이 아군이면, [AttackDmgUp] 2, [AttackUp] 3 부여",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "파훼[破毀]",
+          "desc": "[WhenUse] 대상의 [Burst] 횟수 2 증가\n[WhenUse] 모든 수감자에게 [Breath] 5 부여, [Breath] 횟수 3 증가",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 6 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VulnerableShieldChun] 4 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "취수낭랑[醉睡浪浪]",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>이 스킬은 취수야객을 타겟으로 함</color></mark></b></u>\n[WhenUse] 대상의 [Burst] 횟수 2 증가\n[WhenUse] [Breath] 10 얻음, [Breath] 횟수 2 증가\n[StartDuel] 자신의 코인 앞면 확률 100% 고정",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 7 부여, [Burst] 횟수 2 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Vulnerable] 4 부여"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] 피해량 +300%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
