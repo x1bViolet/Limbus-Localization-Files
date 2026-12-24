@@ -3,7 +3,7 @@
     {
       "id": 114501,
       "name": "親指幹部 カポIIII",
-      "desc": "[Combustion]・[Laceration]・[Vibration]・[Burst]・[Sinking]による被ダメージ量 -30%\n\n[BulletPropellant]を消耗するコインをトスするとき、[BulletPropellant]がない場合でも攻撃をキャンセルしない代わりに該当コイン的中時に[Combustion]付与、[Combustion]回数増加が発動しない\n\nマッチ進行時、(1 + マッチを進行した回数 ÷ 3)だけ、対象の[Vibration]回数が増加\n(最大3, 1つの対象へ1ターンにつき最大3回適用)"
+      "desc": "[Combustion]・[Laceration]・[Vibration]・[Burst]・[Sinking]による被ダメージ量 -30%\n\n[BulletPropellant]を消耗するコインをトスするとき、[BulletPropellant]がない場合でも攻撃をキャンセルしない代わりに該当コイン的中時に[Combustion]付与、[Combustion]回数増加が発動しない\n\nマッチ進行時、(1 + マッチ発数 ÷ 3)だけ、対象の[Vibration]回数が増加\n(最大3, 1つの対象へ1ターンにつき最大3回適用)"
     },
     {
       "id": 114502,
@@ -33,7 +33,7 @@
     {
       "id": 114507,
       "name": "天退星",
-      "desc": "ターン終了時点で体力が60%以下になるか、次のターンに強力な攻撃(「快刀亂麻」)を今回の戦闘にて2回目に使用するのであれば、次のターンにパターンが変更される\n- 該当ターン開始時、[Irritation]1を得る\n- 該当ターン開始時、[BulletPropellantSpecial]18を得て即装填\n・ [BulletPropellantSpecial]を全て消耗する場合、この効果が[BulletPropellant]に変更されて次のターンに厳格な親指 ソルダート2名を召喚し、[BulletPropellantSpecial]を補給\n- 混乱状態なら、混乱を解除"
+      "desc": "ターン終了時点で体力が60%以下になっているか、次のターンにこの戦闘で2回目の強力な攻撃(「快刀亂麻」)を使用する予定なら、次のターンにパターンが変更される\n- 該当ターン開始時、[Irritation]1を得る\n- 該当ターン開始時、[BulletPropellantSpecial]18を得て即装填\n・ [BulletPropellantSpecial]を全て消耗する場合、この効果が[BulletPropellant]に変更されて次のターンに厳格な親指 ソルダート2名を召喚し、[BulletPropellantSpecial]を補給\n- 混乱状態なら、混乱を解除"
     },
     {
       "id": 114508,

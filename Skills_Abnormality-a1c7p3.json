@@ -1853,7 +1853,7 @@
         {
           "level": 1,
           "name": "キキッ",
-          "desc": "[WinDuel] マッチ回数に比例してダメージ量が増加(マッチ回数1につき +10%. 最大50%)\n[WinDuel] 次のターンに[Agility]2を得る\n[DefeatDuel] 次のターンに[Binding]2を得る",
+          "desc": "[WinDuel] マッチ発数に比例してダメージ量が増加(マッチ1発につき +10%. 最大50%)\n[WinDuel] 次のターンに[Agility]2を得る\n[DefeatDuel] 次のターンに[Binding]2を得る",
           "coinlist": [
             {
               "coindescs": [

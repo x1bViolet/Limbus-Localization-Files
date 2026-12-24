@@ -47,7 +47,7 @@
         {
           "level": 1,
           "name": "吸い取る根",
-          "desc": "[CantDuel]\n速度が最も低い[MRcAfBa]を保有する対象を攻撃\n対象の([MRcAfBa] × 10)%だけダメージ量が増加",
+          "desc": "[CantDuel]\n[MRcAfBa]を保有する対象のうち、速度が最も低い対象を攻撃\n対象の([MRcAfBa] × 10)%だけダメージ量が増加",
           "coinlist": [
             {
               "coindescs": [
@@ -99,7 +99,7 @@
         {
           "level": 1,
           "name": "撒き散らされる綿花",
-          "desc": "体力が最も低い[MRcAfBa]を保有する対象を攻撃\n[WhenUse] メインターゲットが[Laceration]を最も多く有しているなら、基本威力 +5\n[EndBattle] 次のターンに[MRcAfBb]状態が解除",
+          "desc": "[MRcAfBa]を保有する対象のうち、体力が最も低い対象を攻撃\n[WhenUse] メインターゲットが[Laceration]を最も多く保有する敵なら、基本威力 +5\n[EndBattle] 次のターンに[MRcAfBb]状態が解除",
           "coinlist": [
             {
               "coindescs": [

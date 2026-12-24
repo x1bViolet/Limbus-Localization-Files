@@ -880,7 +880,7 @@
         {
           "level": 4,
           "name": "デュラハンよ…！",
-          "desc": "[DuelCounter]\n[BeforeUse] [NightPathfinding]があるかつ、精神力が15以上なら「悲嘆し、哀嘆し、破綻せよ」で反撃(1ターンにつき1回発動)\n[StartBattle] [NightPathfinding]が無いなら、次のターンに[NightPathfinding]を1得る(1ターンにつき1回発動)\n[WhenUse] 対象の[Sinking]<style=\"highlight\">3につき</style>、コイン威力 +1<style=\"highlight\">(最大2)</style>\n<style=\"highlight\">[WinDuel] (マッチ回数 ÷ 3)だけ次のターンに[AttackUp]を得る(最大3, 1ターンにつき1回発動)</style>\n[EndBattle] [NightPathfinding]があるなら除去",
+          "desc": "[DuelCounter]\n[BeforeUse] [NightPathfinding]があるかつ、精神力が15以上なら「悲嘆し、哀嘆し、破綻せよ」で反撃(1ターンにつき1回発動)\n[StartBattle] [NightPathfinding]が無いなら、次のターンに[NightPathfinding]を1得る(1ターンにつき1回発動)\n[WhenUse] 対象の[Sinking]<style=\"highlight\">3につき</style>、コイン威力 +1<style=\"highlight\">(最大2)</style>\n<style=\"highlight\">[WinDuel] (マッチ発数 ÷ 3)だけ次のターンに[AttackUp]を得る(最大3, 1ターンにつき1回発動)</style>\n[EndBattle] [NightPathfinding]があるなら除去",
           "coinlist": [
             {},
             {

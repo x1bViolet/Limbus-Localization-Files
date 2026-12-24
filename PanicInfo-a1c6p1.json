@@ -15,8 +15,8 @@
     {
       "id": 1020,
       "panicName": "分裂",
-      "lowMoraleDescription": "マッチ進行時、各マッチごとに自分へ2ダメージ。ターン開始時に[AttackUp]1を得る。",
-      "panicDescription": "マッチ進行時、各マッチごとに自分へ3ダメージ。ターン開始時に[AttackUp]2を得る。"
+      "lowMoraleDescription": "マッチ進行時、マッチ1発ごとに自分へ2ダメージ。ターン開始時に[AttackUp]1を得る。",
+      "panicDescription": "マッチ進行時、マッチ1発ごとに自分へ3ダメージ。ターン開始時に[AttackUp]2を得る。"
     }
   ]
 }

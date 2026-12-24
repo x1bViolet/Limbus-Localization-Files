@@ -1049,7 +1049,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "このコインはメインターゲットにのみ的中する"
+                  "desc": "このコインはメインターゲットのみを攻撃する"
                 },
                 {
                   "desc": "[BulletHole]1を消耗"
@@ -1095,7 +1095,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "このコインはメインターゲットにのみ的中する<style=\"highlight\"></style>"
+                  "desc": "このコインはメインターゲットのみを攻撃する<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[BulletHole]1を消耗<style=\"highlight\"></style>"
@@ -1147,7 +1147,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "このコインはメインターゲットにのみ的中する<style=\"highlight\"></style>"
+                  "desc": "このコインはメインターゲットのみを攻撃する<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[BulletHole]1を消耗<style=\"highlight\"></style>"

@@ -304,7 +304,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットにのみ的中する</u></b></mark></color>"
+                  "desc": "このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃する</u></b></mark></color>"
                 },
                 {
                   "desc": "ダメージ量 +(自分の失った体力の比率)% (最大100%)"
@@ -438,7 +438,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチに敗北</u></b></mark></color>したなら、このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットにのみ的中</u></b></mark></color>する\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailSecondPhase]9を付与</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチに敗北</u></b></mark></color>したなら、このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃</u></b></mark></color>する\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailSecondPhase]9を付与</u></b></mark></color>"
                 },
                 {
                   "desc": "[OnSucceedAttack] メインターゲットなら、[BlackStigmata]3を付与"
@@ -612,7 +612,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットにのみ的中する</u></b></mark></color>"
+                  "desc": "このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃する</u></b></mark></color>"
                 },
                 {
                   "desc": "ダメージ量 +(自分の失った体力の比率)% (最大100%)"
@@ -756,7 +756,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチに敗北</u></b></mark></color>したなら、このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットにのみ的中</u></b></mark></color>する\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailThirdPhase]9を付与</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチに敗北</u></b></mark></color>したなら、このコインは<color=#ff6000><mark=#ff000040><b><u>メインターゲットのみを攻撃</u></b></mark></color>する\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailThirdPhase]9を付与</u></b></mark></color>"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion]2回。対象の[Vibration]回数が2減少"

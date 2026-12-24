@@ -90,7 +90,7 @@
     },
     {
       "id": "project_gs_speech_sinclair_middle_test_start",
-      "content": "一緒にはいられないですけど…応援します。"
+      "content": "一緒に参加はできませんけど…応援します。"
     },
     {
       "id": "project_gs_speech_sinclair_condition_highest",
@@ -466,11 +466,11 @@
     },
     {
       "id": "project_gs_speech_sinclair_lesson_result_4_critical_failure",
-      "content": "…何もできませんでしたね。"
+      "content": "…何も試せずじまいでしたね。"
     },
     {
       "id": "project_gs_speech_sinclair_lesson_result_5_critical_success",
-      "content": "大変だったんですね…。"
+      "content": "大変だったでしょうね…。"
     },
     {
       "id": "project_gs_speech_sinclair_lesson_result_5_success",
@@ -618,7 +618,7 @@
     },
     {
       "id": "project_gs_speech_sinclair_lesson_result_12_normal",
-      "content": "あ…はぁ？"
+      "content": "あっ…はあ？"
     },
     {
       "id": "project_gs_speech_sinclair_lesson_result_12_failure",

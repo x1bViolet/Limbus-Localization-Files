@@ -2824,7 +2824,7 @@
     {
       "id": 9104,
       "name": "灯り花",
-      "desc": "憤怒共鳴が3以上なら、[Combustion]威力・回数、または特殊火傷を付与するスキルのマッチ威力 +1\n- 憤怒完全共鳴3以上か、憤怒共鳴が6以上なら代わりにマッチ威力 +2\n\n[編成1・2番人格専用効果]\n\n味方が敵を攻撃するとき、対象の残体力が(保有した[Combustion]威力)%以下の場合(幻想体の場合は本体体力で計算)、[Combustion]威力、[Combustion]回数または特殊火傷を付与する攻撃スキルによる与ダメージ量 +50%",
+      "desc": "憤怒共鳴が3以上なら、[Combustion]威力・回数、または特殊火傷を付与するスキルのマッチ威力 +1\n- 憤怒完全共鳴3以上か、憤怒共鳴が6以上なら代わりにマッチ威力 +2\n\n[編成1・2番人格専用効果]\n\n味方が敵を攻撃するとき、対象の残体力が体力最大値の(対象の[Combustion]威力)%以下の場合(幻想体の場合は本体体力で計算)、[Combustion]威力、[Combustion]回数または特殊火傷を付与する攻撃スキルによる与ダメージ量 +50%",
       "simpleDesc": [
         {
           "abilityID": 9104,
@@ -3045,7 +3045,7 @@
     {
       "id": 9113,
       "name": "酸っぱい酒香",
-      "desc": "[編成1・2番人格専用効果]\n\n[Vibration]威力または[Vibration]回数を付与するスキル(本人または味方を対象とする場合を含む)の攻撃レベル +2\n\nメインターゲットが[Vibration]状態で混乱した場合、スキルによる与ダメージ量 +(混乱段階 × 7.5)%\n\n[Vibration]威力または[Vibration]回数を付与するスキルで敵を攻撃する場合は効果が強化され、ダメージ量 +(混乱段階 × 15)%",
+      "desc": "[編成1・2番人格専用効果]\n\n[Vibration]威力または[Vibration]回数を付与するスキル(本人または味方を対象とする場合を含む)の攻撃レベル +2\n\nメインターゲットが[Vibration]を保有し、かつ混乱状態の場合、スキルによる与ダメージ量 +(混乱段階 × 7.5)%\n\n[Vibration]威力または[Vibration]回数を付与するスキルで敵を攻撃する場合は効果が強化され、ダメージ量 +(混乱段階 × 15)%",
       "simpleDesc": [
         {
           "abilityID": 9113,
@@ -3064,7 +3064,7 @@
     {
       "id": 19113,
       "name": "酸っぱい酒香+",
-      "desc": "[編成1・2・<style=\"upgradeHighlight\">3</style>番人格専用効果]\n\n[Vibration]威力または[Vibration]回数を付与するスキル(本人または味方を対象とする場合を含む)の攻撃レベル +2\n\nメインターゲットが[Vibration]状態で混乱した場合、スキルによる与ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">10</style>)%\n\n[Vibration]威力または[Vibration]回数を付与するスキルで敵を攻撃する場合は効果が強化され、ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">20</style>)%",
+      "desc": "[編成1・2・<style=\"upgradeHighlight\">3</style>番人格専用効果]\n\n[Vibration]威力または[Vibration]回数を付与するスキル(本人または味方を対象とする場合を含む)の攻撃レベル +2\n\nメインターゲットが[Vibration]を保有し、かつ混乱状態の場合、スキルによる与ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">10</style>)%\n\n[Vibration]威力または[Vibration]回数を付与するスキルで敵を攻撃する場合は効果が強化され、ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">20</style>)%",
       "simpleDesc": [
         {
           "abilityID": 19113,
@@ -3083,7 +3083,7 @@
     {
       "id": 29113,
       "name": "酸っぱい酒香++",
-      "desc": "[編成1・2・3番人格専用効果]\n\n[Vibration]威力または[Vibration]回数を付与するスキル(本人または味方を対象とする場合を含む)の攻撃レベル +<style=\"upgradeHighlight\">3</style>\n\nメインターゲットが[Vibration]状態で混乱した場合、スキルによる与ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">12.5</style>)%\n\n[Vibration]威力または[Vibration]回数を付与するスキルで敵を攻撃する場合は効果が強化され、ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">25</style>)%",
+      "desc": "[編成1・2・3番人格専用効果]\n\n[Vibration]威力または[Vibration]回数を付与するスキル(本人または味方を対象とする場合を含む)の攻撃レベル +<style=\"upgradeHighlight\">3</style>\n\nメインターゲットが[Vibration]を保有し、かつ混乱状態の場合、スキルによる与ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">12.5</style>)%\n\n[Vibration]威力または[Vibration]回数を付与するスキルで敵を攻撃する場合は効果が強化され、ダメージ量 +(混乱段階 × <style=\"upgradeHighlight\">25</style>)%",
       "simpleDesc": [
         {
           "abilityID": 29113,

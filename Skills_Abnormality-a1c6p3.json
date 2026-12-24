@@ -267,7 +267,7 @@
         {
           "level": 1,
           "name": "狂った狼の狂気",
-          "desc": "[WhenUse] 対象の[Laceration]5につき、基本威力 +1(最大4)\n[WhenUse] 対象のマイナス効果数だけ、マッチ威力 +1(最大2)\n[DefeatDuel] 対象が[AaCfPcBg]を保有しているなら、次のターンに100だけ混乱区間を前進。混乱数値がない場合は0に混乱区間を作る。",
+          "desc": "[WhenUse] 対象の[Laceration]5につき、基本威力 +1(最大4)\n[WhenUse] 対象のマイナス効果数だけ、マッチ威力 +1(最大2)\n[DefeatDuel] 対象が[AaCfPcBg]を保有しているなら、次のターンに100だけ混乱区間を前進。混乱区間がない場合は0に混乱区間を作る。",
           "coinlist": [
             {
               "coindescs": [

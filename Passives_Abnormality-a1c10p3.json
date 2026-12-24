@@ -103,8 +103,8 @@
     {
       "id": 148701,
       "name": "「保存の規律どおりに」",
-      "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチ回数が10発以上</u></b></mark></color>になると、そのスキルの<color=#ff6000><mark=#ff000040><b><u>マッチ威力 +(マッチを行った回数)</u></b></mark></color>\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]の<color=#ff6000><mark=#ff000040><b><u>威力が最大50まで累積</u></b></mark></color>し、<color=#ff6000><mark=#ff000040><b><u>回数は最大15まで累積</u></b></mark></color>する\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -50%\n\n[PanicChangeLock]の効果が適用され、\n<color=#ff6000><mark=#ff000040><b><u>精神力が0未満に下がらない</u></b></mark></color>\n\n登場後、最初のターン開始時、\n- 精神力が45に変更される\n- [EncompassingVoiceThirdPhase]0、[LeaderVoiceThirdPhase]1を得る\n- 直前のフェーズの[ChargeNoir]威力と回数がそのまま維持される",
-      "summary": "マッチ回数が10発以上なら、マッチ威力が増加\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量が減少"
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>マッチが10発以上</u></b></mark></color>になると、そのスキルの<color=#ff6000><mark=#ff000040><b><u>マッチ威力 +(マッチ発数)</u></b></mark></color>\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]の<color=#ff6000><mark=#ff000040><b><u>威力が最大50まで累積</u></b></mark></color>し、<color=#ff6000><mark=#ff000040><b><u>回数は最大15まで累積</u></b></mark></color>する\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -50%\n\n[PanicChangeLock]の効果が適用され、\n<color=#ff6000><mark=#ff000040><b><u>精神力が0未満に下がらない</u></b></mark></color>\n\n登場後、最初のターン開始時、\n- 精神力が45に変更される\n- [EncompassingVoiceThirdPhase]0、[LeaderVoiceThirdPhase]1を得る\n- 直前のフェーズの[ChargeNoir]威力と回数がそのまま維持される",
+      "summary": "マッチが10発以上なら、マッチ威力が増加\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量が減少"
     },
     {
       "id": 148702,
@@ -137,13 +137,13 @@
     {
       "id": 152201,
       "name": "モーヴェーズ・フォワ(mauvaise foi)",
-      "desc": "戦闘中、自分の[ChargeKhaki]回数を累計10消耗するたびに[ChargeKhaki]威力1を得る\n- ターン終了時に[ChargeKhaki]回数が減少する効果が発動しない\n\n自分の[ChargeKhaki]回数だけ、ターン終了時に[Breath]威力を得る (最大10)\n自分の[ChargeKhaki]威力だけ、ターン終了時に[Breath]回数を得る (最大5)\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -60%\n- [Vibration]による混乱区間前進量 -60%\n\n同じ対象とのマッチ進行時、10マッチにつき自分のマッチ威力 +1",
+      "desc": "戦闘中、自分の[ChargeKhaki]回数を累計10消耗するたびに[ChargeKhaki]威力1を得る\n- ターン終了時に[ChargeKhaki]回数が減少する効果が発動しない\n\n自分の[ChargeKhaki]回数だけ、ターン終了時に[Breath]威力を得る (最大10)\n自分の[ChargeKhaki]威力だけ、ターン終了時に[Breath]回数を得る (最大5)\n\n[Combustion]、[Laceration]、[Vibration]、[Burst]、[Sinking]による被ダメージ量 -60%\n- [Vibration]による混乱区間前進量 -60%\n\n同じ対象とのマッチ進行時、マッチ10発につき自分のマッチ威力 +1",
       "flavor": "自己欺瞞。\n世界から逃げる。恐怖と不安の世界、その場所を避けて逃げ、また逃げる。\n\n自らをその場に釘付けにすることで、舞台の上へ逃げる。舞台に立った役者は、役割に完全に没入する。自分を騙し、欺く。"
     },
     {
       "id": 152202,
       "name": "ワルツの拍子、覚えてる？",
-      "desc": "1回のマッチでマッチ回数が4発以上なら、マッチ4発につき、3発目のマッチで勝利した対象のダメージ量 +15% (最大3回)\n- そのマッチに勝利したスキルが1発目のマッチにも勝利していれば、最終威力 +1",
+      "desc": "1回のマッチが4発以上続いた場合、マッチ4発につき、マッチ3発目で勝利した対象のダメージ量 +15% (最大3回)\n- そのマッチに勝利したスキルがマッチ1発目にも勝利していれば、最終威力 +1",
       "flavor": "一緒に経験したでしょう。"
     },
     {

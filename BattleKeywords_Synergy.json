@@ -6,6 +6,13 @@
       "excludeAutoLink": true,
       "desc": "- [4本目のマッチの火] イサン：幻想解析5段階\n- [4本目のマッチの火] 良秀：幻想解析5段階\n- [4本目のマッチの火] ロージャ：幻想解析5段階",
       "summary": ""
+    },
+    {
+      "id": "SynergyActivationConditions_OvertimeReindeer",
+      "name": "シナジー発動条件",
+      "excludeAutoLink": true,
+      "desc": "[特別編成：クリスマスの労働] ドンキホーテ - 幻想解析4段階\n[ホリデイ] ヒースクリフ - 幻想解析4段階\n[クリスマスの悪夢] イシュメール - 幻想解析4段階\n[ホリデイ] ウーティス - 幻想解析4段階\n[クリスマスの悪夢] グレゴール - 幻想解析4段階",
+      "summary": ""
     }
   ]
 }

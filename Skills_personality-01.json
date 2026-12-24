@@ -3492,7 +3492,7 @@
                   "desc": "[BulletJoesu]を6消耗"
                 },
                 {
-                  "desc": "このコインは全攻撃対象に的中する"
+                  "desc": "このコインは全攻撃対象を攻撃する"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Vibration]回数が1増加"
@@ -3529,7 +3529,7 @@
                   "desc": "[BulletJoesu]を6消耗"
                 },
                 {
-                  "desc": "このコインは全攻撃対象に的中する"
+                  "desc": "このコインは全攻撃対象を攻撃する"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Vibration]回数が<style=\"highlight\">2</style>増加"

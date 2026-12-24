@@ -313,80 +313,8 @@
       "content": "平均レベル"
     },
     {
-      "id": "limtochess_briefing_enemy_status",
-      "content": "敵のステータス"
-    },
-    {
-      "id": "limtochess_briefing_speed",
-      "content": "速度"
-    },
-    {
-      "id": "limtochess_briefing_ally",
-      "content": "味方"
-    },
-    {
-      "id": "limtochess_briefing_enemy",
-      "content": "敵"
-    },
-    {
-      "id": "limtochess_briefing_headcount",
-      "content": "人数"
-    },
-    {
-      "id": "limtochess_briefing_threat_0",
-      "content": "余裕"
-    },
-    {
-      "id": "limtochess_briefing_threat_1",
-      "content": "普通"
-    },
-    {
-      "id": "limtochess_briefing_threat_2",
-      "content": "危険"
-    },
-    {
-      "id": "limtochess_briefing_threat_3",
-      "content": "絶望"
-    },
-    {
-      "id": "limtochess_briefing_script_0",
-      "content": "一般"
-    },
-    {
-      "id": "limtochess_briefing_script_1",
-      "content": "精鋭"
-    },
-    {
-      "id": "limtochess_briefing_script_2",
-      "content": "ボス"
-    },
-    {
-      "id": "limtochess_briefing_wave_tag",
-      "content": "ウェーブ ×{0}"
-    },
-    {
       "id": "limtochess_briefing_enemy_count",
       "content": "×{0}"
-    },
-    {
-      "id": "limtochess_briefing_refill",
-      "content": "戦闘中、敵が追加で{0}名出現します。"
-    },
-    {
-      "id": "limtochess_briefing_no_refill",
-      "content": "追加で出現する敵はいません。"
-    },
-    {
-      "id": "limtochess_briefing_speed_faster",
-      "content": "味方が先に行動する傾向にあります。"
-    },
-    {
-      "id": "limtochess_briefing_speed_slower",
-      "content": "敵が先に行動する傾向にあります。"
-    },
-    {
-      "id": "limtochess_briefing_speed_similar",
-      "content": "味方と敵の速度は同程度です。"
     },
     {
       "id": "limtochess_briefing_multi_action_tag",
@@ -657,36 +585,12 @@
       "content": "人格交換：{0}"
     },
     {
-      "id": "limtochess_elite_swap_head",
-      "content": "交換対象"
-    },
-    {
       "id": "limtochess_elite_personality_sync",
       "content": "{0} 同期化{1}段階"
     },
     {
-      "id": "limtochess_elite_recruit_title",
-      "content": "編成：{0}"
-    },
-    {
-      "id": "limtochess_elite_replace_title",
-      "content": "交換：{0}"
-    },
-    {
-      "id": "limtochess_elite_keyword_head",
-      "content": "同期化{0}段階の人格"
-    },
-    {
-      "id": "limtochess_elite_base_ego",
-      "content": "囚人の基本E.G.O"
-    },
-    {
       "id": "limtochess_elite_growth_title",
       "content": "成長：欠片 +{0}個"
-    },
-    {
-      "id": "limtochess_elite_growth_head",
-      "content": "戦闘編成内の囚人1名に欠片を付与"
     },
     {
       "id": "limtochess_elite_growth_desc",
@@ -695,14 +599,6 @@
     {
       "id": "limtochess_elite_skip_title",
       "content": "受け取らない"
-    },
-    {
-      "id": "limtochess_elite_skip_head",
-      "content": "現在の戦闘編成を維持"
-    },
-    {
-      "id": "limtochess_elite_sync",
-      "content": "同期化{0}段階"
     },
     {
       "id": "limtochess_elite_fragments_label",
@@ -825,40 +721,12 @@
       "content": "残りコスト"
     },
     {
-      "id": "limtochess_start_clear_all",
-      "content": "編成を一括解除"
-    },
-    {
       "id": "limtochess_start_empty_slot",
       "content": "編成可能"
     },
     {
       "id": "limtochess_start_empty",
       "content": "編成解除"
-    },
-    {
-      "id": "limtochess_start_locked_band",
-      "content": "編成不可"
-    },
-    {
-      "id": "limtochess_start_locked_list",
-      "content": "※ 自動編成中はリストを変更できません。"
-    },
-    {
-      "id": "limtochess_start_block_budget",
-      "content": "コスト不足"
-    },
-    {
-      "id": "limtochess_start_block_topcost",
-      "content": "{0}コスト制限"
-    },
-    {
-      "id": "limtochess_start_block_full",
-      "content": "人数超過"
-    },
-    {
-      "id": "limtochess_start_block_auto",
-      "content": "自動編成中"
     },
     {
       "id": "limtochess_start_desc_auto",
@@ -887,30 +755,6 @@
     {
       "id": "limtochess_start_rolls_bonus",
       "content": "・前回のプレイの進行ボーナスにより、自動編成更新回数 +{0}"
-    },
-    {
-      "id": "limtochess_start_reroll_help",
-      "content": "（ダミー）自動編成を更新します。\n\n・毎日<color=#5f77fa>{0}回</color>分が付与され、日付が変わると補充されます。\n・プレイ終了時（クリア・敗北・ギブアップを問わず）、倒したスキーマボスの数に応じて、次のプレイで使える<color=#f8c200>更新ボーナス</color>を獲得します。前回のボーナスには加算されず、その都度決まります。\n{1}\n・ボーナスは毎日付与される回数より先に消費され、日付が変わっても失われません。\n・毎日付与される回数の残りとボーナスを合わせて、最大{2}回まで使用できます。\n\n現在のボーナス：<color=#f8c200>{3}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_tier",
-      "content": "    - スキーマボスの撃破数 {0}：<color=#f8c200>+{1}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_single",
-      "content": "{0}回"
-    },
-    {
-      "id": "limtochess_start_reroll_help_range",
-      "content": "{0}～{1}回"
-    },
-    {
-      "id": "limtochess_start_reroll_help_open",
-      "content": "{0}回以上"
-    },
-    {
-      "id": "limtochess_packselect_deck_tag_more",
-      "content": "…"
     },
     {
       "id": "limtochess_confirm_underfilled_desc",
@@ -1281,10 +1125,6 @@
       "content": "編成確認"
     },
     {
-      "id": "limtochess_current_deck_sync",
-      "content": "同期化{0}段階"
-    },
-    {
       "id": "limtochess_giftstatus_title",
       "content": "E.G.Oギフトの所持状況"
     },
@@ -1339,30 +1179,6 @@
     {
       "id": "limtochess_tempt_before_sync",
       "content": "同期化"
-    },
-    {
-      "id": "limtochess_battleprep_level_label",
-      "content": "現在の人格レベル"
-    },
-    {
-      "id": "limtochess_briefing_threat_title",
-      "content": "脅威ランク"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason",
-      "content": "レベル差 {0}"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason_script",
-      "content": "レベル差 {0}・{2}"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_1",
-      "content": "精鋭 +1"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_2",
-      "content": "ボス +2"
     },
     {
       "id": "limtochess_briefing_weak_label",
@@ -1774,7 +1590,7 @@
     },
     {
       "id": "limtochess_elite_fx_brawl",
-      "content": "泥仕合"
+      "content": "殴り合い"
     },
     {
       "id": "limtochess_elite_fx_brawl_desc",
@@ -1818,7 +1634,7 @@
     },
     {
       "id": "limtochess_elite_fx_backer_desc",
-      "content": "待機中の敵が戦場に出るたびに、精神力を持つ全ての敵の精神力 +{0}。次のターンにクイック{1}・加算コイン強化{2}を得る"
+      "content": "待機中の敵が戦場に出るたびに、精神力を持つ全ての敵は、精神力 +{0}、次のターンにクイック{1}・加算コイン強化{2}を得る"
     },
     {
       "id": "limtochess_event_deck_title",
@@ -2130,7 +1946,7 @@
     },
     {
       "id": "limtochess_hud_hardship_dmg",
-      "content": "敵のダメージ量 {0}%"
+      "content": "敵の与ダメージ量 {0}%"
     },
     {
       "id": "limtochess_hud_hardship_atk",
@@ -3085,10 +2901,6 @@
       "content": "構築力"
     },
     {
-      "id": "limtochess_battle_distortion_row",
-      "content": "スキーマ歪曲"
-    },
-    {
       "id": "limtochess_roominfo_line",
       "content": "• {0}"
     },
@@ -3442,7 +3254,7 @@
     },
     {
       "id": "limtochess_ego_guide_drop_reserve",
-      "content": "敵の上に置くと発動準備"
+      "content": "敵の上に置くと発動を予約"
     },
     {
       "id": "limtochess_ego_guide_drop_cancel",
@@ -3590,7 +3402,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10415",
-      "content": "天殺を準備する蜘蛛の巣の味方がいるときに守備を使用"
+      "content": "「天殺」を指定できる蜘蛛の巣所属の味方がいるときに守備を使用"
     },
     {
       "id": "limtochess_defense_identity_condition_10416",
@@ -3802,11 +3614,11 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10108",
-      "content": "攻撃を受けるとき、待機中のスキルにスキル3がなく、探求した知識を維持または増加できる捨てる効果が使用可能なら守備を使用"
+      "content": "攻撃を受けるとき、待機中のスキルにスキル3がなく、スキルを捨てることで「探求した知識」を維持または増加させられるなら守備を使用"
     },
     {
       "id": "limtochess_defense_identity_condition_10608",
-      "content": "攻撃を受けるとき、待機中のスキルにスキル3がなく、探求した知識を維持または増加できる捨てる効果が使用可能なら守備を使用"
+      "content": "攻撃を受けるとき、待機中のスキルにスキル3がなく、スキルを捨てることで「探求した知識」を維持または増加させられるなら守備を使用"
     },
     {
       "id": "limtochess_defense_identity_condition_10510",
@@ -3906,7 +3718,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "攻撃を受けるとき、反撃で得る赤眼または懺悔が7未満なら守備を使用"
+      "content": "攻撃を受けるとき、反撃で得る「赤眼」または「懺悔」が7未満なら守備を使用"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
@@ -3939,6 +3751,10 @@
     {
       "id": "limtochess_defense_identity_condition_10516",
       "content": "巳腕がなく、次のターンに得る予定もないとき、スキル1を使用する順番で守備を使用"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10817",
+      "content": "グロスメディウムがなく、スキル1またはスキル2を使用する順番のとき、または攻撃を受ける際に縫い目調節装置の加速が12以上なら守備を使用"
     },
     {
       "id": "limtochess_defense_identity_retreat_support",
@@ -4226,7 +4042,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401002006",
-      "content": "選択肢で「子守歌が聞こえる方へ向かう。」を選ぶと登場する最終ボスをクリア"
+      "content": "選択肢で「子守歌の聞こえる方へ向かう。」を選ぶと登場する最終ボスをクリア"
     },
     {
       "id": "mission_ui_condition_tags_401003001",
@@ -4915,6 +4731,46 @@
     {
       "id": "limtochess_notice_ego_tier_up",
       "content": "{0}のE.G.Oの幻想解析段階が{1}段階から{2}段階に上昇しました。"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005016",
+      "content": "スキーマ構築の1回のプレイで、パック更新を1度も行わずに第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005021",
+      "content": "誘惑を1回以上受けた状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005022",
+      "content": "誘惑を2回以上受けた状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005023",
+      "content": "ボス部屋を変更する選択肢を除き、一般選択肢のある部屋を2回以上訪れた状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006005",
+      "content": "第5スキーマでスキーマ歪曲が2回以上適用された状態で第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006006",
+      "content": "スキーマ歪曲を1度も受けずに第5スキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007001",
+      "content": "1回の戦闘で人格1名が敵を5名以上討伐"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007006",
+      "content": "味方が1名も死亡せずにスキーマのボス戦闘をクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007007",
+      "content": "スキーマ構築の1回のプレイで、味方の死亡人数が合計2名以下の状態で第5スキーマのボス戦闘までクリア"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007008",
+      "content": "黒雲会第3組長 ミネの「抜刀姿勢」を2回以上キャンセルさせてボス戦闘をクリア"
     }
   ]
 }

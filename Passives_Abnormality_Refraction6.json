@@ -98,7 +98,7 @@
     {
       "id": 956704,
       "name": "三世因果",
-      "desc": "同じ対象とのマッチ回数が10以上になると、マッチ威力が現在の\n(マッチ回数÷10)だけランダムに増減 (小数点切り捨て)\n\nステージ開始時、\n- 第1区間に登場した羅生蝶::繭の体力で戦闘開始[TabExplain] (バリアを除く)\n- [StackPastActivate]/[StackPresentActivate]/[StackFutureActivate]をそれぞれ10得る\n\n体力が66%/33%未満なら、スロットのパターンが変更される\n- この戦闘で初めて体力が<color=#ff6000><mark=#ff000040><b><u>66%/33%未満</u></b></mark></color>に下がったなら、\n次のターンに<color=#ff6000><mark=#ff000040><b><u>[StackPastActivate]・[StackPresentActivate]・[StackFutureActivate]をそれぞれ10得る</u></b></mark></color>"
+      "desc": "同じ対象とのマッチが10発以上になると、マッチ威力が現在の\n(マッチ発数÷10)だけランダムに増減 (小数点切り捨て)\n\nステージ開始時、\n- 第1区間に登場した羅生蝶::繭の体力で戦闘開始[TabExplain] (バリアを除く)\n- [StackPastActivate]/[StackPresentActivate]/[StackFutureActivate]をそれぞれ10得る\n\n体力が66%/33%未満なら、スロットのパターンが変更される\n- この戦闘で初めて体力が<color=#ff6000><mark=#ff000040><b><u>66%/33%未満</u></b></mark></color>に下がったなら、\n次のターンに<color=#ff6000><mark=#ff000040><b><u>[StackPastActivate]・[StackPresentActivate]・[StackFutureActivate]をそれぞれ10得る</u></b></mark></color>"
     },
     {
       "id": 956705,

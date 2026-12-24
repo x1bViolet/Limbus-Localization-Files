@@ -2745,7 +2745,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "このコインは全攻撃対象に的中する"
+                  "desc": "このコインは全攻撃対象を攻撃する"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Laceration]回数が2増加"
@@ -2807,7 +2807,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "このコインは全攻撃対象に的中する"
+                  "desc": "このコインは全攻撃対象を攻撃する"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Laceration]回数が2増加"

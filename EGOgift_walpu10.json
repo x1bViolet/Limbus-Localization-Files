@@ -69,7 +69,7 @@
     {
       "id": 9298,
       "name": "黒いトリコーン",
-      "desc": "マッチ進行時、マッチのたびに敵へ[Vibration]2を付与 (スキルにつき3回)\n\n味方の基本攻撃スキルが敵にクリティカル的中時、メインターゲットに[Vibration]があれば、[VibrationExplosion]。対象の[Vibration]回数が1減少 (スキルにつき1回)\n- 敵が[Switch_Vibration]状態なら、クリティカルダメージ量 +10%\n- 敵が[VibrationNesting]状態なら、重複した状態1つにつきクリティカルダメージ量が追加で+5%増加 (最大25%)",
+      "desc": "マッチ進行時、マッチ1発ごとに敵へ[Vibration]2を付与 (スキルにつき3回)\n\n味方の基本攻撃スキルが敵にクリティカル的中時、メインターゲットに[Vibration]があれば、[VibrationExplosion]。対象の[Vibration]回数が1減少 (スキルにつき1回)\n- 敵が[Switch_Vibration]状態なら、クリティカルダメージ量 +10%\n- 敵が[VibrationNesting]状態なら、重複した状態1つにつきクリティカルダメージ量が追加で+5%増加 (最大25%)",
       "simpleDesc": [
         {
           "abilityID": 9298,
@@ -80,7 +80,7 @@
     {
       "id": 9299,
       "name": "身体適応用装置",
-      "desc": "[VibrationCollapse]を保有する敵へ[VibrationExplosion]時、各対象へ与えたダメージ量の(各対象の減少した防御レベルの数値)%分の怠惰ダメージを与える (最大15%)",
+      "desc": "[VibrationCollapse]を保有する敵へ[VibrationExplosion]時、各対象へ与えたダメージ量の(各対象の防御レベルの減少量)%分の怠惰ダメージを与える (最大15%)",
       "simpleDesc": [
         {
           "abilityID": 9299,

@@ -7,7 +7,7 @@
       "simpleDesc": [
         {
           "abilityID": 9308,
-          "simpleDesc": "速度差だけダメージ量が増加"
+          "simpleDesc": "速度差に応じてダメージ量が増加"
         },
         {
           "abilityID": 93081,
@@ -95,7 +95,7 @@
     {
       "id": 9312,
       "name": "澄んだ酒瓶",
-      "desc": "[Breath]威力または[Breath]回数を付与または獲得する攻撃スキルを保有する人格がクリティカル的中時、次のターンに[CriticalDamageUp]1を得る (1ターンにつき人格ごとに1回)\n- [Burst]威力または[Burst]回数を付与するスキルなら、代わりに2得る\n\n[<noparse>酔手夜客</noparse> シンクレア専用効果]\nステージに最初に登場したとき、[DrunkAwakeningAlly]1を得る (戦闘につき1回)\n\n[SipOfAlcoholAlly]が4以上なら、被ダメージ量 -20%\n\n[Burst]威力を15以上保有する敵に使用する基本攻撃スキルの最終威力 +(8÷コイン数) (最小1、小数点切り捨て)",
+      "desc": "[Breath]威力または[Breath]回数を付与または獲得する攻撃スキルを保有する人格がクリティカル的中時、次のターンに[CriticalDamageUp]1を得る (1ターンにつき人格ごとに1回)\n- [Burst]威力または[Burst]回数を付与するスキルなら、代わりに2得る\n\n[<noparse>酔手夜客</noparse> シンクレア専用効果]\nステージ初登場時、[DrunkAwakeningAlly]1を得る (戦闘につき1回)\n\n[SipOfAlcoholAlly]が4以上なら、被ダメージ量 -20%\n\n[Burst]威力を15以上保有する敵に使用する基本攻撃スキルの最終威力 +(8÷コイン数) (最小1、小数点切り捨て)",
       "simpleDesc": [
         {
           "abilityID": 9312,

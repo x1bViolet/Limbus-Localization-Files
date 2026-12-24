@@ -226,7 +226,7 @@
     {
       "id": 131402,
       "name": "加速する未来",
-      "desc": "マッチ進行時、<color=#ff6000><mark=#ff000040><b><u>マッチごとに自分へ[LookingFuture]1を付与</u></b></mark></color>\n[LookingFuture]はターンごとに(ターン開始時に保有した[FutureEyeOn] ÷ 3)まで得られる\n[FutureEyeOn]があるとき、<color=#ff6000><mark=#ff000040><b><u>一方攻撃されるかマッチ敗北時に「予知」スキルを発動</u></b></mark></color>",
+      "desc": "マッチ進行時、<color=#ff6000><mark=#ff000040><b><u>マッチ1発ごとに自分へ[LookingFuture]1を付与</u></b></mark></color>\n[LookingFuture]はターンごとに(ターン開始時に保有した[FutureEyeOn] ÷ 3)まで得られる\n[FutureEyeOn]があるとき、<color=#ff6000><mark=#ff000040><b><u>一方攻撃されるかマッチ敗北時に「予知」スキルを発動</u></b></mark></color>",
       "summary": "",
       "undefined": "-",
       "flavor": "「打ち合うほどにこの剣は熱を帯び、私が見た未来に到達するまで加速し続けるだろう。」"

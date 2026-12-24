@@ -592,7 +592,7 @@
         {
           "level": 1,
           "name": "酔影歩",
-          "desc": "[WhenUse] 現時点で生き残った味方2につき、基本威力 +6 (最大12)\n[OnSucceedEvade] [Breath]3を得る\n[EndBattle] [Breath]回数を2得る",
+          "desc": "[WhenUse] 現時点で生き残った味方2名につき、基本威力 +6 (最大12)\n[OnSucceedEvade] [Breath]3を得る\n[EndBattle] [Breath]回数を2得る",
           "coinlist": [
             {
               "coindescs": [

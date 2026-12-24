@@ -1438,7 +1438,7 @@
                   "desc": "[OnSucceedAttack] [Burst]4を付与"
                 },
                 {
-                  "desc": "[OnSucceedAttack] 対象へ[BurstPoison]があれば、[Burst]回数が2増加"
+                  "desc": "[OnSucceedAttack] 対象に[BurstPoison]があれば、[Burst]回数が2増加"
                 }
               ]
             }
@@ -1594,7 +1594,7 @@
       "levelList": [
         {
           "level": 1,
-          "name": "破解",
+          "name": "破毀",
           "desc": "[WhenUse] 対象の[Burst]回数が2増加\n[WhenUse] 全囚人に[Breath]5を付与、[Breath]回数が3増加",
           "coinlist": [
             {
