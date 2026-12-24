@@ -313,80 +313,8 @@
       "content": "Avg. Lvl"
     },
     {
-      "id": "limtochess_briefing_enemy_status",
-      "content": "Enemy Status"
-    },
-    {
-      "id": "limtochess_briefing_speed",
-      "content": "Speed"
-    },
-    {
-      "id": "limtochess_briefing_ally",
-      "content": "Allies"
-    },
-    {
-      "id": "limtochess_briefing_enemy",
-      "content": "Enemies"
-    },
-    {
-      "id": "limtochess_briefing_headcount",
-      "content": "Unit Count"
-    },
-    {
-      "id": "limtochess_briefing_threat_0",
-      "content": "Low"
-    },
-    {
-      "id": "limtochess_briefing_threat_1",
-      "content": "Moderate"
-    },
-    {
-      "id": "limtochess_briefing_threat_2",
-      "content": "High"
-    },
-    {
-      "id": "limtochess_briefing_threat_3",
-      "content": "Dire"
-    },
-    {
-      "id": "limtochess_briefing_script_0",
-      "content": "Regular"
-    },
-    {
-      "id": "limtochess_briefing_script_1",
-      "content": "Elite"
-    },
-    {
-      "id": "limtochess_briefing_script_2",
-      "content": "Boss"
-    },
-    {
-      "id": "limtochess_briefing_wave_tag",
-      "content": "Wave x{0}"
-    },
-    {
       "id": "limtochess_briefing_enemy_count",
       "content": "x{0}"
-    },
-    {
-      "id": "limtochess_briefing_refill",
-      "content": "{0} enemy reinforcement units will appear."
-    },
-    {
-      "id": "limtochess_briefing_no_refill",
-      "content": "No additional enemies will appear."
-    },
-    {
-      "id": "limtochess_briefing_speed_faster",
-      "content": "Allies generally act first."
-    },
-    {
-      "id": "limtochess_briefing_speed_slower",
-      "content": "Enemies generally act first."
-    },
-    {
-      "id": "limtochess_briefing_speed_similar",
-      "content": "Allies and enemies have similar Speed."
     },
     {
       "id": "limtochess_briefing_multi_action_tag",
@@ -657,36 +585,12 @@
       "content": "Identity Replacement: {0}"
     },
     {
-      "id": "limtochess_elite_swap_head",
-      "content": "Identity to Replace"
-    },
-    {
       "id": "limtochess_elite_personality_sync",
       "content": "{0} Uptie {1}"
     },
     {
-      "id": "limtochess_elite_recruit_title",
-      "content": "Recruit: {0}"
-    },
-    {
-      "id": "limtochess_elite_replace_title",
-      "content": "Replace: {0}"
-    },
-    {
-      "id": "limtochess_elite_keyword_head",
-      "content": "Uptie {0} Identity"
-    },
-    {
-      "id": "limtochess_elite_base_ego",
-      "content": "Sinner's Base E.G.O"
-    },
-    {
       "id": "limtochess_elite_growth_title",
       "content": "Upgrade: Slivers +{0}"
-    },
-    {
-      "id": "limtochess_elite_growth_head",
-      "content": "Give Sliver(s) to 1 Sinner in the Team"
     },
     {
       "id": "limtochess_elite_growth_desc",
@@ -695,14 +599,6 @@
     {
       "id": "limtochess_elite_skip_title",
       "content": "Decline"
-    },
-    {
-      "id": "limtochess_elite_skip_head",
-      "content": "Keep Current Team"
-    },
-    {
-      "id": "limtochess_elite_sync",
-      "content": "Uptie {0}"
     },
     {
       "id": "limtochess_elite_fragments_label",
@@ -825,40 +721,12 @@
       "content": "Remaining Cost"
     },
     {
-      "id": "limtochess_start_clear_all",
-      "content": "Deselect All"
-    },
-    {
       "id": "limtochess_start_empty_slot",
       "content": "Available Slot"
     },
     {
       "id": "limtochess_start_empty",
       "content": "Deselect"
-    },
-    {
-      "id": "limtochess_start_locked_band",
-      "content": "Cannot Deploy"
-    },
-    {
-      "id": "limtochess_start_locked_list",
-      "content": "※ You cannot edit the list on a Randomized Team."
-    },
-    {
-      "id": "limtochess_start_block_budget",
-      "content": "Not Enough Cost"
-    },
-    {
-      "id": "limtochess_start_block_topcost",
-      "content": "{0}-Cost Limit"
-    },
-    {
-      "id": "limtochess_start_block_full",
-      "content": "Team Full"
-    },
-    {
-      "id": "limtochess_start_block_auto",
-      "content": "Randomized Team Active"
     },
     {
       "id": "limtochess_start_desc_auto",
@@ -887,30 +755,6 @@
     {
       "id": "limtochess_start_rolls_bonus",
       "content": "· Randomized Team Reshuffles +{0} based on your progress in the previous run"
-    },
-    {
-      "id": "limtochess_start_reroll_help",
-      "content": "(더미) 자동 편성을 다시 굴립니다.\n\n· 매일 <color=#5f77fa>{0}회</color> 주어지며, 날짜가 바뀌면 다시 채워집니다.\n· 판이 끝나면(클리어·패배·포기 무관) 처치한 도상 보스 수에 따라 다음 판에 쓸 <color=#f8c200>새로고침 보너스</color>를 받습니다. 보너스는 이전 보너스에 더해지지 않고 새로 정해집니다.\n{1}\n· 보너스는 매일 횟수보다 먼저 쓰이고, 날짜가 바뀌어도 사라지지 않습니다.\n· 매일 남은 횟수와 보너스를 합쳐 최대 {2}회까지 쓸 수 있습니다.\n\n현재 보너스 : <color=#f8c200>{3}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_tier",
-      "content": "    - Schema Bosses defeated {0} : <color=#f8c200>+{1}</color>"
-    },
-    {
-      "id": "limtochess_start_reroll_help_single",
-      "content": "{0} Time(s)"
-    },
-    {
-      "id": "limtochess_start_reroll_help_range",
-      "content": "{0} ~ {1} Time(s)"
-    },
-    {
-      "id": "limtochess_start_reroll_help_open",
-      "content": "{0}+ Time(s)"
-    },
-    {
-      "id": "limtochess_packselect_deck_tag_more",
-      "content": "..."
     },
     {
       "id": "limtochess_confirm_underfilled_desc",
@@ -1281,10 +1125,6 @@
       "content": "View Team"
     },
     {
-      "id": "limtochess_current_deck_sync",
-      "content": "Uptie {0}"
-    },
-    {
       "id": "limtochess_giftstatus_title",
       "content": "E.G.O Gift Status"
     },
@@ -1339,30 +1179,6 @@
     {
       "id": "limtochess_tempt_before_sync",
       "content": "Uptie"
-    },
-    {
-      "id": "limtochess_battleprep_level_label",
-      "content": "Current ID Lvl."
-    },
-    {
-      "id": "limtochess_briefing_threat_title",
-      "content": "Threat Level"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason",
-      "content": "Level Gap {0}"
-    },
-    {
-      "id": "limtochess_briefing_threat_reason_script",
-      "content": "Level Gap {0} · {2}"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_1",
-      "content": "Elite +1"
-    },
-    {
-      "id": "limtochess_briefing_threat_script_2",
-      "content": "Boss +2"
     },
     {
       "id": "limtochess_briefing_weak_label",
@@ -3085,10 +2901,6 @@
       "content": "Craftpower"
     },
     {
-      "id": "limtochess_battle_distortion_row",
-      "content": "Schema Deformation"
-    },
-    {
       "id": "limtochess_roominfo_line",
       "content": "• {0}"
     },
@@ -3939,6 +3751,10 @@
     {
       "id": "limtochess_defense_identity_condition_10516",
       "content": "Use a Defense Skill in place of Skill 1 if this unit does not have Serpent Arm and is not set to gain it next turn"
+    },
+    {
+      "id": "limtochess_defense_identity_condition_10817",
+      "content": "Use a Defense Skill if this unit does not have Gloss Medium and is about to use Skill 1 or Skill 2; or if this unit has 12+ Stitch Count Regulator Acceleration when attacked"
     },
     {
       "id": "limtochess_defense_identity_retreat_support",
@@ -4915,6 +4731,46 @@
     {
       "id": "limtochess_notice_ego_tier_up",
       "content": "{0} E.G.O Threadspun: Threadspin Tier {1} → Tier {2}"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005016",
+      "content": "In a single run, clear Schema 5 Boss Encounter without Reshuffling Packs even once"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005021",
+      "content": "Clear Schema 5 Boss Encounter with 1+ Temptation(s)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005022",
+      "content": "Clear Schema 5 Boss Encounter with 2+ Temptation(s)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005023",
+      "content": "Clear Schema 5 Boss Encounter after having visited 2+ Choice Events (excluding Boss-changing Choice Events)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006005",
+      "content": "Clear Schema 5 Boss Encounter while with 2+ Schema Deformation(s)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006006",
+      "content": "Clear Schema 5 Boss Encounter without any Schema Deformations"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007001",
+      "content": "Defeat at least 5 enemies with the same Identity in a single Encounter"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007006",
+      "content": "Clear Schema Boss Encounter without any ally deaths"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007007",
+      "content": "Clear up to Schema 5 Boss Encounter with 2 or fewer ally deaths in a single run"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007008",
+      "content": "Clear Boss Encounter after canceling Mine, Patriarch of the Kurokumo Clan's Third Family's \"Battō Shisei\" Skill at least twice"
     }
   ]
 }

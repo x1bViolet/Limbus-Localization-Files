@@ -376,7 +376,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict 1 [Vibration]"
@@ -715,7 +715,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "This Coin hits all targets"
+                  "desc": "This Coin attacks all targets"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] Activate [Laceration] on target once (target loses 1 [Laceration] Count)"
@@ -1690,7 +1690,7 @@
         {
           "level": 1,
           "name": "Brain Tanning",
-          "desc": "Target Fixed\nThis Skill prioritizes allies that have the lowest HP\n\nIf this unit failed to attack the targeted unit, cancel this Skill",
+          "desc": "[CantChangeTarget]\nThis Skill prioritizes allies that have the lowest HP\n\nIf this unit failed to attack the targeted unit, cancel this Skill",
           "flavor": "Tanning treatment technique using the brain fat of the butchered original hides. This is B3F's secret recipe.",
           "coinlist": [
             {

@@ -2427,7 +2427,7 @@
       "levelList": [
         {
           "level": 3,
-          "name": "Cavalry's Vanguard Charge",
+          "name": "Cavalry's Vanguard Charge [先鋒走破]",
           "desc": "If this unit's Speed is faster than the target's:\n- Final Power +1\n- Deal +([BreakthroughHorse] on self x 10)% damage (max 40%)\n\nDeal +(Shield HP on self x 2)% damage (max 50%)\n\n[BeforeUse] At 5 [BreakthroughHorse], consume all of it to activate \"Obsidian Stormrider's Crescent Decapitator\" instead\n[WhenUse] Gain 3 [LegStrengthHorseYisang]\n[WhenUse] Coin Power +1 for every 5 ([Burst] + [Vibration]) on target (max 2)",
           "coinlist": [
             {
@@ -2464,7 +2464,7 @@
         },
         {
           "level": 4,
-          "name": "Cavalry's Vanguard Charge",
+          "name": "Cavalry's Vanguard Charge [先鋒走破]",
           "desc": "If this unit's Speed is faster than the target's:\n- Final Power +1\n- Deal +([BreakthroughHorse] on self x <style=\"highlight\">20</style>)% damage (max <style=\"highlight\">80</style>%)\n\nDeal +(Shield HP on self x 2)% damage (max 50%)\n\n[BeforeUse] At 5 [BreakthroughHorse], consume all of it to activate \"Obsidian Stormrider's Crescent Decapitator\" instead\n[WhenUse] Gain 3 [LegStrengthHorseYisang]\n[WhenUse] Coin Power +1 for every 5 ([Burst] + [Vibration]) on target (max 2)\n<style=\"highlight\">[WhenUse] At 3+ [BreakthroughHorse], convert all Coins to [SuperCoin]s</style>",
           "coinlist": [
             {
@@ -3492,7 +3492,7 @@
                   "desc": "Spend 6 [BulletJoesu]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict +1 [Vibration] Count"
@@ -3529,7 +3529,7 @@
                   "desc": "Spend 6 [BulletJoesu]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict +<style=\"highlight\">2</style> [Vibration] Count"

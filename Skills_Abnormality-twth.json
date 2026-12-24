@@ -331,7 +331,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>This Coin hits all targets</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>This Coin attacks all targets</u></b></mark></color>"
                 }
               ]
             }
@@ -455,7 +455,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>This Coin hits all targets</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>This Coin attacks all targets</u></b></mark></color>"
                 }
               ]
             }

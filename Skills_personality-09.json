@@ -2745,7 +2745,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
@@ -2807,7 +2807,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "This Coin hits all targets of the attack"
+                  "desc": "This Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"

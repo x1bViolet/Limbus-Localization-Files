@@ -390,7 +390,7 @@
                   "desc": "Reuse this Coin once for every 10 [DawnOfficeStigmaYOne] on self (max 2 times per Skill)"
                 },
                 {
-                  "desc": "- On Reuse, this Coin hits all targets of the attack"
+                  "desc": "- On Reuse, this Coin attacks all targets of the attack"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflict 1 [Combustion]"

@@ -1495,6 +1495,14 @@
     {
       "id": "11018_getCondition_gacksung",
       "content": "Uptie Night Drifter of the Drunken Palm Sinclair to Tier 3"
+    },
+    {
+      "id": "10817_getCondition_normal",
+      "content": "Acquire Haute Couture::Le Noir B2F Dyehouse Ishmael"
+    },
+    {
+      "id": "10817_getCondition_gacksung",
+      "content": "Uptie Haute Couture::Le Noir B2F Dyehouse Ishmael to Tier 3"
     }
   ]
 }

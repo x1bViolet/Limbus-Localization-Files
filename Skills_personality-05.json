@@ -2236,7 +2236,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "This Coin hits only a single Target (prioritizes the main target)"
+                  "desc": "This Coin attacks only a single Target (prioritizes the main target)"
                 },
                 {
                   "desc": "Spend 1 [MeursaultSporeBulletLong]"
@@ -2249,7 +2249,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "This Coin hits only a single Target (prioritizes the main target)"
+                  "desc": "This Coin attacks only a single Target (prioritizes the main target)"
                 },
                 {
                   "desc": "Spend 1 [MeursaultSporeBulletLong]"
@@ -2262,7 +2262,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "This Coin hits only a single Target (prioritizes the main target)"
+                  "desc": "This Coin attacks only a single Target (prioritizes the main target)"
                 },
                 {
                   "desc": "Spend 1 [MeursaultSporeBulletLong]"
@@ -2302,7 +2302,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "This Coin hits only a single Target (prioritizes the main target)"
+                  "desc": "This Coin attacks only a single Target (prioritizes the main target)"
                 },
                 {
                   "desc": "Spend 1 [MeursaultSporeBulletLong]"
@@ -2315,7 +2315,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "This Coin hits only a single Target (prioritizes the main target)"
+                  "desc": "This Coin attacks only a single Target (prioritizes the main target)"
                 },
                 {
                   "desc": "Spend 1 [MeursaultSporeBulletLong]"
@@ -2328,7 +2328,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "This Coin hits only a single Target (prioritizes the main target)"
+                  "desc": "This Coin attacks only a single Target (prioritizes the main target)"
                 },
                 {
                   "desc": "Spend 1 [MeursaultSporeBulletLong]"

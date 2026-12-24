@@ -1049,7 +1049,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "This Coin hits only the main target"
+                  "desc": "This Coin attacks only the main target"
                 },
                 {
                   "desc": "Spend 1 [BulletHole]"
@@ -1095,7 +1095,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "This Coin hits only the main target<style=\"highlight\"></style>"
+                  "desc": "This Coin attacks only the main target"
                 },
                 {
                   "desc": "Spend 1 [BulletHole]<style=\"highlight\"></style>"
@@ -1147,7 +1147,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "This Coin hits only the main target<style=\"highlight\"></style>"
+                  "desc": "This Coin attacks only the main target"
                 },
                 {
                   "desc": "Spend 1 [BulletHole]<style=\"highlight\"></style>"
