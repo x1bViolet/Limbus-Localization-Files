@@ -3097,6 +3097,300 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1081701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "실 걸기",
+          "desc": "[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 3 소모하여, 최종 위력 +1\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수 6 증가 (턴당 2회)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [ThreadDyeAlly] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]을 4 소모하여, 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "실 걸기",
+          "desc": "<style=\"highlight\">자신의 속도가 대상보다 높으면, 합 위력 +(속도 차이/2) (최대 3, 소수점 버림)</style>\n\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 3 소모하여, 최종 위력 +1\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수 6 증가 (턴당 2회)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] <style=\"highlight\">2</style> 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [ThreadDyeAlly] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]을 4 소모하여, 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "실 걸기",
+          "desc": "자신의 속도가 대상보다 높으면, 합 위력 +<style=\"highlight\">(속도 차이)</style> (최대 3)\n\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 3 소모하여, 최종 위력 +1\n<style=\"highlight\">[WhenUse] 자신의 [ChargeNoirAlly] 위력이 3 이상이면, 최종 위력 +1, 피해량 +20%</style>\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수 6 증가 (턴당 2회)",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 2 부여<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [ThreadDyeAlly] 1 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]을 4 소모하여, 이 코인 재사용 (스킬당 1회)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "환봉과 본봉",
+          "desc": "[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 3 소모하여, 최종 위력 +1\n\n[WinDuel] 다음 턴에 [Agility] 1 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 8 증가"
+                }
+              ]
+            },
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]이 2 이상이면, [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "환봉과 본봉",
+          "desc": "<style=\"highlight\">자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1</style>\n\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 3 소모하여, 최종 위력 +1\n\n[WinDuel] 다음 턴에 [Agility] 1 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 8 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] [Vibration] 횟수 1 증가</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]이 2 이상이면, [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "환봉과 본봉",
+          "desc": "자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1\n\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 3 소모하여, 최종 위력 +1\n<style=\"highlight\">[WhenUse] 자신의 [ChargeNoirAlly] 위력이 3 이상이면, 코인 위력 +1, 피해량 +40%</style>\n\n[WinDuel] 다음 턴에 [Agility] 1 얻음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 8 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 횟수 <style=\"highlight\">2</style> 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]이 2 이상이면, [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "삼봉 레인보우 오버로크",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] [SpreadingDyeAlly] 3 얻음 (턴당 1회)\n\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 5 소모하여, 코인 위력 +1\n[WhenUse] 자신의 [ChargeNoirAlly] 위력이 2 이상이면, 코인 위력 +1, 피해량 +10%\n[WhenUse] 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n[WhenUse] 자신의 [CompressedCylinderIgnition]이 12 이상이면, 아래 효과 적용 (턴당 1회)\n- 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 피해량 +30% (집중 전투면, 부위로 판정)\n- 최종 위력 +1\n- 모든 코인이 [SuperCoin]이 됨\n- 마지막 코인의 최종 위력 +4\n- 마지막 코인이 모든 공격 대상을 공격함\n- [EndSkill] [CompressedCylinderIgnition] 12 소모",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 4 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 횟수 1 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]이 2 이상이면, [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "삼봉 레인보우 오버로크",
+          "desc": "[WideAreaRampage]\n\n[StartBattle] [SpreadingDyeAlly] 3 얻음 (턴당 1회)\n\n[WhenUse] 자신의 [ChargeNoirAlly] 횟수를 5 소모하여, 코인 위력 +1\n[WhenUse] 자신의 [ChargeNoirAlly] 위력 <style=\"highlight\">2당</style>, 코인 위력 +1, 피해량 +10% <style=\"highlight\">(각각 최대 2, 최대 20%)</style>\n[WhenUse] 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n[WhenUse] 자신의 [CompressedCylinderIgnition]이 12 이상이면, 아래 효과 적용 (턴당 1회)\n- 이 스킬 공격 가중치보다 낮은 공격 대상 1당, 피해량 +30% (집중 전투면, 부위로 판정)\n- 최종 위력 +1\n- 모든 코인이 [SuperCoin]이 됨\n- 마지막 코인의 최종 위력 +4\n- 마지막 코인이 모든 공격 대상을 공격함\n- [EndSkill] [CompressedCylinderIgnition] 12 소모",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 4 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 횟수 <style=\"highlight\">2</style> 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [Agility]이 2 이상이면, [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "시동",
+          "desc": "[DuelCounter]\n\n[StartBattle] [SpreadingDyeAlly] 3 얻음 (턴당 1회)\n[StartBattle] 자신의 [ChargeNoirAlly] 횟수 4 증가 (턴당 1회)\n[StartBattle] 다음 턴에 [Agility] 1 얻음 (턴당 1회)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 2 증가"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 3,
+          "name": "시동",
+          "desc": "[DuelCounter]\n<style=\"highlight\">자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1</style>\n\n[StartBattle] [SpreadingDyeAlly] 3 얻음 (턴당 1회)\n[StartBattle] 자신의 [ChargeNoirAlly] 횟수 4 증가 (턴당 1회)\n[StartBattle] 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n<style=\"highlight\">[BeforeUse] 자신의 [CompressedCylinderIgnition]이 12 이상이면, 대신 ‘삼봉 레인보우 오버로크’로 발동됨 (턴당 1회)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 2 증가"
+                }
+              ]
+            },
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "시동",
+          "desc": "[DuelCounter]\n자신의 속도가 대상보다 2 이상 높으면, 코인 위력 +1\n\n[StartBattle] [SpreadingDyeAlly] 3 얻음 (턴당 1회)\n[StartBattle] 자신의 [ChargeNoirAlly] 횟수 4 증가 (턴당 1회)\n[StartBattle] 다음 턴에 [Agility] 1 얻음 (턴당 1회)\n[BeforeUse] 자신의 [CompressedCylinderIgnition]이 12 이상이면, 대신 ‘삼봉 레인보우 오버로크’로 발동됨 (턴당 1회)\n\n<style=\"highlight\">[WhenUse] 자신의 [ChargeNoirAlly] 위력이 3 이상이면, 코인 위력 +1</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 자신의 [ChargeNoirAlly] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] [Vibration] 횟수 1 증가</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

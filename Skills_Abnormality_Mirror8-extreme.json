@@ -118,7 +118,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "이 코인은 모든 공격 대상에게 적중함"
+                  "desc": "이 코인은 모든 공격 대상을 공격함"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Vibration] 1 부여"
@@ -296,6 +296,1495 @@
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>대상의 [Sinking] 위력만큼 정신력 피해</color></mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "가죽 뜯기",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 3 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "육면 제거",
+          "desc": "전장에 <color=#ff6000><mark=#ff000040><b><u>생존한 무두질된 죄수 1명당 피해량 +10%</u></b></mark></color>\n[DefeatDuel] 이 스킬 피해량 -80%, 이 스킬의 피해로 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 3 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Vulnerable] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "브레인 태닝",
+          "desc": "[CantChangeTarget]\n이 스킬은 체력이 가장 낮은 아군을 우선으로 지정함\n\n지정한 대상을 공격하지 못했으면, 스킬이 취소됨",
+          "flavor": "정육된 원피들의 뇌 기름으로 처리하는 무두질. 지하 3층의 비법소스.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 대상이 아군이면 아래 효과 적용\n- 대상을 등에 다시 넣음\n- 자신의 최대 체력의 1%만큼 체력 회복\n- 정신력 20 회복\n- 이번 턴과 다음 턴에 [AttackDmgUp] 2 얻음"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "스플리팅",
+          "desc": "[EndBattle] 다음 턴에 무두질된 죄수를 2명까지 소환하고 [B3FreshMob] 부여\n\n- 전장에 생존한 무두질된 죄수가 6명을 초과하도록 소환할 수 없음\n- 소환한 무두질된 죄수 1명당, 최대 체력의 0.5% 소모\n- <color=#ff6000><mark=#ff000040><b><u>아래 조건 만족시 이 효과 비활성화</u></b></mark></color>\n· 이 스킬을 사용하는 슬롯에 메인 타겟으로 지정된 공격 스킬이 2개 이상\n· 전장에 생존한 무두질된 죄수가 6명 이상",
+          "flavor": "원죄와 원피를 분할하는 작업",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "매시브 스플리팅",
+          "desc": "[EndBattle] 다음 턴에 무두질된 죄수를 4명까지 소환하고 [B3FreshMob] 부여\n- 전장에 생존한 무두질된 죄수가 6명을 초과하도록 소환할 수 없음\n- 소환한 무두질된 죄수 1명당, 최대 체력의 0.5% 소모\n\n[StartBattle] 모든 아군에게 다음 턴에 [AttackDmgUp] 1 부여",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "원죄적 뇌유 텀블링",
+          "desc": "전장에 <color=#ff6000><mark=#ff000040><b><u>생존한 무두질된 죄수 1명당 피해량 +10%</u></b></mark></color>\n[StartBattle] 자신을 제외한 모든 아군에게 [Enhancement] 2 부여\n[WhenUse] 자신의 현재 체력이 최대 체력의 50% 미만이면, 전장에 존재하는 무두질된 죄수 1명당 최종 위력 +1\n[DefeatDuel] 이 스킬 피해량 -80%, 이 스킬의 피해로 흐트러지지 않음",
+          "flavor": "그것의 뇌속에서 죄인의 뇌들이 흔들리고 뒤섞여 뇌유와 함께 무두질된 가죽이 흩뿌려진다",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 3 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "퍼니싱 버니싱 피니싱",
+          "desc": "[CantDuel]\n이 스킬은 수비 스킬을 발동시키지 않음 (합 가능 수비 포함)\n\n[EndSkill] 무작위 무두질된 죄수 3명이 대상에게 무작위 스킬을 사용하도록 명령 (흐트러지지 않은 아군 우선)",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "피해량 +100%"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 10 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Vibration] 횟수 3 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [VibrationExplosion]. [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "뇌유 뿌리기",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Reduction] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "뇌유 문대기",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [DefenseDown] 5 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Paralysis] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "속죄적 엠보싱",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [                
+                {
+                  "desc": "[OnSucceedAttack] 통제자의 최대 체력의 1%만큼 통제자의 부위 및 본체 체력을 회복"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 통제자의 최대 체력의 1%만큼 통제자의 부위 및 본체체력을 회복"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "쾅! 쾅! 콰와앙!",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n[StartBattle] 최대 체력의 20%만큼 보호막 얻음\n- 공격 시작 전, 남은 보호막 수치가 이 스킬로 얻은 보호막의 50%당, 마지막 코인 재사용 1회 (최대 2회)\n- 남은 보호막 수치는 보유한 보호막 총량 기준 (제약 등 다른 효과로 얻은 보호막 포함)\n[WhenUse] 메인 타겟의 [Vibration]과 [Sinking]의 합 6당, 최종 위력 +1, 코인 위력 +1 (각각 최대 4)\n[DefeatDuel] 다음 효과가 적용됨\n- 최종 피해량 -75%\n- 이 스킬의 피해로 대상이 흐트러지지 않고, 적중 시 대상의 [Sinking] 효과가 발동하지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] ([UnresolvedFeelings]/3)만큼 [Sinking] 부여 (최대 10)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] 대상에게 [ReliefSense]가 없으면, [Wariness] 1 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164608,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "층 울리기",
+          "desc": "[CantChangeTarget]\n패닉 상태인 대상을 우선으로 지정\n[ReliefSense]를 보유한 수감자일 경우, 대상 변경 가능\n이 스킬은 대상의 수비 스킬을 발동시키지 않음\n속도에 상관없이 이 스킬과 합을 할 수 있음\n[WhenUse] 공격 가중치 +3\n- 메인 타겟의 [ReliefSense] 1당, 증가하는 공격 가중치가 1씩 감소\n[WhenUse] 다음 효과가 적용됨\n- 메인 타겟의 [Vibration]과 [Sinking]의 합 4당, 최종 위력 +1 (최대 4)\n- 메인 타겟의 [Wariness] 3당, 합 위력 +1 (최대 3)\n- 피해량 +(대상의 [Wariness] x 10)% (최대 100%, 타겟별로 적용)\n[DefeatDuel] 다음 효과가 적용됨\n- 최종 피해량 -50%\n- 이 스킬의 피해로 대상이 흐트러지지 않고, 적중 시 대상의 [Sinking] 효과가 발동하지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [UnresolvedFeelings]만큼 [Sinking] 부여 (최대 15)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [UnresolvedFeelings]만큼 [Sinking] 부여 (최대 15)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "쾅! 쾅! 콰앙! 콰아아앙!!!",
+          "desc": "이 스킬은 대상의 수비 스킬을 발동시키지 않음\n속도에 상관없이 이 스킬과 합을 할 수 있음\n[StartBattle] 최대 체력의 30%만큼 보호막 얻음\n- 공격 시작 전, 남은 보호막 수치가 이 스킬로 얻은 보호막의 25%당, 마지막 코인 재사용 1회 (최대 3회)\n- 남은 보호막 수치는 보유한 보호막 총량 기준 (제약 등 다른 효과로 얻은 보호막 포함)\n[WhenUse] 다음 효과가 적용됨\n- 메인 타겟의 [Vibration]과 [Sinking]의 합 6당, 최종 위력 +1, 코인 위력 +1 (각각 최대 4)\n- 메인 타겟의 [Wariness] 2당, 합 위력 +1 (최대 5)\n- 피해량 +(대상의 [Wariness] x 10)% (최대 100%, 타겟별로 적용)\n[DefeatDuel] 다음 효과가 적용됨\n- 최종 피해량 -75%\n- 이 스킬의 피해로 대상이 흐트러지지 않고, 적중 시 대상의 [Sinking] 효과가 발동하지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] ([UnresolvedFeelings]/2)만큼 [Sinking] 부여 (최대 15)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] 대상에게 [ReliefSense]가 없으면, [Wariness] 1 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "라 주이상스(la jouissance)",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>전장의 르루주 고위 스태프 1명당, 정신력 15 회복, 합 위력 +2</u></b></mark></color>\n[WhenUse] 르루주 고위 스태프가 <color=#ff6000><mark=#ff000040><b><u>모두 사망한 상태</u></b></mark></color>이면, 합 위력 -3\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>[BuffetDream] 1 얻음.</u></b></mark></color> 최종 피해량 -80%, 이 스킬 피해로 대상이 흐트러지지 않음\n[EndSkill] 메인 타겟의 [BuffetScruple]을 [BuffetResolve]으로 변경",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 [Laceration] 3회 발동. 대상의 [Laceration] 횟수 3 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "르 농뒤페르(le Nom-du-Père)",
+          "desc": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>[BuffetRouge]가 있으면</u></b></mark></color>, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨\n[WhenUse] 메인 타겟의 [Laceration] 4당, 코인 위력 +1 (최대 2)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게 [BuffetScruple]이 있으면</u></b></mark></color>, 가중치 -2\n[DefeatDuel] 최종 피해량 -80%, 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill] 메인 타겟의 [BuffetScruple] 제거",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [BoneNail] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [BoneNail] 1 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [BoneNail] 1 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [BoneNail] 1 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "라 카스트라시옹(la castration)",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n이 스킬을 사용하기 전까지 흐트러짐 상태가 되지 않음\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>[BuffetDream]이 5 미만이면, 이 스킬의 모든 코인이 [SuperCoin]으로 변경됨</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게 [BuffetScruple]이 있으면</u></b></mark></color>, 코인 위력 -3\n[WhenUse] 메인 타겟의 [Laceration] 6당, 최종 위력 +2 (최대 6)\n[DefeatDuel] 최종 피해량 -80%, 이 스킬 피해로 대상이 흐트러지지 않고 <color=#ff6000><mark=#ff000040><b><u>[BuffetDream] 1 얻음</u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 [Laceration] 1회 발동. 대상의 [Laceration] 횟수 1 감소"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 [Laceration] 2회 발동. 대상의 [Laceration] 횟수 2 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164310,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "르 트레튀네르(le trait unaire)",
+          "desc": "[DuelCounter]\n[WhenUse] 메인 타겟의 [Laceration] 4당, 코인 위력 +1 (최대 2)\n[WhenUse] 모든 적이 보유한 <color=#ff6000><mark=#ff000040><b><u>[BoneNail]의 합 5당, 가중치 +1</u></b></mark></color> (최대 4)\n[DefeatDuel] 최종 피해량 -80%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 1 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>모든 적의 [BoneNail] 소모</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 이 코인 최종 피해량 (소모한 [BoneNail] 수치x 10)%만큼 대상에게 색욕 피해"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 소모한 [BoneNail] 4당, [Laceration] 1 횟수 증가 (최대 5)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164313,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "라 주이상스(la jouissance)",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게 [BuffetScruple]이 있으면</u></b></mark></color>, 자신의 정신력 20 감소, 코인 위력 -3\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>[BuffetDream] 1 얻음</u></b></mark></color>. 최종 피해량 -80%, 이 스킬 피해로 대상이 흐트러지지 않음\n[EndSkill] 메인 타겟의 [BuffetScruple]을 [BuffetResolve]으로 변경",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Laceration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [Laceration] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 [Laceration] 3회 발동. 대상의 [Laceration] 횟수 3 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "단죄",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n[BeforeAttack] 전장의 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 수만큼 공격 가중치 증가 (최대 2)</u></b></mark></color>\n[WhenUse]\n- 메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>속도가 1</u></b></mark></color>이면, 피해량 +50%\n- 전장의 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 1당, 최종 위력 +3 (최대 12)</u></b></mark></color>\n- 자신의 [ChargeNoir] 횟수가 15 이상이면, 10 소모하여 코인 위력 +1\n[DefeatDuel] [Paralysis] 3 얻음, 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking] 2 부여, [Sinking] 횟수 1 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking] 3 부여, [Sinking] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 <color=#ff6000><mark=#ff000040><b><u>[Binding] 2 부여</u></b></mark></color>\n- 메인 타겟이면, 대신 <color=#ff6000><mark=#ff000040><b><u>[Binding] 4 부여</u></b></mark></color>",
+                  "summary": "다음 턴에 [Binding] 2 부여, 메인 타겟이면 대신 4 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 3 부여, [Sinking] 횟수 3 증가"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "죄악감이 그대를 옥죈다",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n[BeforeAttack] 전장의 형벌 촛대 수만큼 공격 가중치 증가 (최대 4)\n[WhenUse]\n- 메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>속도가 1</u></b></mark></color>이면, 피해량 +100%\n- 전장의 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 1당, 최종 위력 +3 (최대 12)</u></b></mark></color>\n- 전장에 형벌 촛대가 없으면, 합 위력 -6\n- 자신의 [ChargeNoir] 횟수가 15 이상이면, 10 소모하여 최종 위력 +1, 코인 위력 +1\n[DefeatDuel] [Paralysis] 4 얻음, 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "flavor": "‘마네킹들은 지저귀고…’",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 <color=#ff6000><mark=#ff000040><b><u>[Binding] 1 부여</u></b></mark></color>\n- 메인 타겟이면, 대신 <color=#ff6000><mark=#ff000040><b><u>[Binding] 3 부여</u></b></mark></color>",
+                  "summary": "다음 턴에 [Binding] 1 부여, 메인 타겟이면 대신 3 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 <color=#ff6000><mark=#ff000040><b><u>[Binding] 1 부여</u></b></mark></color>\n- 메인 타겟이면, 대신 <color=#ff6000><mark=#ff000040><b><u>[Binding] 3 부여</u></b></mark></color>",
+                  "summary": "다음 턴에 [Binding] 1 부여, 메인 타겟이면 대신 3 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 2 부여, [Sinking] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [BlackStigmata] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "징벌",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n[WhenUse]\n- 메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>속도가 1</u></b></mark></color>이면, 피해량 +100%\n- 전장의 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 1당, 최종 위력 +2 (최대 8)</u></b></mark></color>\n- 전장에 형벌 촛대가 없으면, 합 위력 -5\n- 자신에게 [ChargeNoir] 횟수가 있으면, 전부 소모하여 코인 위력 +2\n[DefeatDuel] [Paralysis] 4 얻음, 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "심판",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]가 3/6/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2/+3/+5</u></b></mark></color>\n[BeforeAttack] 메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]가 5/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>공격 가중치 +1/+3</u></b></mark></color>\n[WhenUse] 자신에게 [ChargeNoir] 횟수가 있으면, 전부 소모하여 코인 위력 +2\n[DefeatDuel] [Paralysis] 3 얻음, 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격함</u></b></mark></color>"
+                },
+                {
+                  "desc": "피해량 +(자신의 잃은 체력 비율)% (최대 100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>[ExecutionNailSecondPhase] 4 부여</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Shift + Delete",
+          "desc": "대상의 수비 스킬을 발동시키지 않음\n대상에게 <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase] 또는 [GoldenFabricWarderThirdPhase]가 있으면,</u></b></mark></color> 합 위력 -20\n이 스킬을 사용하기 전까지 흐트러지지 않음\n[DefeatDuel] 이번 턴과 다음 턴에 [Vulnerable] 10 얻음, 이 스킬의 피해로 대상이 흐트러지지 않고 체력이 1 미만으로 내려가지 않음\n[EndSkill] 신부가 합에서 패배했으면, <color=#ff6000><mark=#ff000040><b><u>신부가 현재 보유한 보호막이 50%만큼 감소</u></b></mark></color> (최소 0)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>현재 체력 50%만큼 고정 피해</u></b></mark></color>를 입힘\n(최소 0)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>현재 체력 50%만큼 고정 피해</u></b></mark></color>를 입힘\n(최소 0)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>최대 체력 200%만큼 고정 피해</u></b></mark></color>를 입힘"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "심판…! 선고…! 단죄…!",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n대상의 수비 스킬을 발동시키지 않음\n이 스킬을 사용하기 전까지 흐트러지지 않음\n메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]가 3/6/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게 [GoldenFabricWarderSecondPhase]가 있으면,</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- 최종 위력 -10, 합 위력 -10</u></b></mark></color>\n[WhenUse] [SpreadingVoiceSecondPhase] 최대 40 소모\n- 최종 위력 +3, 피해량 +50%\n[WhenUse] 피해량 +(보유한 [SpreadingVoiceSecondPhase])%. 공격 종료 시, 보유한 [SpreadingVoiceSecondPhase] 전부 소모\n- <color=#ff6000><mark=#ff000040><b><u>합 패배 시, 이 효과가 발동하지 않음</u></b></mark></color>\n[WhenUse] 자신에게 [ChargeNoir] 횟수가 있으면, 전부 소모하여 코인 위력 +2\n[DefeatDuel] [Paralysis] 5 얻음, 최종 피해량 -75%, 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill]\n- 다음 턴에 [Vulnerable] 2 얻음\n- 이번 턴 종료",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>대상이 보유한 [ConfessionSecondPhase] 효과를 발동시키고\n전부 소모</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailSecondPhase] 9 부여</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 메인 타겟이면, [BlackStigmata] 3 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "‘심판’",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]가 3/6/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2/+3/+5</u></b></mark></color>\n[BeforeAttack] 메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]가 5/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>공격 가중치 +1/+3</u></b></mark></color>\n[WhenUse] 자신에게 [ChargeNoir] 횟수가 있으면, 전부 소모하여 코인 위력 +2\n[DefeatDuel] [Paralysis] 3 얻음, 최종 피해량 -75%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격함</u></b></mark></color>"
+                },
+                {
+                  "desc": "피해량 +(자신의 잃은 체력 비율)% (최대 100%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>[ExecutionNailThirdPhase] 4 부여</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "시지프 시스템을 진짜 망가트리려고?",
+          "desc": "속도에 상관없이 이 스킬과 합을 할 수 있음\n대상의 수비 스킬을 발동시키지 않음\n이 스킬을 사용하기 전까지 흐트러지지 않음\n대상의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase] 1당, 피해량 +5%</u></b></mark></color> (대상 별로 판정)\n메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]가 3/6/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2/+3/+5</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게 [GoldenFabricWarderThirdPhase]가 있으면,\n- 최종 위력 -10, 합 위력 -10</u></b></mark></color>\n- 이 스킬로 타겟된 모든 대상이 <color=#ff6000><mark=#ff000040><b><u>최대 체력 50%만큼 보호막 얻음.</u></b></mark></color> 공격 종료 시, 이 효과로 얻은 보호막 수치만큼 수감자가 보유한 보호막에서 차감함\n[WhenUse] [SpreadingVoiceThirdPhase] 최대 40 소모\n- 최종 위력 +3, 피해량 +50%\n[WhenUse] 피해량 +(보유한 [SpreadingVoiceThirdPhase])%. 공격 종료 시, 보유한 [SpreadingVoiceThirdPhase] 전부 소모\n- <color=#ff6000><mark=#ff000040><b><u>합 패배 시, 이 효과가 발동하지 않음</u></b></mark></color>\n[WhenUse] 자신에게 [ChargeNoir] 횟수가 있으면, 전부 소모하여 코인 위력 +2\n[DefeatDuel] [Paralysis] 5 얻음, 최종 피해량 -90%, 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill]\n- 다음 턴에 [Vulnerable] 2 얻음\n- 이번 턴 종료",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>[VibrationFocusing]으로 [Switch_Vibration]</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>대상이 보유한 [ConfessionThirdPhase] 효과를 발동시키고\n전부 소모</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailThirdPhase] 9 부여</u></b></mark></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion] 2회. 대상의 [Vibration] 횟수 2 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "돌려줘…",
+          "desc": "대상이 수비 스킬을 장착했으면 피해량 -90%\n자신의 [HeavyBlackYarn]만큼 합위력 +1\n[WhenUse] 대상의 [TangleBlackYarn] 5당, 기본 위력 +1 (최대 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "내놔….",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>속도에 상관없이 이 스킬과 합을 할 수 있음</u></b></mark></color>\n자신의 [HeavyBlackYarn]만큼 합위력 +1\n[WhenUse] 메인 타겟의 [TangleBlackYarn] 3당, 합 위력 +1 (최대 8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 3 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]이 15 이상이면, 대상 흐트러짐</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "앗아가지마….",
+          "desc": "자신의 [HeavyBlackYarn]만큼 합위력 +1\n[WhenUse] 메인 타겟의 [TangleBlackYarn] 5당, 기본 위력 +1 (최대 2)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 3 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 3 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "엉키고 엉킨",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>속도에 상관없이 이 스킬과 합을 할 수 있음</u></b></mark></color>\n자신의 [HeavyBlackYarn]만큼 합위력 +1\n[WhenUse] 대상의 [TangleBlackYarn] 3당, 합 위력 +1 (최대 8)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 4 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [TangleBlackYarn] 1 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [TangleBlackYarn] 1 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]이 15 이상이면, 대상 흐트러짐</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "옛것의 몸부림",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>속도에 상관없이 이 스킬과 합을 할 수 있음</u></b></mark></color>\n자신의 [HeavyBlackYarn]만큼 합위력 -1\n[WhenUse] 메인 타겟의 [TangleBlackYarn] 3당, 기본 위력 +1 (최대 3)\n[WhenUse] 메인 타겟의 [TangleBlackYarn]이 15 이상이면, 기본 위력 +3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 3 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]이 15 이상이면, 대상 흐트러짐</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "뒤엉킴",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>속도에 상관없이 이 스킬과 합을 할 수 있음</u></b></mark></color>\n자신의 [HeavyBlackYarn]만큼 합위력 -1\n[WhenUse] 메인 타겟의 [TangleBlackYarn] 3당, 기본 위력 +1 (최대 3)\n[WhenUse] 메인 타겟의 [TangleBlackYarn]이 15 이상이면, 기본 위력 +3",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 횟수 2 증가"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 5 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 3 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] [TangleBlackYarn] 5 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "무저갱의 아가리",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>속도에 상관없이 이 스킬과 합을 할 수 있음</u></b></mark></color>\n[StartBattle] 대상의 [TangleBlackYarn] 2당, 기본 위력 +1, 피해량 +10%",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [TangleBlackYarn] 5 부여"
+                },
+                {
+                  "desc": "[DefeatDuelAttack] 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn] 10 제거</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 대상이 <color=#ff6000><mark=#ff000040><b><u>흐트러짐 상태</u></b></mark></color>이거나 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]이 20 이상</u></b></mark></color>이면, 이 코인 재사용 (스킬당 1회)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>대상 최대 체력의 150%만큼 고정 피해</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "씻어내기",
+          "desc": "[DuelCounter]\n[WhenUse] 대상의 [TangleBlackYarn] 2당, 기본 위력 +1\n[WinDuel] 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]을 모두 제거</u></b></mark></color>하고, 이 스킬을 사용한 부위의 [SickBlackYarn]을 모두 제거\n[DefeatDuel] 대상의 <color=#ff6000><mark=#ff000040><b><u>[TangleBlackYarn]을 모두 제거</u></b></mark></color>하고, 이 스킬을 사용한 부위의 [SickBlackYarn] 절반 감소 (소수점 올림)",
+          "flavor": "하지만 백화점의 시대에서 옛 시대의 잔재는 씻겨지지 않는다.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Burst] 3 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 [Binding] 3 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "죄를 범했군…",
+          "desc": "[WhenUse]\n- 전장의 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 1당, 최종 위력 +2 (최대 8)</u></b></mark></color>\n- 자신의 [ChargeNoir] 횟수가 10 이상이면, 합 위력 +1\n[WhenUse] 자신의 [ChargeNoir] 횟수 3 증가\n[DefeatDuel] 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking] 2 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "뉘우쳐라",
+          "desc": "[WhenUse]\n- 전장의 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 1당, 최종 위력 +3 (최대 12)</u></b></mark></color>\n- 자신의 [ChargeNoir] 횟수가 15 이상이면, 5 소모하여 최종 위력 +2\n[WhenUse] 자신의 [ChargeNoir] 횟수 5 증가\n[DefeatDuel] 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [Sinking] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 2 부여"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 다음 턴에 <color=#ff6000><mark=#ff000040><b><u>[Binding] 1 부여</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "속죄하라",
+          "desc": "대상의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]가 9</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2</u></b></mark></color>\n[WhenUse] [SpreadingVoiceSecondPhase] 최대 15 소모\n- 최종 위력 +1, 피해량 +15%\n[WhenUse] 자신의 [ChargeNoir] 횟수 4 증가\n[DefeatDuel] 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [MarkingNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [MarkingNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [MarkingNail] 1 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "형벌받으라",
+          "desc": "대상의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionSecondPhase]가 6/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2/+3</u></b></mark></color>\n[WhenUse] [SpreadingVoiceSecondPhase] 최대 15 소모\n- 최종 위력 +2, 피해량 +30%\n[WhenUse] 자신의 [ChargeNoir] 횟수 4 증가\n[DefeatDuel] 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [CeremonialNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [CeremonialNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Sinking] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [CeremonialNail] 1 부여"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "‘속죄하라’",
+          "desc": "대상의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]가 9</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2</u></b></mark></color>\n[WhenUse] [SpreadingVoiceThirdPhase] 최대 15 소모\n- 최종 위력 +1, 피해량 +15%\n[WhenUse] 자신의 [ChargeNoir] 횟수 5 증가\n[DefeatDuel] 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration] 2 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration] 3 부여"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "‘형벌받으라’",
+          "desc": "대상의 <color=#ff6000><mark=#ff000040><b><u>[ConfessionThirdPhase]가 6/9 이상</u></b></mark></color>이면, <color=#ff6000><mark=#ff000040><b><u>최종 위력 +2/+3</u></b></mark></color>\n[WhenUse] [SpreadingVoiceThirdPhase] 최대 15 소모\n- 최종 위력 +2, 피해량 +30%\n[WhenUse] 자신의 [ChargeNoir] 횟수 6 증가\n[DefeatDuel] 최종 피해량 -70%, 이 스킬의 피해로 대상이 흐트러지지 않음",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration] 횟수 2 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [Vibration] 횟수 3 증가"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] [GoldenNail] 1 부여"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion]. 대상의 [Vibration] 횟수 1 감소"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "강제 퇴장",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase]을 보유한 수감자</u></b></mark></color>는 속도에 상관없이 <color=#ff6000><mark=#ff000040><b><u>이 스킬과 합을 진행</u></b></mark></color>할 수 있음\n[RestrainingNailThirdPhase]을 보유한 수감자를 우선으로 지정\n대상의 수비 스킬을 발동시키지 않음\n이 스킬을 사용하기 전까지 흐트러지지 않음\n[WhenUse] 대상에게 <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase]이 있으면, 합 위력 -25</u></b></mark></color>\n[DefeatDuel] 다음 턴에 [Vulnerable] 5 얻음\n[EndBattle] [SpreadingVoiceThirdPhase] 전부 소모",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] 대상 <color=#ff6000><mark=#ff000040><b><u>최대 체력의 200%만큼 고정 피해</u></b></mark></color>를 입힘"
                 }
               ]
             }

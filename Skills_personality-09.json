@@ -2745,7 +2745,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "이 코인은 모든 공격 대상에게 적중함"
+                  "desc": "이 코인은 모든 공격 대상을 공격함"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"
@@ -2807,7 +2807,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "이 코인은 모든 공격 대상에게 적중함"
+                  "desc": "이 코인은 모든 공격 대상을 공격함"
                 },
                 {
                   "desc": "[OnSucceedAttack] [Laceration] 횟수 2 증가"

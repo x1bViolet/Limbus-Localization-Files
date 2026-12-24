@@ -1049,7 +1049,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "이 코인은 메인 타겟에게만 적중함"
+                  "desc": "이 코인은 메인 타겟만 공격함"
                 },
                 {
                   "desc": "[BulletHole] 1 소모"
@@ -1095,7 +1095,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "이 코인은 메인 타겟에게만 적중함<style=\"highlight\"></style>"
+                  "desc": "이 코인은 메인 타겟만 공격함<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[BulletHole] 1 소모<style=\"highlight\"></style>"
@@ -1147,7 +1147,7 @@
                   "desc": "[SuperCoin]<style=\"highlight\"></style>"
                 },
                 {
-                  "desc": "이 코인은 메인 타겟에게만 적중함<style=\"highlight\"></style>"
+                  "desc": "이 코인은 메인 타겟만 공격함<style=\"highlight\"></style>"
                 },
                 {
                   "desc": "[BulletHole] 1 소모<style=\"highlight\"></style>"

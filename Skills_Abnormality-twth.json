@@ -331,7 +331,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상에게 적중</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상을 공격</u></b></mark></color>"
                 }
               ]
             }
@@ -455,7 +455,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상에게 적중</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>이 코인은 모든 대상을 공격</u></b></mark></color>"
                 }
               ]
             }

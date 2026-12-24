@@ -43,6 +43,10 @@
     {
       "id": "localize_dui_select_popup_not_possessed",
       "content": "미보유"
+    },
+    {
+      "id": "dui_skin_name_10002",
+      "content": "2026 크리스마스 이벤트 - UI 스킨"
     }
   ]
 }

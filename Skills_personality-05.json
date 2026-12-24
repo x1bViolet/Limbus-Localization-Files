@@ -2236,7 +2236,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)"
+                  "desc": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)"
                 },
                 {
                   "desc": "[MeursaultSporeBulletLong] 1 소모"
@@ -2249,7 +2249,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)"
+                  "desc": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)"
                 },
                 {
                   "desc": "[MeursaultSporeBulletLong] 1 소모"
@@ -2262,7 +2262,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)"
+                  "desc": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)"
                 },
                 {
                   "desc": "[MeursaultSporeBulletLong] 1 소모"
@@ -2302,7 +2302,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)"
+                  "desc": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)"
                 },
                 {
                   "desc": "[MeursaultSporeBulletLong] 1 소모"
@@ -2315,7 +2315,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)"
+                  "desc": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)"
                 },
                 {
                   "desc": "[MeursaultSporeBulletLong] 1 소모"
@@ -2328,7 +2328,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "이 코인은 1명의 대상에게만 적중함 (메인 타겟 우선 적용)"
+                  "desc": "이 코인은 1명의 대상만 공격함 (메인 타겟 우선 적용)"
                 },
                 {
                   "desc": "[MeursaultSporeBulletLong] 1 소모"

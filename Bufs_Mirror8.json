@@ -71,6 +71,54 @@
       "desc": "- 패닉\n- 모든 공격의 대상을 편성 순서가 가장 빠른 인격으로 지정\n- 스킬 사용 시 메인 타겟이 편성 순서가 가장 빠른 인격이면, 합 위력 +3\n- 전투 시작 시 스킬의 모든 코인이 [파괴 불가 코인]으로 변경됨\n- 피격 시 공격자에게 엉킴 1 부여 (스킬당 6회)",
       "summary": "",
       "flavor": ""
+    },
+    {
+      "id": "BuffetSwordMirror",
+      "name": "르 코르 모르슬레(le corps morcelé)",
+      "excludeAutoLink": true,
+      "desc": "- 최댓값: 10\n- 수치 1당, 출혈로 받는 피해 +5%\n- 수치 5당, 관통 취약 1 얻음",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "BirdFree",
+      "name": "자유로운 목소리",
+      "excludeAutoLink": true,
+      "desc": "- 최댓값: 1\n- 수비 스킬 사용 시 (자신의 방어 레벨 x 3)만큼 보호막을 얻고, 다음 턴에 경청에 대한 감사 1 얻음 (턴당 1회)\n- 공격 스킬 사용 종료 시 혹은 효과를 보유한 아군이 사망하면, 다음 턴 시작 시 효과를 보유하고 있던 아군을 제외한 다른 무작위 아군 1명에게 '자유로운 목소리' 부여",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "ReliefSenseMirror",
+      "name": "경청에 대한 감사",
+      "excludeAutoLink": true,
+      "desc": "- 최댓값: 3\n- 턴 종료 시 1 증가\n- 충전 위력 또는 횟수, 특수 충전을 획득하거나 소모하는 스킬 3 또는 강화 반격 스킬에 다음 효과 적용\n· 가하는 피해량 +(수치 x 25)%\n· 마지막 코인 적중 시 수치 1당, 진동 폭발. 진동 횟수 1 감소\n- 해당 스킬이 적중하면, 스킬 종료 시 소멸",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "UnresolvedFeelingsMirror",
+      "name": "리뉴얼 패치워크",
+      "excludeAutoLink": true,
+      "desc": "- 최댓값: 30\n- 수치만큼 방어 레벨 증가\n- 적중 시 혹은 피격 시 수치 1 감소\n- 턴 종료 시 수치 5 감소",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "WarinessMirror",
+      "name": "경계심",
+      "excludeAutoLink": true,
+      "desc": "- 최댓값: 10\n- 수치만큼 공격 레벨 감소, 방어 레벨 감소\n- 이 캐릭터가 합 패배 시, 3 감소",
+      "summary": "",
+      "flavor": ""
+    },
+    {
+      "id": "RestrictDeniedExtreme",
+      "name": "규칙 위반 : 원피 손상",
+      "excludeAutoLink": true,
+      "desc": "- 최댓값 : 3\n- 수치당 받는 스킬 피해량 +5%",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }

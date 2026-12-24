@@ -6,6 +6,13 @@
       "excludeAutoLink": true,
       "desc": "- [4번째 성냥불] 이상 : 환상 해석 5단계\n- [4번째 성냥불] 료슈 : 환상 해석 5단계\n- [4번째 성냥불] 로쟈 : 환상 해석 5단계",
       "summary": ""
+    },
+    {
+      "id": "SynergyActivationConditions_OvertimeReindeer",
+      "name": "시너지 발동 조건",
+      "excludeAutoLink": true,
+      "desc": "[특별 편성 : 크리스마스의 노동] 돈키호테 - 환상 해석 4단계\n[홀리데이] 히스클리프 - 환상 해석 4단계\n[크리스마스 악몽] 이스마엘 - 환상 해석 4단계\n[홀리데이] 오티스 - 환상 해석 4단계\n[크리스마스 악몽] 그레고르 - 환상 해석 4단계",
+      "summary": ""
     }
   ]
 }

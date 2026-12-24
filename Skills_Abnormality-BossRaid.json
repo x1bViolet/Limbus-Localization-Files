@@ -1361,7 +1361,7 @@
         {
           "level": 1,
           "name": "진 - 진진종참(眞-眞鎭終斬)",
-          "desc": "<color=#ff6000><mark color=#ff000040><b><u>이 스킬은 가시춘을 우선 타겟으로 함</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>이 스킬을 장착한 턴에 공격 스킬로 피격 시, [ResultReduction] 1 얻음 (최대 7)</color></mark></b></u>\n[WhenUse] 자신에게 [DrunkIntoxication]가 있으면, 최종 위력 +1, 피해량 +30%\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill] 자신의 [DrunkIntoxication]를 제거하고 이번 턴 종료",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>이 스킬은 가시춘을 우선 타겟으로 함</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>이 스킬을 장착한 턴에 공격 스킬로 피격 시, [ResultReduction] 1 얻음 (최대 7)</color></mark></b></u>\n[WhenUse] 자신에게 [DrunkIntoxication]이 있으면, 최종 위력 +1, 피해량 +30%\n[DefeatDuel] 피해량이 80%만큼 감소하고 이 스킬의 피해로 대상이 흐트러지지 않음\n[EndSkill] 자신의 [DrunkIntoxication]을 제거하고 이번 턴 종료",
           "coinlist": [
             {
               "coindescs": [
@@ -1392,7 +1392,7 @@
         {
           "level": 1,
           "name": "취고(醉靠)",
-          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]를 제거함\n(이 효과로 얻은 보호막은 턴 종료시에도 사라지지 않음)\n[WhenUse] [Breath] 6 얻음, 자신의 [Breath] 횟수 6 증가",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>보호막 1300 얻고</color></mark></b></u> [DrunkShieldTurn]을 제거함\n(이 효과로 얻은 보호막은 턴 종료시에도 사라지지 않음)\n[WhenUse] [Breath] 6 얻음, 자신의 [Breath] 횟수 6 증가",
           "coinlist": [
             {}
           ]

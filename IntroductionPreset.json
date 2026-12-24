@@ -2227,6 +2227,38 @@
     {
       "id": "introduce_sentence_279",
       "content": "더러운 피를 머금어 줄 {0} 한 점 없으니."
+    },
+    {
+      "id": "introduce_word_280",
+      "content": "썰매"
+    },
+    {
+      "id": "introduce_sentence_280",
+      "content": "{0} 들어온다…!"
+    },
+    {
+      "id": "introduce_word_281",
+      "content": "불량품"
+    },
+    {
+      "id": "introduce_sentence_281",
+      "content": "{0} 폐기."
+    },
+    {
+      "id": "introduce_word_282",
+      "content": "변색"
+    },
+    {
+      "id": "introduce_sentence_282",
+      "content": "늦으면 {0}되니까…"
+    },
+    {
+      "id": "introduce_word_283",
+      "content": "포장"
+    },
+    {
+      "id": "introduce_sentence_283",
+      "content": "오옷, 저것도 선물 {0}인가?"
     }
   ]
 }

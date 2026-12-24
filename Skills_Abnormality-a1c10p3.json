@@ -304,7 +304,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중함</u></b></mark></color>"
+                  "desc": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격함</u></b></mark></color>"
                 },
                 {
                   "desc": "피해량 +(자신의 잃은 체력 비율)% (최대 100%)"
@@ -438,7 +438,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중</u></b></mark></color>함\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailSecondPhase] 9 부여</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailSecondPhase] 9 부여</u></b></mark></color>"
                 },
                 {
                   "desc": "[OnSucceedAttack] 메인 타겟이면, [BlackStigmata] 3 부여"
@@ -612,7 +612,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중함</u></b></mark></color>"
+                  "desc": "이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격함</u></b></mark></color>"
                 },
                 {
                   "desc": "피해량 +(자신의 잃은 체력 비율)% (최대 100%)"
@@ -756,7 +756,7 @@
             {
               "coindescs": [
                 {
-                  "desc": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟에게만 적중</u></b></mark></color>함\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailThirdPhase] 9 부여</u></b></mark></color>"
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>합에서 패배</u></b></mark></color>했으면, 이 코인은 <color=#ff6000><mark=#ff000040><b><u>메인 타겟만 공격</u></b></mark></color>함\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] [RestrainingNailThirdPhase] 9 부여</u></b></mark></color>"
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] [VibrationExplosion] 2회. 대상의 [Vibration] 횟수 2 감소"

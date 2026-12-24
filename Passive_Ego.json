@@ -685,6 +685,29 @@
       "name": "용루성도[龍淚成濤]",
       "desc": "(3) <통치하는 자>, <보필하는 자> 인격 기본 스킬 최종 위력 +1\n\n시너지 (2) 효과의 흐트러짐 해제 효과의 전투당 횟수 제한 +1\n\n모든 <통치하는 자> 또는 <보필하는 자> 인격이 (시너지 (2)의 효과로 흐트러짐을 방지한 횟수 + 전투에서 흐트러진 횟수) 총합 3회마다 모든 <통치하는 자>, <보필하는 자> 인격이 [YesdragonEnhance] 1 얻음 (강제 흐트러짐 제외. 대기 인원 포함)\n\n자신이 <동부> 인격이면, 자신이 사용하는 '오혈읍루' E.G.O 스킬의 공격 시작 전 [YesdragonEnhanceHead] 1 얻음",
       "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "야근에 필요한 습관적 되새김질",
+      "desc": "전투 시작 시 자신과 같은 소속이면서, 편성 순서가 가장 빠른 아군 인격 3명이 아래 효과 얻음\n- [Breath] 위력 2, [Breath] 횟수 1, 각자 최대 체력의 10%만큼 보호막 얻음\n- 최대 공명 수가 3 이상이면, [OvertimePayDonQuixote] 1, [IndigoResultUp] 1 얻음\n- 이번 전투에서 처음으로 흐트러지면, 자신의 최대 체력의 40%만큼 보호막 얻음 (강제 흐트러짐 제외)"
+    },
+    {
+      "id": 50011,
+      "name": "성탄절 선물과 크리스마스 트리와 우는 아이",
+      "desc": "[SynergyActivationConditions]\n[SynergyActivationConditions_OvertimeReindeer]을 만족한 홀리데이 E.G.O, 크리스마스 악몽 E.G.O, 특별 편성 : 크리스마스의 노동 E.G.O가 편성된 수에 따라 아래 효과 발동 (전투에 참여하지 않은 인격 포함)\n\n[SynergyActivationEffect]\n(2)\n[SynergyActivationConditions_OvertimeReindeer]을 만족한 E.G.O 스킬이 편성된 수 1당, 해당 E.G.O 스킬로 메인 타겟에게 가하는 피해량 +(40/코인 수)% (최대 (200/코인 수)%, 소수점 버림)",
+      "summary": "(2) [SynergyActivationConditions_OvertimeReindeer]을 만족한 E.G.O 스킬 피해량 증가[TabExplain]"
+    },
+    {
+      "id": 50012,
+      "name": "성탄절 선물과 크리스마스 트리와 우는 아이",
+      "desc": "(3)\n[SynergyActivationConditions_OvertimeReindeer]을 만족한 E.G.O 스킬 공격 종료 시 해당 스킬을 사용한 아군 인격이 다음 턴 시작 시 [ChristmasGiftBox] 1 얻음 (인격별 턴당 1회)\n\n턴 시작 시 아군에게 [ChristmasGiftBox]가 있으면, 대상 지정 가능한 최대 체력이 가장 높은 적 1명에게 [ChristmasCryingChild] 부여 (턴당 1회, 집중 전투면, 부위로 판정)",
+      "summary": "(3) [SynergyActivationConditions_OvertimeReindeer]을 만족한 E.G.O 스킬 공격 종료 시 다음 턴 시작 시 사용한 아군 인격에게 [ChristmasGiftBox] 부여, 턴 시작 시 아군에게 [ChristmasGiftBox]가 있으면 최대 체력이 가장 높은 적 1명에게 [ChristmasCryingChild] 부여"
+    },
+    {
+      "id": 50013,
+      "name": "성탄절 선물과 크리스마스 트리와 우는 아이",
+      "desc": "(5)\n시너지 (3)의 효과로 얻는 [ChristmasGiftBox]를 1 대신 2 얻음\n\n[ChristmasGiftBox]가 있는 아군 인격이 [ChristmasCryingChild]가 있는 대상에게 스킬 3(E.G.O 스킬 포함)으로 가하는 피해량 +(60/코인 수)% (소수점 버림)\n- 해당 아군이 [PersonalityVibration], [PersonalitySinking], [PersonalityBreath] 중 하나라도 만족하면, 대신 피해량 +(120/코인 수)% (소수점 버림)\n\n[SynergyActivationConditions_OvertimeReindeer]을 만족한 E.G.O 각성 스킬을 전투에서 처음 사용 시 정신력 소모량과 필요한 E.G.O 자원이 절반으로 감소됨 (소수점 버림)",
+      "summary": "(5) [ChristmasCryingChild]가 있는 대상에게 스킬 3(E.G.O 스킬 포함)으로 가하는 피해량 증가[TabExplain], 처음 사용하는 E.G.O 각성 스킬의 정신력 소모량과 필요한 E.G.O 자원 절반 감소"
     }
   ]
 }

@@ -2107,6 +2107,46 @@
     {
       "id": "unitinfo_synergy_member_ego_required_level",
       "content": "{0} - 환상 해석 {1}단계"
+    },
+    {
+      "id": "buy_skin",
+      "content": "외형 투영 구매"
+    },
+    {
+      "id": "mainui_lobby_illust_skin_empty",
+      "content": "보유한 외형 투영이 없습니다."
+    },
+    {
+      "id": "xmas26_attendance_makeup_title",
+      "content": "출석 보충"
+    },
+    {
+      "id": "xmas26_attendance_makeup_desc",
+      "content": "구매 해금된 보상을 <color=#E5452F>유료 광기 {0}개</color>로 구매할 수 있습니다. (매일 06:00(KST) 기준으로 구매 해금)"
+    },
+    {
+      "id": "xmas26_attendance_makeup_consume",
+      "content": "({0} 소모)"
+    },
+    {
+      "id": "xmas26_attendance_title",
+      "content": "크리스마스 출석 이벤트"
+    },
+    {
+      "id": "xmas26_attendance_desc",
+      "content": "이벤트 기간 동안 누적 접속 일차에 따라 보상을 획득할 수 있습니다.\n매일 06:00(KST) 기준으로 출석 보충이 가능해지고,\n출석 보충이 해금된 보상은 유료광기 130개로 구매할 수 있습니다."
+    },
+    {
+      "id": "xmas26_vending_skin_package_desc",
+      "content": "2026 크리스마스 이벤트 기념 상품으로, 다음 구성품을 획득할 수 있습니다.\n\n· 외형 투영 : 외곽 이웃들을 위한 선물을 준비하던 성탄 전야\n· 유저 배너 : 2026 크리스마스 이벤트 배너\n· 티켓 꾸미기 : 2026 크리스마스 이벤트\n\n※ 이미 보유한 유저 배너, 티켓 꾸미기를 중복하여 획득하는 경우에는 각각 끈 상자 25개로 전환되어 획득하게 됩니다."
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_title",
+      "content": "중복 획득 시 전환 보상"
+    },
+    {
+      "id": "mainui_replace_if_owned_reward_desc",
+      "content": "해당 보상을 이미 보유한 경우에는 아래 보상으로 전환되어 획득하게 됩니다."
     }
   ]
 }

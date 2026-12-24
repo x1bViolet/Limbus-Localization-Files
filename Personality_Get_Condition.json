@@ -1495,6 +1495,14 @@
     {
       "id": "11018_getCondition_gacksung",
       "content": "취수야객 싱클레어 동기화 3단계 달성"
+    },
+    {
+      "id": "10817_getCondition_normal",
+      "content": "오트쿠튀르::르누아르 B2F 염색실 이스마엘 획득 시"
+    },
+    {
+      "id": "10817_getCondition_gacksung",
+      "content": "오트쿠튀르::르누아르 B2F 염색실 이스마엘 동기화 3단계 달성"
     }
   ]
 }

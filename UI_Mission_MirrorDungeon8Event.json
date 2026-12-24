@@ -87,6 +87,50 @@
 		{
 			"id": "mission_ui_condition_tags_201005018",
 			"content": "환상체 ‘나는 비워내느니’ 전투 중 ‘업보’를 통해 적을 {0}명 처치"
+		},
+		{
+			"id": "ui_condition_clear_201100014_CLEAR",
+			"content": "저주 E.G.O 기프트를 정화하여 E.G.O 기프트 기록집의 E.G.O 기프트 기사의 긍지 해금"
+		},
+		{
+			"id": "ui_condition_clear_201100014_NONE",
+			"content": "저주 E.G.O 기프트를 정화하여 E.G.O 기프트 기록집의 E.G.O 기프트 ??? 해금"
+		},
+		{
+			"id": "mission_ui_condition_tags_201100015",
+			"content": "LCB 수감자 뫼르소 인격과 시지프 소속 인격을 6명 이상 편성한 상태(대기인원은 포함하지 않음)에서 ‘오픈런’, ‘번잡한 색채’, ‘보존의 신념’, ‘탐식의 재림’ 테마팩의 보스 4종 처치 (대여 편성으로 클리어 불가)"
+		},
+		{
+			"id": "ui_condition_clear_201100020_CLEAR",
+			"content": "히든 노드 클리어 - 붉은 신[완숙]"
+		},
+		{
+			"id": "ui_condition_clear_201100020_NONE",
+			"content": "히든 노드 클리어 - ???"
+		},
+		{
+			"id": "ui_condition_clear_201100021_CLEAR",
+			"content": "히든 노드 클리어 - 신부"
+		},
+		{
+			"id": "ui_condition_clear_201100021_NONE",
+			"content": "히든 노드 클리어 - ???"
+		},
+		{
+			"id": "ui_condition_clear_201100022_CLEAR",
+			"content": "히든 노드 클리어 - 통제자"
+		},
+		{
+			"id": "ui_condition_clear_201100022_NONE",
+			"content": "히든 노드 클리어 - ???"
+		},
+		{
+			"id": "ui_condition_clear_201100023_CLEAR",
+			"content": "히든 노드 클리어 - 3층 플로어 매니저"
+		},
+		{
+			"id": "ui_condition_clear_201100023_NONE",
+			"content": "히든 노드 클리어 - ???"
 		}
   ]
 }

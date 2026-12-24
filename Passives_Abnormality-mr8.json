@@ -241,6 +241,116 @@
       "name": "아직 마르지 않은 물기",
       "desc": "[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 체력, 정신력, 흐트러짐 손상 피해량 -50%\n\n패닉 유형이 변경되지 않으며, 턴 종료 시 패닉 상태라면 정신력이 0이 됨",
       "flavor": "시지프 아쿠아리움은 사라졌지만, 이 몸에는 아직 실로 변하지 않은 미약한 그때 그 물기가 남아있다."
+    },
+    {
+      "id": 164101,
+      "name": "전투 속행",
+      "desc": "스테이지 시작시, 정신력이 45인 상태로 시작"
+    },
+    {
+      "id": 164102,
+      "name": "원죄적 원피수급",
+      "desc": "턴 시작시 전장에 존재하는 무두질된 죄수가 2개체 이하면, 추가 슬롯 생성\n턴 종료시 <color=#ff6000><mark=#ff000040><b><u>전장에 존재하는 무두질된 죄수</u></b></mark></color> 1개체당, 다음 턴에 [AttackDmgUp] 1 얻음",
+      "flavor": "죄인의 가죽을 뜯어내고 붙어있는 죄를 긁어내어 가죽을 수급한다. "
+    },
+    {
+      "id": 164610,
+      "name": "위압적인 몸",
+      "desc": "자신의 [UnresolvedFeelings] 1당, 받는 최종 피해량 -2% (최대 -60%)"
+    },
+    {
+      "id": 164302,
+      "name": "렉스티미테(l'extimité)",
+      "desc": "스테이지 시작 시 모든 적에게 [BuffetScruple] 부여 (대기 인원 포함)\n\n스킬 사용 시 대상이 <color=#ff6000><mark=#ff000040><b><u>[BuffetScruple]을 보유</u></b></mark></color>했으면, 정신력 10 감소",
+      "flavor": "…당신들은 나의 몸 가장 바깥에 있으면서도, 나의 가장 안쪽에 자리 잡고 있어.",
+      "summary": "정신력 감소"
+    },
+    {
+      "id": 164303,
+      "name": "르 무아(le moi)",
+      "desc": "[BuffetScruple]을 가진 수감자가 특정 스킬과 합 승리 시\n<color=#ff6000><mark=#ff000040><b><u>붉은 신이 [BuffetDream] 1 얻음</u></b></mark></color>\n[BuffetDream]이 5가 되면 패턴이 변경되며, 변경된 패턴의 스킬과 합 승리 시 전투 승리\n\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]의 위력이 최대 50까지 누적되고 횟수는 최대 15까지 누적됨\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 체력, 정신력 피해량 -50%\n패닉 변경 불가\n턴 종료 시 패닉 상태라면 정신력이 0이 됨\n\n받는 최종 피해량 -70%. [BuffetDream] 1당, 8%씩 감소",
+      "flavor": "나. 물속에 비친 나의 모습을 봤어. 난 완전한 몸을 지녔어…"
+    },
+    {
+      "id": 164305,
+      "name": "라 주이상스 팔리크(la jouissance phallique)",
+      "desc": "턴 시작 시 [BuffetRouge] 상태가 아닐 때,\n자신의 [ChargeRouge] 횟수가 15 이상이면,\n[ChargeRouge] 횟수를 모두 소모하여 [BuffetRouge]를 최대로 얻음.\n소모한 [ChargeRouge] 횟수 1당 정신력 2 회복\n\n스킬 사용 시 [BuffetRouge] 상태가 아니고,\n자신의 [ChargeRouge] 횟수가 10 이상이면,\n[ChargeRouge] 횟수를 10 소모하여 코인 위력 +2",
+      "flavor": "생의 향락을 누리는 것에 조건이 붙는다. 조건이 붙는 이상, 육체적 쾌락은 한계와 끝을 지니고, 필연적으로 실패한다.",
+      "summary": "맥동 횟수를 소모하여, 코인 위력이 증가"
+    },
+    {
+      "id": 164701,
+      "name": "신의 대리인",
+      "desc": "[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 피해량 -50%\n\n[PanicChangeLock] 효과가 적용되며,\n턴 종료 시 패닉 상태면 정신력이 30으로 변경됨\n\n스테이지 시작 시,\n- 정신력이 30으로 변경됨\n- [UnstableConnection] 2 얻음\n\n3턴마다 강력한 스킬을 사용\n- 해당 턴 동안 수감자에게 피격 시, [ParryingResultDown] 1 얻음 (수감자별 1회)\n\n체력이 1 이하가 되면, 페이즈 변경",
+      "flavor": "길에서 벗어난 자들을 단죄하는 검은 신의 대리인.",
+      "summary": "3턴마다 강력한 스킬 사용\n체력이 1 이하가 되면 페이즈 변경\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 피해량이 감소"
+    },
+    {
+      "id": 164702,
+      "name": "신성형벌촛대",
+      "desc": "턴 시작 시, <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 둘을 소환함</u></b></mark></color>\n- 턴이 지날 때마다 턴 시작 시 소환하는 <color=#ff6000><mark=#ff000040><b><u>형벌 촛대 수 +1</u></b></mark></color>\n- 형벌 촛대는 전장에 최대 4개까지 존재할 수 있음\n\n전장의 형벌 촛대가 파괴될 때마다 간수가 [Vulnerable] 1 얻음\n\n스킬 사용 시\n- 메인 타겟의 <color=#ff6000><mark=#ff000040><b><u>속도가 1</u></b></mark></color>이면, 해당 스킬의 <color=#ff6000><mark=#ff000040><b><u>모든 코인이\n[SuperCoin]으로 변경되고 최종 위력 +2, 피해량 +100%</u></b></mark></color>\n- 전장에 형벌 촛대가 없으면, 합 위력 -1",
+      "flavor": "백화점의 운명을 거스르는 죄인들의 위로 떨어지는 촛대.",
+      "summary": "매 턴 형벌 촛대 소환, 파괴 시 [Vulnerable] 얻음\n메인 타겟의 속도가 1이면, 스킬 강화"
+    },
+    {
+      "id": 164704,
+      "name": "완벽 보존",
+      "desc": "스테이지 시작 시, 자신의 <color=#ff6000><mark=#ff000040><b><u>[ChargeNoir] 위력 3 증가</u></b></mark></color>\n\n전투 중 누적으로 자신의 [ChargeNoir] 횟수를\n10 소모할 때마다 [ChargeNoir] 위력 1 얻음\n\n턴 시작 시 자신의 [ChargeNoir] 횟수가 10 미만이면,\n자신의 [ChargeNoir] 횟수 5 증가\n\n[ChargeNoir]의 턴 종료 시 횟수 1이 감소하는 효과가 발동하지 않음",
+      "flavor": "시지프 시스템적으로 이 보존은 완벽하게 보존된다.",
+      "summary": "[ChargeNoir] 횟수를 누적 소모하면 [ChargeNoir] 위력 얻음\n[ChargeNoir] 횟수가 턴 종료 시 감소하지 않음\n스테이지 시작 시 [ChargeNoir] 위력이 증가"
+    },
+    {
+      "id": 164711,
+      "name": "…불가능하다!",
+      "desc": "턴 시작 시, [GoldenHideWarderFirstPhase]과 [GoldenFabricWarderFirstPhase]가 무작위 수감자에게 부여됨",
+      "flavor": "“그 정지와 변화의 표상은… 신의 권능일 터…!”",
+      "summary": "매 턴 무작위 수감자에게 [GoldenHideWarderFirstPhase], [GoldenFabricWarderFirstPhase] 부여"
+    },
+    {
+      "id": 164804,
+      "name": "완벽 보존",
+      "desc": "전투 중 누적으로 자신의 [ChargeNoir] 횟수를\n10 소모할 때마다 [ChargeNoir] 위력 1 얻음\n\n페이즈 변경 이후 첫 턴 시작 시 자신의 [ChargeNoir] 위력이 5 미만이면,\n<color=#ff6000><mark=#ff000040><b><u>[ChargeNoir] 위력이 5까지 증가</u></b></mark></color>하고 증가한 수치만큼 이번 페이즈 동안 <color=#ff6000><mark=#ff000040><b><u>[Vulnerable] 얻음</u></b></mark></color>\n\n턴 시작 시 자신의 [ChargeNoir] 횟수가 10 미만이면,\n자신의 [ChargeNoir] 횟수 5 증가\n\n[ChargeNoir]의 턴 종료 시 횟수 1이 감소하는 효과가 발동하지 않음\n\n자신의 [ChargeNoir] 횟수 최대치 +5\n- 자신의 [ChargeNoir] 위력이 10 이상이면, 대신 자신의 [ChargeNoir] 횟수 최대치 +10",
+      "flavor": "시지프 시스템적으로 이 보존은 완벽하게 보존된다.",
+      "summary": "[ChargeNoir] 횟수를 누적 소모하면 [ChargeNoir] 위력 얻음\n[ChargeNoir] 횟수가 턴 종료 시 감소하지 않음\n페이즈 변경 이후 첫 턴에 [ChargeNoir] 위력 5 보장, 증가한 만큼 [Vulnerable] 얻음"
+    },
+    {
+      "id": 164904,
+      "name": "완벽 보존",
+      "desc": "전투 중 누적으로 자신의 [ChargeNoir] 횟수를\n10 소모할 때마다 [ChargeNoir] 위력 1 얻음\n\n페이즈 변경 이후 첫 턴 시작 시 자신의 [ChargeNoir] 위력이 10 미만이면,\n<color=#ff6000><mark=#ff000040><b><u>[ChargeNoir] 위력이 10까지 증가</u></b></mark></color>하고 증가한 수치만큼 이번 페이즈 동안 <color=#ff6000><mark=#ff000040><b><u>[Vulnerable] 얻음</u></b></mark></color> (전투당 1회)\n\n턴 시작 시 자신의 [ChargeNoir] 횟수가 10 미만이면,\n자신의 [ChargeNoir] 횟수 5 증가\n\n[ChargeNoir]의 턴 종료 시 횟수 1이 감소하는 효과가 발동하지 않음\n\n자신의 [ChargeNoir] 횟수 최대치 +10",
+      "flavor": "시지프 시스템적으로 이 보존은 완벽하게 보존된다.",
+      "summary": "[ChargeNoir] 횟수를 누적 소모하면 [ChargeNoir] 위력 얻음\n[ChargeNoir] 횟수가 턴 종료 시 감소하지 않음\n페이즈 변경 이후 첫 턴에 [ChargeNoir] 위력 10 보장, 증가한 만큼 [Vulnerable] 얻음 (전투당 1회)"
+    },
+    {
+      "id": 164801,
+      "name": "보존의 규율대로",
+      "desc": "[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 피해량 -50%\n\n[PanicChangeLock] 효과가 적용되며,\n턴 종료 시 패닉 상태면 정신력이 30으로 변경됨\n\n등장 이후 첫 턴 시작 시,\n- 정신력이 45로 변경됨\n- [SpreadingVoiceSecondPhase] 100, [LeaderVoiceSecondPhase] 3 얻음\n- 직전 페이즈의 [ChargeNoir] 위력과 횟수가 그대로 유지됨",
+      "summary": "[PanicChangeLock]\n직전 페이즈의 [ChargeNoir] 위력, 횟수 유지\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 피해량이 감소"
+    },
+    {
+      "id": 164802,
+      "name": "심판의 날",
+      "desc": "턴 시작 시 [SpreadingVoiceSecondPhase]이 있으면,\n패턴이 변경되고 <color=#ff6000><mark=#ff000040><b><u>강력한 스킬 ‘심판…! 선고…! 단죄…!’</u></b></mark></color>를 사용\n- 해당 턴에 속도 최솟값, 최댓값 +20\n- <color=#ff6000><mark=#ff000040><b><u>이 패턴에서 간수가 합 패배</u></b></mark></color> 시,\n다음 턴에 패턴이 추가로 변경되고 <color=#ff6000><mark=#ff000040><b><u>강력한 스킬 ‘사형 집행’</u></b></mark></color>을 사용\n\n[SpreadingVoiceSecondPhase]/[EncompassingVoiceSecondPhase]가 변경될 때마다\n<color=#ff6000><mark=#ff000040><b><u>정신력이 45만큼 회복</u></b></mark></color>되고 <color=#ff6000><mark=#ff000040><b><u>[LeaderVoiceSecondPhase] 1 얻음</u></b></mark></color>\n\n체력이 1 이하가 되면, 페이즈 변경",
+      "flavor": "형벌로도 속죄치 못한 자들은… 심판의 날에 죽으리.",
+      "summary": "[SpreadingVoiceSecondPhase]이 있으면 강력한 스킬 사용\n이때 합 패배 시 다음 턴에 '사형 집행' 사용"
+    },
+    {
+      "id": 164901,
+      "name": "‘보존의 규율대로’",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>합 횟수가 10 이상</u></b></mark></color>이 되면, 해당 스킬의 <color=#ff6000><mark=#ff000040><b><u>합 위력 +(합을 진행한 횟수)</u></b></mark></color>\n\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]의 <color=#ff6000><mark=#ff000040><b><u>위력이 최대 50까지 누적</u></b></mark></color>되고 <color=#ff6000><mark=#ff000040><b><u>횟수는 최대 15까지 누적</u></b></mark></color>됨\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 피해량 -75%\n\n[PanicChangeLock] 효과가 적용되며,\n<color=#ff6000><mark=#ff000040><b><u>정신력이 0 미만으로 내려가지 않음</u></b></mark></color>\n\n등장 이후 첫 턴 시작 시,\n- 정신력이 45로 변경됨\n- [SpreadingVoiceThirdPhase] 100 얻음, [LeaderVoiceThirdPhase] 3 얻음 (전투당 1회)\n- 직전 페이즈의 [ChargeNoir] 위력과 횟수가 그대로 유지됨",
+      "summary": "합 횟수 10 이상이면 합 위력이 증가\n[Combustion], [Laceration], [Vibration], [Burst], [Sinking]으로 받는 피해량이 감소"
+    },
+    {
+      "id": 164902,
+      "name": "‘심판의 날’",
+      "desc": "턴 시작 시 [SpreadingVoiceThirdPhase]이 있으면, 패턴이 변경되고\n<color=#ff6000><mark=#ff000040><b><u>강력한 스킬 ‘시지프 시스템을 진짜 망가트리려고?’</u></b></mark></color>를 사용\n- 해당 턴에 속도 최솟값, 최댓값 +20\n- <color=#ff6000><mark=#ff000040><b><u>이 패턴에서 신부가 합 패배</u></b></mark></color> 시,\n다음 턴에 패턴이 추가로 변경되고 <color=#ff6000><mark=#ff000040><b><u>강력한 스킬 ‘강제 퇴장’</u></b></mark></color>을 사용\n\n[SpreadingVoiceThirdPhase]/[EncompassingVoiceThirdPhase]가 변경될 때마다\n<color=#ff6000><mark=#ff000040><b><u>정신력이 45만큼 회복</u></b></mark></color>되고 <color=#ff6000><mark=#ff000040><b><u>[LeaderVoiceThirdPhase] 1 얻음</u></b></mark></color>",
+      "flavor": "벌받고도 반성을 안 했으면, 심판받아야지. 죽을 만큼 말이야.",
+      "summary": "[SpreadingVoiceThirdPhase]이 있으면 강력한 스킬 사용\n이때 합 패배 시 다음 턴에 '강제 퇴장' 사용"
+    },
+    {
+      "id": 165002,
+      "name": "피어오르는 죄악",
+      "desc": "최대 체력이 간수 최대 체력의 1%만큼 증가\n\n수감자 스킬에 의해 서브 타겟으로 지정되었을 때,\n해당 스킬로 받는 피해량 -50%\n\n사망 시,\n- 모든 속성 E.G.O 자원 +1\n- 자신을 가장 마지막에 공격한 수감자의 정신력을 5만큼 회복\n· 해당 수감자에게 [Binding]이 있으면, 대신 10만큼 회복\n· 효과 적용 대상을 판별할 수 없으면, 대신 정신력이 가장 낮은 수감자에게 효과 발동",
+      "summary": "서브 타겟일 때 받는 피해량이 감소\n사망 시, E.G.O 자원 획득, 공격자 정신력 회복\n최대 체력이 간수 최대 체력에 비례하여 증가"
     }
   ]
 }
