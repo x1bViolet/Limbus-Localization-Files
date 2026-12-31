@@ -1,0 +1,24 @@
+{
+  "dataList": [
+    {
+      "id": "abnormality_guide_book_title",
+      "content": "図鑑"
+    },
+    {
+      "id": "abnormality_guide_book_sort_serial_number",
+      "content": "シリアル番号"
+    },
+    {
+      "id": "abnormality_guide_book_sort_grade",
+      "content": "危険ランク"
+    },
+    {
+      "id": "abnormality_guide_book_filter_grade",
+      "content": "危険ランク"
+    },
+    {
+      "id": "abnormality_guide_book_list_empty",
+      "content": "該当する項目がありません。"
+    }
+  ]
+}

@@ -506,7 +506,7 @@
     },
     {
       "id": "limtochess_packselect_summary_none",
-      "content": "選択した人格・E.G.Oがありません。\n※ 人格の同期化に必要な欠片（同期化1/2/3段階）：2/3/3個"
+      "content": "選択した人格・E.G.Oがありません。\n※ 人格の同期化に必要な欠片の数は、人格のコストによって異なります。"
     },
     {
       "id": "limtochess_packselect_summary_ego_equip",
@@ -1074,7 +1074,7 @@
     },
     {
       "id": "limtochess_rest_generic_desc",
-      "content": "汎用欠片で同期化{1}段階以下の人格を同期化できます。\n※ 必要な汎用欠片（同期化1/2/3段階）：4/6/6個\n※ 保有する人格の欠片1個につき、必要な汎用欠片が2個ずつ減少します。"
+      "content": "汎用欠片で同期化{1}段階以下の人格を同期化できます。\n※ 必要な汎用欠片の数は、人格のコストによって異なります。\n※ 保有する人格の欠片1個につき、必要な汎用欠片が2個ずつ減少します。"
     },
     {
       "id": "limtochess_rest_generic_none",
@@ -1618,7 +1618,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "敵はスキルによる被ダメージ量 +{0}%。その代わり、受けた最終ダメージ量の{1}%を攻撃した囚人に返す"
+      "content": "敵はスキルによる被ダメージ量 +{0}%。その代わり、受けた最終ダメージ量の{1}%を攻撃した囚人に返す（この効果で囚人は混乱せず、体力が1未満にならない）"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -4771,6 +4771,58 @@
     {
       "id": "mission_ui_condition_tags_401007008",
       "content": "黒雲会第3組長 ミネの「抜刀姿勢」を2回以上キャンセルさせてボス戦闘をクリア"
+    },
+    {
+      "id": "limtochess_battleprep_step_ego",
+      "content": "E.G.O方針"
+    },
+    {
+      "id": "limtochess_ego_auto_title",
+      "content": "E.G.O自動使用"
+    },
+    {
+      "id": "limtochess_ego_auto_all_on",
+      "content": "全選択"
+    },
+    {
+      "id": "limtochess_ego_auto_all_off",
+      "content": "全解除"
+    },
+    {
+      "id": "limtochess_ego_auto_manual_only",
+      "content": "手動使用"
+    },
+    {
+      "id": "limtochess_ego_auto_guide",
+      "content": "自動で使用するE.G.Oを選択してください。"
+    },
+    {
+      "id": "limtochess_ego_auto_guide_manual",
+      "content": "選択していないE.G.Oも、戦闘中に手動で使用できます。"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_title",
+      "content": "E.G.O自動使用の一括設定"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_on",
+      "content": "編成中の囚人全員のE.G.Oを<color=#5D86FF>自動使用</color>に設定しますか？"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_off",
+      "content": "編成中の囚人全員のE.G.Oを<color=#FF4242>手動使用</color>に設定しますか？"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_on",
+      "content": "<size=75%>※ E.G.O自動使用機能はONのままです。</size>"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_off",
+      "content": "<size=75%>※ E.G.O自動使用機能はOFFのままです。</size>"
+    },
+    {
+      "id": "limtochess_rest_sinner_fragment_label",
+      "content": "{0} 人格の欠片"
     }
   ]
 }
