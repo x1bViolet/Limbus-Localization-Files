@@ -689,7 +689,7 @@
     {
       "id": 2031111,
       "name": "Compulsory Habitual Rumination for Late Night Overtime",
-      "desc": "Combat Start: 3 allied Identities with the earliest Deployment Order that share a Trait Keyword with this unit gain the following effects:\n- Gain 2 [Breath] Potency, +1 [Breath] Count, and Shield equal to 10% of their respective max HP\n- At 3+ highest Reson., gain 1 [OvertimePayDonQuixote] and 1 [IndigoResultUp]\n- When Staggered for the first time in this Encounter, gain Shield equal to 40% of its max HP (excluding forced Staggers)"
+      "desc": "Combat Start: 3 allied Identities with the earliest Deployment Order that share a faction with this unit gain the following effects:\n- Gain 2 [Breath] Potency, +1 [Breath] Count, and Shield equal to 10% of their respective max HP\n- At 3+ highest Reson., gain 1 [OvertimePayDonQuixote] and 1 [IndigoResultUp]\n- When Staggered for the first time in this Encounter, gain Shield equal to 40% of its max HP (excluding forced Staggers)"
     },
     {
       "id": 50011,

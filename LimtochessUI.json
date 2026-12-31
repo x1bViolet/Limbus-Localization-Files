@@ -506,7 +506,7 @@
     },
     {
       "id": "limtochess_packselect_summary_none",
-      "content": "No Identity / E.G.O Selected.\n※ Need 2/3/3 Slivers for ID Uptie 1/2/3, respectively"
+      "content": "No Identity / E.G.O Selected.\n※ Slivers required for Uptying varies depending on each Identity's Cost."
     },
     {
       "id": "limtochess_packselect_summary_ego_equip",
@@ -1074,7 +1074,7 @@
     },
     {
       "id": "limtochess_rest_generic_desc",
-      "content": "Use Universal Slivers to Uptie Identities at Uptie {1} or lower.\n※ Needs 4/6/6 Universal Slivers for ID Uptie 1/2/3, respectively.\n※ Each Identity Sliver in your possession reduces Universal Sliver requirement by 2."
+      "content": "Use Universal Slivers to Uptie Identities at Uptie {1} or lower.\n※ Slivers required for Uptying varies depending on each Identity's Cost.\n※ Each Identity Sliver in your possession reduces Universal Sliver requirement by 2."
     },
     {
       "id": "limtochess_rest_generic_none",
@@ -1618,7 +1618,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "Enemies take +{0}% Skill damage; reflect {1}% of the final damage taken to the attacking Sinner"
+      "content": "Enemies take +{0}% Skill damage; reflect {1}% of the final damage taken to the attacking Sinner (this effect cannot Stagger this unit and does not drop this unit's HP below 1)"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -4771,6 +4771,58 @@
     {
       "id": "mission_ui_condition_tags_401007008",
       "content": "Clear Boss Encounter after canceling Mine, Patriarch of the Kurokumo Clan's Third Family's \"Battō Shisei\" Skill at least twice"
+    },
+    {
+      "id": "limtochess_battleprep_step_ego",
+      "content": "E.G.O\nStrat."
+    },
+    {
+      "id": "limtochess_ego_auto_title",
+      "content": "Auto-use E.G.O"
+    },
+    {
+      "id": "limtochess_ego_auto_all_on",
+      "content": "Select All"
+    },
+    {
+      "id": "limtochess_ego_auto_all_off",
+      "content": "Deselect All"
+    },
+    {
+      "id": "limtochess_ego_auto_manual_only",
+      "content": "Manual Only"
+    },
+    {
+      "id": "limtochess_ego_auto_guide",
+      "content": "Select E.G.O to toggle on auto-use."
+    },
+    {
+      "id": "limtochess_ego_auto_guide_manual",
+      "content": "E.G.O that haven't been toggled for auto-use may be used manually in combat."
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_title",
+      "content": "Auto-use All E.G.O"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_on",
+      "content": "Set all E.G.O equipped by Sinners in the Team as <color=#5D86FF>Auto</color>?"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_off",
+      "content": "Set all E.G.O equipped by Sinners in the Team as <color=#FF4242>Manual</color>?"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_on",
+      "content": "<size=75%>※ E.G.O Auto-use will remain toggled ON.</size>"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_off",
+      "content": "<size=75%>※ E.G.O Auto-use will remain toggled OFF.</size>"
+    },
+    {
+      "id": "limtochess_rest_sinner_fragment_label",
+      "content": "{0} ID Sliver"
     }
   ]
 }
