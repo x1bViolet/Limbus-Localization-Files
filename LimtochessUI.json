@@ -506,7 +506,7 @@
     },
     {
       "id": "limtochess_packselect_summary_none",
-      "content": "선택한 인격 · E.G.O가 없습니다.\n※ 인격 동기화 필요 조각 (동기화 1/2/3단계) : 2/3/3개"
+      "content": "선택한 인격 · E.G.O가 없습니다.\n※ 인격 동기화에 필요한 조각 수는 인격 코스트에 따라 다릅니다."
     },
     {
       "id": "limtochess_packselect_summary_ego_equip",
@@ -1074,7 +1074,7 @@
     },
     {
       "id": "limtochess_rest_generic_desc",
-      "content": "범용 조각으로 동기화 {1}단계 이하 인격을 동기화할 수 있습니다.\n※ 필요 범용 조각 (동기화 1/2/3단계) : 4/6/6개\n※ 보유한 인격 조각 1개당 필요한 범용 조각이 2개씩 줄어듭니다."
+      "content": "범용 조각으로 동기화 {1}단계 이하 인격을 동기화할 수 있습니다.\n※ 필요한 범용 조각 수는 인격 코스트에 따라 다릅니다.\n※ 보유한 인격 조각 1개당 필요한 범용 조각이 2개씩 줄어듭니다."
     },
     {
       "id": "limtochess_rest_generic_none",
@@ -1618,7 +1618,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "적이 받는 스킬 피해 +{0}% 대신, 받은 최종 피해량의 {1}%를 공격한 수감자에게 되돌림"
+      "content": "적이 받는 스킬 피해 +{0}% 대신, 받은 최종 피해량의 {1}%를 공격한 수감자에게 되돌림 (이 효과로 흐트러지지 않고, 체력이 1 미만으로 내려가지 않음)"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -4771,6 +4771,58 @@
     {
       "id": "mission_ui_condition_tags_401007008",
       "content": "흑운회 제3조장 미네의 '발도 자세'를 2회 이상 취소시키고 보스 전투 클리어"
+    },
+    {
+      "id": "limtochess_battleprep_step_ego",
+      "content": "E.G.O 정책"
+    },
+    {
+      "id": "limtochess_ego_auto_title",
+      "content": "E.G.O 자동 사용"
+    },
+    {
+      "id": "limtochess_ego_auto_all_on",
+      "content": "전체 선택"
+    },
+    {
+      "id": "limtochess_ego_auto_all_off",
+      "content": "전체 해제"
+    },
+    {
+      "id": "limtochess_ego_auto_manual_only",
+      "content": "수동 사용"
+    },
+    {
+      "id": "limtochess_ego_auto_guide",
+      "content": "자동으로 사용할 E.G.O를 선택해 주세요."
+    },
+    {
+      "id": "limtochess_ego_auto_guide_manual",
+      "content": "선택하지 않은 E.G.O도 전투 중 직접 사용할 수 있습니다."
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_title",
+      "content": "E.G.O 자동 사용 일괄 설정"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_on",
+      "content": "편성한 모든 수감자의 E.G.O를 <color=#5D86FF>자동 사용</color>으로 설정하시겠습니까?"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_all_off",
+      "content": "편성한 모든 수감자의 E.G.O를 <color=#FF4242>수동 사용</color>으로 설정하시겠습니까?"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_on",
+      "content": "<size=75%>※ E.G.O 자동 사용 기능은 ON 상태로 유지됩니다.</size>"
+    },
+    {
+      "id": "limtochess_confirm_ego_auto_switch_off",
+      "content": "<size=75%>※ E.G.O 자동 사용 기능은 OFF 상태로 유지됩니다.</size>"
+    },
+    {
+      "id": "limtochess_rest_sinner_fragment_label",
+      "content": "{0} 인격 조각"
     }
   ]
 }
